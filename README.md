@@ -37,7 +37,60 @@ These questions are exploratory. Research gaps and novelty will be established t
 
 ## Technology
 
-Python, NumPy, SciPy, Pandas, Matplotlib, Scikit-learn, PyTorch and JupyterLab.
+- **Currently used (Phase 1):** Python 3.12, NumPy, Pandas, SciPy, Matplotlib, JupyterLab.
+- **Planned for later phases:** Scikit-learn, PyTorch.
+
+## Input Data Format (Phase 1)
+
+Trajectory ingestion currently supports **CSV files** containing 2D single-particle tracking (SPT) coordinates over discrete frames.
+
+### Required CSV Columns
+
+| Column | Type | Description |
+| --- | --- | --- |
+| `track_id` | integer or non-empty string | Identifier of a tracked particle |
+| `frame` | integer | Discrete observation frame index |
+| `x` | finite float | Particle x-coordinate (in unspecified coordinate units) |
+| `y` | finite float | Particle y-coordinate (in unspecified coordinate units) |
+
+### Optional CSV Columns
+
+| Column | Type | Description |
+| --- | --- | --- |
+| `time` | finite float | Observation timestamp (non-decreasing within each track; unspecified time units) |
+
+No coordinate units or frame intervals are assumed from CSV data alone. Physical quantities (such as diffusion coefficients) are not computed unless explicit physical scaling metadata is supplied.
+
+## Usage: Trajectory Loader, Basic Analysis, and Plots
+
+```python
+from src.data import (
+    load_trajectory_csv,
+    plot_displacement_vs_frame,
+    plot_multiple_tracks,
+    plot_xy_trajectory,
+    summarize_trajectories,
+)
+
+dataset = load_trajectory_csv("path/to/trajectories.csv")
+print(dataset.report)
+
+summary = summarize_trajectories(dataset)
+print(summary.track_summary)
+print(summary.overview)
+
+plot_xy_trajectory(dataset, track_id=dataset.data["track_id"].iloc[0])
+plot_multiple_tracks(dataset)
+plot_displacement_vs_frame(dataset)
+```
+
+## Running Tests
+
+Run the automated `unittest` suite from the repository root using the project virtual environment:
+
+```powershell
+.\.venv\Scripts\python.exe -m unittest discover -s tests -v
+```
 
 ## Repository Structure
 
@@ -50,9 +103,23 @@ Python, NumPy, SciPy, Pandas, Matplotlib, Scikit-learn, PyTorch and JupyterLab.
 
 ## Current Status
 
-**Stage:** Environment setup and research implementation preparation.
+**Stage:** Phase 1 — SPT Trajectory Data Foundation completed.
 
-No biological validation or novel scientific contribution is claimed at this stage.
+Implemented in `src/data/` and `tests/`:
+- CSV trajectory loader (`load_trajectory_csv`) and schema contract (`TrajectoryMetadata`, `TrajectoryDataset`)
+- Structural and numeric validation (`validate_trajectory_dataframe`) with duplicate `(track_id, frame)` detection and per-track missing frame reporting
+- Basic coordinate-unit analysis (`compute_frame_displacements`, `summarize_tracks`, `compute_track_length_statistics`, `summarize_trajectories`)
+- Matplotlib visualizations (`plot_xy_trajectory`, `plot_multiple_tracks`, `plot_displacement_vs_frame`)
+- Programmatic `unittest` suite covering loader, validation, analysis, and visualization
+
+No experimental biological dataset is included, and no biological validation or novel scientific contribution is claimed at this stage.
+
+## Known Limitations
+
+- **No assumed physical scales:** Spatial displacements are reported in raw coordinate units; diffusion coefficients and physical velocities are not estimated without verified coordinate units and frame interval metadata.
+- **2D coordinates only:** Current schema requires `(x, y)` and does not yet ingest 3D (`z`) trajectories or raw microscopy video.
+- **Missing-frame handling:** Missing frames within tracks are detected and reflected in `delta_frame > 1`, but interpolation, blinking correction, and drift correction are not implemented.
+- **No motion classification or ML models:** Motion-regime classification, physical baselines (MSD fitting), state switching, and physics-informed ML models are deferred to subsequent phases.
 
 ## Reproducibility
 
