@@ -57,9 +57,10 @@ from src.simulation import (
 
 
 def _generate_compact_dataset() -> tuple[object, dict[object, str]]:
-    """Create a small multi-length 5-class synthetic dataset for CPU execution."""
+    """Create a small fixed-length 5-class synthetic dataset for CPU execution."""
     dt = 0.05
     noise_std = 0.02
+    num_observations = 45
 
     switching_params = SwitchingParams(
         states=(
@@ -87,7 +88,7 @@ def _generate_compact_dataset() -> tuple[object, dict[object, str]]:
             motion_model=MOTION_BROWNIAN,
             params=BrownianParams(diffusion_coefficient=0.30),
             num_trajectories=20,
-            num_observations=45,
+            num_observations=num_observations,
             dt=dt,
             localization_noise_std=noise_std,
             seed=101,
@@ -102,7 +103,7 @@ def _generate_compact_dataset() -> tuple[object, dict[object, str]]:
                 direction_angle=0.75,
             ),
             num_trajectories=20,
-            num_observations=40,
+            num_observations=num_observations,
             dt=dt,
             localization_noise_std=noise_std,
             seed=202,
@@ -117,7 +118,7 @@ def _generate_compact_dataset() -> tuple[object, dict[object, str]]:
                 confinement_center=(0.0, 0.0),
             ),
             num_trajectories=20,
-            num_observations=50,
+            num_observations=num_observations,
             dt=dt,
             localization_noise_std=noise_std,
             seed=303,
@@ -132,7 +133,7 @@ def _generate_compact_dataset() -> tuple[object, dict[object, str]]:
                 jump_scale=0.12,
             ),
             num_trajectories=20,
-            num_observations=45,
+            num_observations=num_observations,
             dt=dt,
             localization_noise_std=noise_std,
             seed=404,
@@ -143,7 +144,7 @@ def _generate_compact_dataset() -> tuple[object, dict[object, str]]:
             motion_model=MOTION_SWITCHING,
             params=switching_params,
             num_trajectories=20,
-            num_observations=35,
+            num_observations=num_observations,
             dt=dt,
             localization_noise_std=noise_std,
             seed=505,
@@ -180,6 +181,18 @@ def _save_training_curves(
 
 def main() -> None:
     sim_res, labels_by_track = _generate_compact_dataset()
+
+    expected_observations = 45
+    invalid_tracks = {
+        tid: length
+        for tid, length in sim_res.dataset.report.track_lengths.items()
+        if length != expected_observations
+    }
+    if invalid_tracks:
+        raise ValueError(
+            f"All generated tracks must have exactly {expected_observations} "
+            f"observations to avoid length shortcuts; found {invalid_tracks}."
+        )
 
     seq_cfg = SequenceConfig(include_time_delta=False, handle_frame_gaps="mask")
     seq_dataset = build_trajectory_sequences(
