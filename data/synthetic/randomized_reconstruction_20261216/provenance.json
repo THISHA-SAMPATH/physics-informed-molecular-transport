@@ -1,0 +1,145 @@
+{
+  "schema_version": "1.0",
+  "dataset_id": "randomized_reconstruction_20261216",
+  "dataset_version": "v1",
+  "status": "Reconstructed synthetic benchmark. Preserved unmodified as version 1. The original generation procedure is lost.",
+  "description": "500 synthetic 2D single-particle tracking trajectories (100 per class: brownian, directed, confined, subdiffusion_ctrw, switching) with randomized physical parameters, observation lengths and localization noise. Synthetic data only; no biological validation is implied.",
+  "checksum_convention": {
+    "algorithm": "SHA-256",
+    "canonical_form": "Raw file bytes with every CRLF pair replaced by LF; lone CR bytes unchanged. Equals the SHA-256 of the LF-normalized Git blob committed in d3d79fd, independent of local core.autocrlf checkout conversion.",
+    "tool": "scripts/randomized_benchmark.py hash|verify (src/data/provenance.py)"
+  },
+  "files": {
+    "ground_truth.json": {
+      "sha256_canonical": "fbdee0ec5eb5f68e63a456a4e007be5c01abd986307af6fa56ea504ecd4e646b",
+      "canonical_bytes": 561774,
+      "format": "json",
+      "json_records_key": "tracks",
+      "num_records": 500
+    },
+    "ground_truth_summary.csv": {
+      "sha256_canonical": "6c88bc00380eab9c2393112fd39d34c175c7009ce12a8717f9987f6442dcefd7",
+      "canonical_bytes": 63552,
+      "format": "csv",
+      "columns": [
+        "track_id",
+        "motion_model",
+        "num_observations",
+        "dt",
+        "seed",
+        "initial_x",
+        "initial_y",
+        "localization_noise_std",
+        "coordinate_units",
+        "time_units",
+        "diffusion_coefficient",
+        "velocity",
+        "direction_angle",
+        "confinement_strength",
+        "confinement_center_x",
+        "confinement_center_y",
+        "characteristic_confinement_scale",
+        "waiting_time_exponent",
+        "min_waiting_time",
+        "jump_scale",
+        "subdiffusion_mechanism",
+        "num_switching_states",
+        "has_state_labels"
+      ],
+      "num_rows": 500,
+      "id_column": "track_id",
+      "num_distinct_ids": 500
+    },
+    "manifest.json": {
+      "sha256_canonical": "844197358871fb8509feb6ef7d33973fcc871ae94eaa71d8c75f075a629720a1",
+      "canonical_bytes": 433,
+      "format": "json"
+    },
+    "trajectories.csv": {
+      "sha256_canonical": "db2ee858fe17d54d7524923dfc5f2c1435c5d1e8c0962b6f2a3c5bd9adb557db",
+      "canonical_bytes": 1382861,
+      "format": "csv",
+      "columns": [
+        "track_id",
+        "frame",
+        "x",
+        "y",
+        "time"
+      ],
+      "num_rows": 23624,
+      "id_column": "track_id",
+      "num_distinct_ids": 500
+    }
+  },
+  "known_facts": {
+    "git_data_commit": "d3d79fd (\"data: add randomized synthetic SPT benchmark\"); Git commit timestamp 2026-12-16T08:53:30+00:00. This is the commit time, not a recorded generation time.",
+    "simulator_code": "src/simulation/ was last modified in commit 8520977, before the data commit; no change to src/simulation/ between d3d79fd and the verification commit 23cd252.",
+    "manifest_fields": "manifest.json records master_seed 20261216, 500 tracks, 100 per class, frame_interval_seconds 0.05, observation_count_range [35, 60], localization_noise_range [0.01, 0.04], coordinate_units um, time_units s.",
+    "observable_schema": "trajectories.csv contains only observable columns track_id, frame, x, y, time. Frames are contiguous (no missing frames) in every track.",
+    "track_id_layout": "track_id 10001-10500 in class blocks of 100: brownian, directed, confined, subdiffusion_ctrw, switching.",
+    "per_track_records": "ground_truth.json records, per track, the integer seed, all mechanism parameters, initial position, localization noise std, switching state definitions, transition matrix and realized state labels, and the realized CTRW jump count.",
+    "observed_parameter_bounds_note": "Observed minima/maxima of the realized per-track parameters (rounded). These are empirical bounds of the 500 realized tracks, NOT the documented sampling ranges or distributions, which are unknown.",
+    "observed_parameter_bounds": {
+      "brownian.diffusion_coefficient": [0.1034, 0.5964],
+      "directed.diffusion_coefficient": [0.0302, 0.2490],
+      "directed.velocity": [0.5095, 1.986],
+      "directed.direction_angle": [-3.129, 3.062],
+      "confined.diffusion_coefficient": [0.1006, 0.4987],
+      "confined.confinement_strength": [1.139, 5.992],
+      "confined.confinement_center": "(0.0, 0.0) for all tracks",
+      "subdiffusion_ctrw.waiting_time_exponent": [0.4059, 0.8484],
+      "subdiffusion_ctrw.min_waiting_time": [0.0258, 0.0996],
+      "subdiffusion_ctrw.jump_scale": [0.0621, 0.2000],
+      "switching.diffusive.diffusion_coefficient": [0.1026, 0.4987],
+      "switching.directed.diffusion_coefficient": [0.0380, 0.1991],
+      "switching.directed.velocity": [0.5002, 1.7941],
+      "switching.directed.direction_angle": [-3.040, 3.108],
+      "switching.off_diagonal_transition_probability": [0.0308, 0.1998],
+      "switching.transition_matrix_structure": "2x2, symmetric for all 100 tracks",
+      "all.num_observations": [35, 60],
+      "all.localization_noise_std": [0.0101, 0.0400],
+      "all.initial_position": "(0.0, 0.0) for all tracks",
+      "all.dt": 0.05,
+      "all.per_track_seed": [502454, 4282527490]
+    }
+  },
+  "missing_information": [
+    "The original generator script is not in the repository.",
+    "The procedure deriving per-track seeds from master_seed 20261216 is unknown. Five common NumPy seeding schemes were tested and none reproduced any recorded per-track seed.",
+    "The sampling distributions (uniform, log-uniform or other), their exact bounds, and the order of random draws for every physical parameter, observation length and noise level are unknown.",
+    "Switching initial state probabilities are not recorded (replay with the simulator default of uniform probabilities reproduced all recorded state paths; for two states this is numerically identical to an explicit (0.5, 0.5)).",
+    "The original generation environment (operating system, Python, NumPy, pandas, SciPy versions) and generation time are not recorded."
+  ],
+  "reproducibility": {
+    "procedure_reproducibility": {
+      "status": "not_reproducible",
+      "statement": "The 500-track dataset cannot be regenerated from master_seed 20261216 alone because the seed-derivation and parameter-sampling procedures are lost."
+    },
+    "track_level_replay_reproducibility": {
+      "status": "established_in_current_verification_environment",
+      "statement": "Re-simulating each track with the current simulator from its recorded per-track seed and parameters in ground_truth.json reproduced every discrete realization (observation counts, frames, times, switching state paths, CTRW jump counts) and reproduced ground_truth.json and ground_truth_summary.csv byte-for-byte after line-ending normalization.",
+      "method_note": "Performed with an ad-hoc in-memory audit script during Stage A (2026-12-16). A repository replay command is not yet implemented, so this finding cannot yet be re-run with a repository tool."
+    },
+    "bitwise_coordinate_reproducibility": {
+      "status": "partial_in_current_verification_environment",
+      "bit_identical_tracks": 475,
+      "total_tracks": 500,
+      "non_identical_tracks_by_class": {"confined": 23, "directed": 2},
+      "max_abs_coordinate_difference_um": 6.661338147750939e-16,
+      "statement": "Observed x, y coordinates were bit-identical for 475/500 tracks in the verification environment below. The remaining 25 tracks differed by at most about 6.7e-16 um. For 23 of the 25, changing a single intermediate value by one unit in the last place reproduced the stored coordinates exactly: for confined (OU) tracks, either the OU decay factor exp(-kappa*dt) or the derived innovation standard deviation sqrt((D/kappa)*(-expm1(-2*kappa*dt))); for directed tracks, the drift's cos or sin value. The expm1 result itself was not perturbed in this test. This is consistent with a floating-point math-library difference between the generation and verification platforms. This is an inference, not an established cause. These results apply only to the verification environment below and must not be generalized to other platforms."
+    }
+  },
+  "verification_environment": {
+    "role": "Environment of the Stage A provenance verification. NOT the original generation environment, which is unknown.",
+    "date": "2026-12-16",
+    "repository_commit": "23cd252",
+    "os": "Windows-11-10.0.26300-SP0",
+    "machine": "AMD64",
+    "python": "3.12.4",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scipy": "1.18.1",
+    "scikit_learn": "1.10.0",
+    "git_core_autocrlf": "true (working-tree files are CRLF; committed blobs are LF)"
+  }
+}
