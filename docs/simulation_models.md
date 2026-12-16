@@ -6,10 +6,11 @@ All simulated datasets are **synthetic mathematical models** used for controlled
 
 ---
 
-## Coordinate and Time Conventions
+## Coordinate, Time, and Initialization Conventions
 
 - Trajectories are sampled on a uniform discrete frame grid $k \in \{0, 1, \dots, N-1\}$ with observation timestamps $t_k = k\,\Delta t$, where $\Delta t > 0$ is the configured frame interval (`dt`).
 - Spatial positions $\mathbf{r}_k = (x_k, y_k)$ use generic length units $L$ and time units $T$ unless explicit `coordinate_units` and `time_units` metadata are specified by the user.
+- **Deterministic initialization:** All five motion mechanisms initialize at the explicitly configured `initial_position` $\mathbf{r}_0 = (x_0, y_0)$ at $k = 0$ ($t = 0$). Stationary equilibrium initialization is **not** performed automatically (for example, confined OU starts at $\mathbf{r}_0$ rather than sampling $\mathcal{N}(\boldsymbol{\mu}, \frac{D}{\kappa} I_2)$, and CTRW starts as an ordinary renewal at $t = 0$ rather than an aged equilibrium renewal).
 - True simulated trajectories $\mathbf{r}^{\text{true}}_k$ are stored separately from noisy observed coordinates $\mathbf{r}^{\text{obs}}_k$ and mechanism ground-truth labels.
 
 ---
@@ -70,7 +71,7 @@ $$\sigma_{\text{OU}}^2 = \frac{D}{\kappa}\left(1 - e^{-2\kappa \Delta t}\right)$
   - The characteristic confinement length scale per axis is:
     $$\ell_c = \sqrt{\frac{D}{\kappa}}$$
   - Stronger confinement ($\kappa \uparrow$) or lower diffusivity ($D \downarrow$) shrinks the equilibrium spatial extent $\ell_c$, while $\kappa \to 0^+$ smoothly recovers free Brownian diffusion ($\sigma_{\text{OU}}^2 \to 2 D \Delta t$).
-- **Assumptions:** Soft harmonic restoring force (not a hard reflecting geometric boundary); isotropic confinement strength along $x$ and $y$.
+- **Assumptions:** Soft harmonic restoring force (not a hard reflecting geometric boundary); isotropic confinement strength along $x$ and $y$; deterministic initialization at `initial_position` (so when starting at $\mathbf{r}_0$, positional variance relaxes from $0$ as $\frac{D}{\kappa}(1 - e^{-2\kappa t})$ rather than starting in stationary equilibrium).
 
 ---
 
@@ -113,7 +114,7 @@ A continuous-time transition rate matrix $Q$ can be converted to $P(\Delta t) = 
   - `transition_matrix`: $K \times K$ row-stochastic probability matrix
   - `initial_probabilities`: optional length-$K$ probability vector
   - `dt`, `num_observations`, `initial_position`
-- **Ground Truth:** Per-frame `state_labels`, `transition_matrix`, and `state_definitions` are stored exclusively in ground-truth metadata and omitted from observed trajectory tables.
+- **Ground Truth & State-Label Semantics:** `state_labels` has length $N$ (one label per observation frame $k \in \{0, \dots, N-1\}$) and follows an **outgoing-step convention**: `state_labels[k]` is the active motion state governing the displacement $\mathbf{r}_{k+1} - \mathbf{r}_k$ over $[t_k, t_{k+1})$ for $0 \le k \le N-2$. The final entry `state_labels[N-1]` is the terminal Markov state sampled after the last step at $t_{N-1}$ and does not govern an observed step within the $N$-frame window. All state labels, `transition_matrix`, and `state_definitions` are stored exclusively in ground-truth metadata.
 - **Assumptions & Limitations:** Memoryless (Markovian) switching synchronized to discrete frame steps $\Delta t$; ignores intra-frame state transitions.
 
 ---
@@ -126,7 +127,11 @@ $$\mathbf{r}^{\text{obs}}_k = \mathbf{r}^{\text{true}}_k + \boldsymbol{\varepsil
 
 - Controlled by `localization_noise_std` ($\sigma_{\text{loc}} \ge 0$, units $L$).
 - True noiseless positions $\mathbf{r}^{\text{true}}_k$ are preserved inside `TrackGroundTruth.true_positions` while `observed_trajectories` contains only $(\text{track\_id}, \text{frame}, x, y, \text{time})$.
-- **Limitation:** Does not model camera exposure motion blur (dynamic error), anisotropic axial errors, or missed detections/blinking.
+- **Statistical Consequences:**
+  - Observed coordinates satisfy $\text{Var}(\varepsilon_{k,x}) = \text{Var}(\varepsilon_{k,y}) = \sigma_{\text{loc}}^2$ independently across frames.
+  - Because errors at different frames are independent, $\text{MSD}^{\text{obs}}(\tau) = \text{MSD}^{\text{true}}(\tau) + 4\sigma_{\text{loc}}^2$ at every lag $\tau \ge \Delta t$.
+  - Consecutive step noise differences $\Delta\boldsymbol{\varepsilon}_k = \boldsymbol{\varepsilon}_{k+1} - \boldsymbol{\varepsilon}_k$ share $-\boldsymbol{\varepsilon}_{k+1}$, inducing an analytical lag-1 step autocorrelation of $-0.5$ when the underlying particle is stationary (such as during CTRW waiting intervals) and eliminating exact zero-length observed steps (`displacement == 0.0`).
+- **Limitation:** Does not model camera exposure motion blur (dynamic error), anisotropic axial errors, heteroscedastic photon-count noise, or missed detections/blinking.
 
 ---
 
