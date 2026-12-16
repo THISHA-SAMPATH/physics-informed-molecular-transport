@@ -1,0 +1,18 @@
+{
+  "experiment": "randomized_parameter_benchmark_reconstruction",
+  "master_seed": 20261216,
+  "num_tracks": 500,
+  "tracks_per_class": 100,
+  "frame_interval_seconds": 0.05,
+  "observation_count_range": [
+    35,
+    60
+  ],
+  "localization_noise_range": [
+    0.01,
+    0.04
+  ],
+  "coordinate_units": "um",
+  "time_units": "s",
+  "note": "New deterministic reconstruction; not guaranteed to reproduce the lost original tracks."
+}
