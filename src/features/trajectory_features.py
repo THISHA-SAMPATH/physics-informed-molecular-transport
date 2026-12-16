@@ -32,9 +32,15 @@ def compute_single_track_kinematic_features(
 ) -> dict[str, Any]:
     """Compute interpretable single-track features without assuming missing scales.
 
-    Undefined quantities (e.g., step statistics on a 1-observation track,
-    turning angles on zero-displacement steps, or mean speed without physical
-    time) are explicitly set to ``numpy.nan``.
+    Step-level distribution metrics (``mean_step_length``, ``median_step_length``,
+    ``std_step_length``, ``mean_squared_step_displacement``, and
+    ``zero_step_fraction``) are computed strictly from consecutive observation
+    pairs (``delta_frame == 1`` after sorting by ``frame``) so multi-frame gaps
+    are never mixed with single-frame displacements.
+
+    Undefined quantities (e.g., step statistics when no consecutive observation
+    pairs exist, turning angles on zero-displacement steps, or mean speed
+    without physical time) are explicitly set to ``numpy.nan``.
     """
     frames_arr = np.asarray(frames, dtype=np.int64)
     pos = np.asarray(positions, dtype=np.float64)
@@ -43,18 +49,34 @@ def compute_single_track_kinematic_features(
         raise ValueError("frames (N,) and positions (N, 2) must have matching shapes.")
     if not np.all(np.isfinite(pos)):
         raise ValueError("positions must contain only finite coordinates.")
-    if times is not None and (len(times) != len(pos) or not np.all(np.isfinite(times))):
-        raise ValueError("times must match positions length and contain finite values.")
+    if times is not None:
+        times_arr = np.asarray(times, dtype=np.float64)
+        if len(times_arr) != len(pos) or not np.all(np.isfinite(times_arr)):
+            raise ValueError(
+                "times must match positions length and contain finite values."
+            )
+    else:
+        times_arr = None
     if dt is not None and (not math.isfinite(dt) or dt <= 0.0):
         raise ValueError(f"dt must be finite and > 0, got {dt!r}.")
+
+    # Ensure deterministic frame ordering and reject duplicate frame indices.
+    if len(frames_arr) >= 2:
+        sort_order = np.argsort(frames_arr, kind="mergesort")
+        frames_arr = frames_arr[sort_order]
+        pos = pos[sort_order]
+        if times_arr is not None:
+            times_arr = times_arr[sort_order]
+        if np.any(np.diff(frames_arr) <= 0):
+            raise ValueError("frames must not contain duplicate frame indices.")
 
     n_obs = int(len(pos))
     frame_span = int(frames_arr[-1] - frames_arr[0] + 1) if n_obs >= 1 else 0
     num_missing = int(frame_span - len(np.unique(frames_arr))) if n_obs >= 1 else 0
 
     if n_obs >= 2:
-        if times is not None:
-            track_duration = float(times[-1] - times[0])
+        if times_arr is not None:
+            track_duration = float(times_arr[-1] - times_arr[0])
         elif dt is not None:
             track_duration = float((frames_arr[-1] - frames_arr[0]) * dt)
         else:
@@ -88,19 +110,31 @@ def compute_single_track_kinematic_features(
             "zero_step_fraction": float("nan"),
         }
 
+    frame_diffs = np.diff(frames_arr)
+    consec_mask = frame_diffs == 1
+
     step_vectors = np.diff(pos, axis=0)
     step_lengths = np.hypot(step_vectors[:, 0], step_vectors[:, 1])
-    sq_steps = step_lengths * step_lengths
     path_length = float(np.sum(step_lengths))
     net_disp = float(np.hypot(pos[-1, 0] - pos[0, 0], pos[-1, 1] - pos[0, 1]))
 
-    mean_step = float(np.mean(step_lengths))
-    median_step = float(np.median(step_lengths))
-    std_step = (
-        float(np.std(step_lengths, ddof=1)) if len(step_lengths) >= 2 else float("nan")
-    )
-    mssd = float(np.mean(sq_steps))
-    zero_step_fraction = float(np.mean(step_lengths == 0.0))
+    consec_steps = step_lengths[consec_mask]
+    n_consec = int(len(consec_steps))
+    if n_consec > 0:
+        consec_sq_steps = consec_steps * consec_steps
+        mean_step = float(np.mean(consec_steps))
+        median_step = float(np.median(consec_steps))
+        std_step = (
+            float(np.std(consec_steps, ddof=1)) if n_consec >= 2 else float("nan")
+        )
+        mssd = float(np.mean(consec_sq_steps))
+        zero_step_fraction = float(np.mean(consec_steps == 0.0))
+    else:
+        mean_step = float("nan")
+        median_step = float("nan")
+        std_step = float("nan")
+        mssd = float("nan")
+        zero_step_fraction = float("nan")
 
     if math.isfinite(track_duration) and track_duration > 0.0:
         mean_speed = float(path_length / track_duration)

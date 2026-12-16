@@ -74,8 +74,8 @@ Reports $\alpha$, $K_\alpha$, standard error of $\alpha$, $R^2$, log-space RMSE,
 | `track_duration` | $t_{N-1} - t_0$ (physical time units) | `NaN` if $N < 2$ or no time scale |
 | `path_length` | $\sum \|\Delta \mathbf{r}_i\|$ (coord units) | `0.0` if $N = 1$ |
 | `net_displacement` | $\|\mathbf{r}_{N-1} - \mathbf{r}_0\|$ (coord units) | `0.0` if $N = 1$ |
-| `mean_step_length`, `median_step_length`, `std_step_length` | Observed step length stats (coord units) | `NaN` if $N < 2$ (`std`: $N < 3$) |
-| `mean_squared_step_displacement` | Mean $\|\Delta \mathbf{r}_i\|^2$ (coord$^2$) | `NaN` if $N < 2$ |
+| `mean_step_length`, `median_step_length`, `std_step_length` | Consecutive-frame ($\Delta f = 1$) step length stats (coord units) | `NaN` if $< 1$ consecutive pair (`std`: $< 2$ pairs) |
+| `mean_squared_step_displacement` | Mean $\|\Delta \mathbf{r}_i\|^2$ over consecutive ($\Delta f = 1$) steps (coord$^2$) | `NaN` if $< 1$ consecutive pair |
 | `radius_of_gyration` | $\sqrt{\frac{1}{N}\sum \|\mathbf{r}_k - \bar{\mathbf{r}}\|^2}$ (coord units) | `0.0` if $N = 1$ |
 | `net_to_rg_ratio` | `net_displacement / radius_of_gyration` | `NaN` if $R_g = 0$ or $N < 2$ |
 | `trajectory_efficiency` | `net_displacement / path_length` $\in [0, 1]$ | `NaN` if `path_length == 0` |
@@ -83,7 +83,7 @@ Reports $\alpha$, $K_\alpha$, standard error of $\alpha$, $R^2$, log-space RMSE,
 | `directional_persistence` | Mean $\cos\theta_i$ across contiguous non-zero steps | `NaN` if no valid adjacent pairs |
 | `mean_turning_angle`, `std_turning_angle` | Mean and std of unsigned turning angle $\theta_i \in [0, \pi]$ | `NaN` if insufficient valid pairs |
 | `displacement_autocorrelation_lag1` | Uncentered normalized $\langle \Delta \mathbf{r}_i \cdot \Delta \mathbf{r}_{i+1} \rangle$ over contiguous pairs | `NaN` if $< 2$ pairs or zero steps |
-| `zero_step_fraction` | Fraction of observed steps with $\|\Delta \mathbf{r}_i\| = 0$ | `NaN` if $N < 2$ |
+| `zero_step_fraction` | Fraction of consecutive ($\Delta f = 1$) steps with $\|\Delta \mathbf{r}_i\| = 0$ | `NaN` if $< 1$ consecutive pair |
 | `anomalous_exponent_alpha`, `anomalous_k_alpha`, `anomalous_fit_r2`, `anomalous_fit_rmse_log` | Per-track log-log MSD fit metrics | `NaN` if $< 2$ positive lags |
 
 Undefined features remain `NaN` rather than being replaced by arbitrary constants during extraction.

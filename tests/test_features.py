@@ -13,6 +13,7 @@ from src.data.schema import TrajectoryDataset
 from src.features import (
     DiffusionEstimationError,
     compute_ensemble_msd,
+    compute_single_track_kinematic_features,
     compute_time_averaged_msd,
     estimate_anomalous_diffusion,
     estimate_diffusion_displacement,
@@ -215,10 +216,94 @@ class TestTrajectoryFeatureEdgeCases(unittest.TestCase):
         self.assertTrue(math.isnan(float(feats.loc[3, "anomalous_exponent_alpha"])))
 
         # Track 4: missing frame index (frame 2 absent -> num_missing_frames=1)
+        # Frames [0, 1, 3] have one consecutive pair (0->1: step=1.0) and one gap (1->3: step=2.0).
         self.assertEqual(int(feats.loc[4, "num_missing_frames"]), 1)
         self.assertEqual(int(feats.loc[4, "frame_span"]), 4)
+        self.assertAlmostEqual(float(feats.loc[4, "mean_step_length"]), 1.0)
+        self.assertAlmostEqual(float(feats.loc[4, "median_step_length"]), 1.0)
+        self.assertAlmostEqual(float(feats.loc[4, "mean_squared_step_displacement"]), 1.0)
+        self.assertTrue(math.isnan(float(feats.loc[4, "std_step_length"])))
         self.assertTrue(math.isnan(float(feats.loc[4, "track_duration"])))
         self.assertTrue(math.isnan(float(feats.loc[4, "mean_speed"])))
+
+    def test_missing_frame_safe_kinematic_features_cases(self) -> None:
+        # 1) Fully consecutive frames [0, 1, 2, 3]: steps 1.0, 3.0, 0.0
+        consec_row = compute_single_track_kinematic_features(
+            track_id="consec",
+            frames=np.array([0, 1, 2, 3]),
+            positions=np.array(
+                [[0.0, 0.0], [1.0, 0.0], [1.0, 3.0], [1.0, 3.0]]
+            ),
+        )
+        self.assertAlmostEqual(consec_row["mean_step_length"], 4.0 / 3.0)
+        self.assertAlmostEqual(consec_row["median_step_length"], 1.0)
+        self.assertAlmostEqual(
+            consec_row["std_step_length"],
+            float(np.std([1.0, 3.0, 0.0], ddof=1)),
+        )
+        self.assertAlmostEqual(
+            consec_row["mean_squared_step_displacement"], (1.0 + 9.0 + 0.0) / 3.0
+        )
+        self.assertAlmostEqual(consec_row["zero_step_fraction"], 1.0 / 3.0)
+
+        # 2) Track with frames [0, 1, 3, 4] (also given unsorted to test sorting):
+        #    0->1 step = 1.0 (consecutive)
+        #    1->3 step = 100.0 (gap, delta_frame=2 -> MUST be excluded)
+        #    3->4 step = 0.0 (consecutive)
+        gapped_row = compute_single_track_kinematic_features(
+            track_id="gapped",
+            frames=np.array([3, 0, 4, 1]),
+            positions=np.array(
+                [[101.0, 0.0], [0.0, 0.0], [101.0, 0.0], [1.0, 0.0]]
+            ),
+        )
+        self.assertEqual(gapped_row["num_missing_frames"], 1)
+        self.assertAlmostEqual(gapped_row["mean_step_length"], 0.5)
+        self.assertAlmostEqual(gapped_row["median_step_length"], 0.5)
+        self.assertAlmostEqual(
+            gapped_row["std_step_length"], float(np.std([1.0, 0.0], ddof=1))
+        )
+        self.assertAlmostEqual(gapped_row["mean_squared_step_displacement"], 0.5)
+        self.assertAlmostEqual(gapped_row["zero_step_fraction"], 0.5)
+
+        # 3) Track with frames [0, 2, 5] (zero consecutive pairs -> explicit NaN)
+        no_consec_row = compute_single_track_kinematic_features(
+            track_id="no_consec",
+            frames=np.array([0, 2, 5]),
+            positions=np.array([[0.0, 0.0], [2.0, 0.0], [5.0, 0.0]]),
+        )
+        self.assertEqual(no_consec_row["num_observations"], 3)
+        self.assertEqual(no_consec_row["num_missing_frames"], 3)
+        self.assertAlmostEqual(no_consec_row["path_length"], 5.0)
+        self.assertAlmostEqual(no_consec_row["net_displacement"], 5.0)
+        for col in (
+            "mean_step_length",
+            "median_step_length",
+            "std_step_length",
+            "mean_squared_step_displacement",
+            "zero_step_fraction",
+        ):
+            self.assertTrue(
+                math.isnan(no_consec_row[col]),
+                msg=f"Expected NaN for {col} when no consecutive pairs exist.",
+            )
+
+        # 4) Single-observation track -> explicit NaN for step-level metrics
+        single_row = compute_single_track_kinematic_features(
+            track_id="single",
+            frames=np.array([7]),
+            positions=np.array([[2.5, -1.5]]),
+        )
+        self.assertEqual(single_row["num_observations"], 1)
+        self.assertEqual(single_row["path_length"], 0.0)
+        for col in (
+            "mean_step_length",
+            "median_step_length",
+            "std_step_length",
+            "mean_squared_step_displacement",
+            "zero_step_fraction",
+        ):
+            self.assertTrue(math.isnan(single_row[col]))
 
     def test_non_finite_input_rejected_and_metadata_dt_used(self) -> None:
         bad_df = pd.DataFrame(
