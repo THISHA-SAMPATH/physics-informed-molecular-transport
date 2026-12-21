@@ -10,7 +10,7 @@ Last updated: 2026-12-21. Synthetic benchmark only; no experimental data analyse
   `20db374`) and `3fd58f0` (report v2, was `7f32c6e`), same trees. `CLAUDE.md` is untracked and stays outside research commits.
 * Historical Phase 3.3 run at `D:\Downloads\phase3_3_B200_extract\phase3_3_full_B200` is
   unmodified (summary files keep their original 2026-12-21 15:17 timestamps).
-* Test suite (pytest, local Python 3.12.4, 2026-12-21 after Milestone 2): 259 passed, 1 skipped, 0 failed (35 subtests).
+* Test suite (pytest, local Python 3.12.4, 2026-12-21 after Milestone 3): 263 passed, 1 skipped, 0 failed (35 subtests).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Last updated: 2026-12-21. Synthetic benchmark only; no experimental data analyse
 | 0 | Repository and research-state audit | Done 2026-12-21 |
 | 1 | Finalise Phase 3.3 reporting | Done 2026-12-21 (`24e5329`) |
 | 2 | Profile-likelihood numerical failures (14 tracks) | Done 2026-12-21; code in `24e5329`, final docs and a sampling fix uncommitted |
-| 3 | Confined undercoverage investigation | Next |
+| 3 | Confined undercoverage investigation | Diagnosis done 2026-12-21 (pilot scale), uncommitted |
 | 4 | Directed bootstrap uncertainty investigation | Not started |
 | 5 | Literature review and research gap | Not started (earlier partial review: `docs/milestone2/01_literature_review_and_gap.md`) |
 | 6 | Experimental dataset identification | Not started |
@@ -80,14 +80,25 @@ Outputs (git-ignored): `results/milestone2_profile_diagnostics_v1/`, `results/mi
 
 * Approval to commit the remaining Milestone 2 files listed above (`CLAUDE.md` excluded).
 
-## Next actions (Milestone 3: confined undercoverage)
+## Milestone 3 record (2026-12-21)
 
-1. Write down the simulator's confined/OU model and noise model and the fitted OU likelihood side by side; check they agree term by term.
-2. Smallest discriminating experiment: simulate confined tracks from the fitted model's own generative
-   process at high noise, 10–35 frames, 3 noise levels, no gaps, about 200 tracks per cell. If coverage is still low there, the cause is
-   finite-sample behaviour or identifiability; if not, suspect a simulator–likelihood mismatch.
-3. Log D–σ–κ estimates and profile surfaces for missed tracks; check whether noise variance is being attributed to D.
-4. Use `profile_interval_robust` for all new profile computations.
+Report: `docs/milestone3_confined/confined_undercoverage.md`.
+
+* The simulator and the likelihood agree term by term; a Monte Carlo test confirms it. There is no model mismatch.
+* Cause: aliasing between localisation noise and fast confinement. At high reduced noise the MLE explains white noise as fast
+  OU (κ̂Δt about 2.5, σ̂ towards 0), which inflates D̂. Wilks calibration fails, and the true D lies below the interval.
+* Pilot (`results/m3_confined_pilot_v1/`): coverage 0.02–0.98 at x = 3, near nominal at x = 0.03. Fixing σ (oracle)
+  restores 0.86–0.98. Track length and κΔt both matter; they are confounded in the benchmark through κ = κT/T.
+* Every fit's likelihood is at least that of the true parameters: the problem is statistical, not numerical.
+* Remedies are listed but not implemented (Milestone 10 decision).
+
+Committed in `faff151` (report then a theory-only draft). Uncommitted: the completed report, this file, and the registry.
+
+## Next actions (Milestone 4: directed bootstrap uncertainty)
+
+1. Re-read the Phase 3.3 directed bootstrap results: open-interval share, percentile vs basic behaviour, and the at-bound ill-conditioned tracks (179).
+2. Determine whether bootstrap failures come from at-bound refits (D → 1e-6) in high-Péclet, short tracks.
+3. Smallest controlled check, analogous to Milestone 3: crossed Péclet × n × x, comparing the bootstrap with the profile.
 
 ## Active processes
 

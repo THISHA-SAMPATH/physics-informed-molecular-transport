@@ -78,6 +78,20 @@ full. Their details must be filled in from their own provenance files, not from 
 | Result | Not computable 14 → 0; coverage changes ≤ 0.0007 per class |
 | Limitation | Other 3,586 tracks keep historical intervals (supported by the 60-control comparison, not a full rerun) |
 
+## EXP-M3-PILOT — Confined undercoverage: crossed n × x × κΔt pilot with oracle ablations
+
+| Field | Value |
+|---|---|
+| Research question | Is the Phase 3.3 confined undercoverage caused by model mismatch, numerics, or σ/(D, κ) aliasing? |
+| Hypothesis (pre-run) | Aliasing: coverage low when x and κΔt are both large; σ-known restores it |
+| Data | Freshly simulated with the project OU simulator; D = 0.3, Δt = 0.05, no gaps; 18 cells × 50 tracks; seed 20261222 |
+| Variants | full; sigma_known (oracle); kappa_known (oracle); all with `profile_interval_robust` |
+| Source | `faff151` (`examples/m3_confined_ablation.py`, unchanged since the run) |
+| Environment | Windows 11, Python 3.12.4, SciPy 1.18.1; 1,867 s |
+| Output | `results/m3_confined_pilot_v1/` |
+| Result | Pooled coverage full 0.654, κ known 0.868, σ known 0.944. High noise: 0.02–0.98, misses almost all below the interval. l̂ ≥ l(true) for all 900 high-noise fits. |
+| Limitations | 50 per cell; one D; no gaps; the pre-run prediction was partly wrong (short tracks fail even at small true κΔt) |
+
 ---
 
 ## Backlog: earlier experiments not yet registered in full

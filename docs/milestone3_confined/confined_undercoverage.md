@@ -1,6 +1,6 @@
 # Milestone 3 — Why profile intervals for log D undercover on confined tracks
 
-Status: in progress (draft). Synthetic data only.
+Status: diagnosis complete (pilot scale, 50 tracks per cell). Synthetic data only. No method change has been made.
 
 ## 1. The observation
 
@@ -60,4 +60,91 @@ large κΔt: in this benchmark, track length and the aliasing parameter are conf
 
 ## 4. Controlled experiment
 
-(Pilot results are pending.)
+Script: `examples/m3_confined_ablation.py`. Output: `results/m3_confined_pilot_v1/` (`tracks.csv`, `summary.csv`,
+`config.json`, `provenance.json`, `run.log`).
+
+Design:
+
+* Tracks come from the project's own OU simulator and noise model. Fixed: D = 0.3 μm²/s, Δt = 0.05 s, no gaps, X₀ = a.
+* Fully crossed factors: n ∈ {10, 35, 120} frames; x ∈ {0.03, 3}; κΔt ∈ {0.03, 0.3, 1}. 50 tracks per cell, seed 20261222.
+* Three interval variants per track, each with its own restricted MLE, all using `profile_interval_robust`:
+  * `full`: σ and κ free, as in Phase 3.3.
+  * `sigma_known`: σ fixed at its true value.
+  * `kappa_known`: κ fixed at its true value.
+* The two "known" variants are diagnostic oracles, not proposed methods.
+* Runtime: 31 min on the laptop. All 2,700 intervals were computed (status ok).
+
+Coverage of the 95% profile interval for log D. In brackets: misses with the true D below the interval / above it.
+With 50 tracks the Wilson 95% half-width is about ±0.06 near 0.95 and ±0.12 near 0.5.
+
+| x | κΔt | n | full | σ known | κ known |
+|---|---|---|---|---|---|
+| 0.03 | 0.03 | 10 / 35 / 120 | 0.86 / 0.96 / 0.98 | 0.92 / 0.96 / 0.96 | 0.74 / 0.94 / 0.94 |
+| 0.03 | 0.3 | 10 / 35 / 120 | 0.86 / 0.98 / 0.86 | 0.88 / 1.00 / 0.96 | 0.84 / 0.96 / 0.96 |
+| 0.03 | 1 | 10 / 35 / 120 | 0.96 / 0.90 / 0.96 | 0.98 / 0.92 / 0.98 | 0.98 / 0.98 / 1.00 |
+| 3 | 0.03 | 10 / 35 / 120 | **0.20** (38/2) / 0.74 (12/1) / 0.98 | 0.90 / 0.94 / 0.96 | 0.80 / 0.98 / 0.96 |
+| 3 | 0.3 | 10 / 35 / 120 | **0.20** (40/0) / **0.24** (36/2) / 0.76 (11/1) | 0.96 / 0.92 / 0.98 | 0.88 / 0.88 / 0.92 |
+| 3 | 1 | 10 / 35 / 120 | **0.08** (46/0) / **0.02** (46/3) / **0.24** (35/3) | 0.98 / 0.86 / 0.94 | 0.22 / 0.76 / 0.88 |
+
+Pooled over cells: full 0.654, κ known 0.868, σ known 0.944.
+
+Findings:
+
+1. **Low noise (x = 0.03):** coverage is close to nominal in every cell. The model and the interval are sound when
+   localisation noise is small relative to the diffusive step.
+2. **High noise (x = 3):** coverage collapses, and almost every miss has the true D *below* the interval, as in Phase 3.3.
+   At fixed length coverage falls with κΔt (n = 120: 0.98 → 0.76 → 0.24); at fixed κΔt it rises with n.
+   Both factors matter. In the benchmark they are confounded through κ = κT/T.
+3. **Fixing σ restores coverage** in every cell (0.86–0.98). Fixing κ helps much less where κΔt is large (0.22 at n = 10, κΔt = 1).
+   The missing information is the separation of static noise from the confinement plateau.
+4. With σ known, many short high-noise intervals become *open* (for example 47 of 50 at n = 10, κΔt = 0.3). D is then
+   honestly reported as not bounded, instead of confidently overestimated.
+5. **The misses are statistical, not numerical.** On all 900 high-noise `full` fits the maximised likelihood is
+   at least the likelihood at the true parameters. On missed tracks the median gain is 3.76 log-likelihood units, the median fitted
+   κ̂Δt is 2.5 (true values 0.03–1), and in 21% σ̂ reaches its lower bound. The fit chooses the aliased branch:
+   it explains white localisation noise as fast confinement, which forces D̂ = κ̂ × plateau upward.
+   This happens even when the true κΔt = 0.03 (n = 10): κ is a free parameter, so the aliased branch is available whatever the true κ.
+6. The χ²₁ calibration of the profile likelihood ratio (Wilks) fails here. The parameter lies near a non-identified ridge,
+   σ near its boundary of 0, and n is small, so standard asymptotics do not apply.
+   This is a known limitation of likelihood-ratio intervals in boundary or weakly identified settings, not a coding error.
+
+## 5. Conclusion
+
+The Phase 3.3 confined undercoverage is explained by **aliasing between localisation noise and fast confinement in a
+correctly specified model**. It is not a simulator–likelihood mismatch (section 2) and not a numerical failure (Milestone 2,
+and finding 5). It is strongest for short tracks, large κΔt and large reduced noise.
+
+What this does **not** show:
+
+* Whether real SPT data are in this regime. That depends on experimental κΔt and localisation precision (Milestone 6–8).
+* That any specific remedy works. The σ-known oracle shows that an independent noise estimate would help, but
+  the effect of a noisy external σ estimate has not been measured.
+
+## 6. Candidate remedies (not implemented; for Milestone 10 selection)
+
+Each must be judged on held-out conditions, never by tuning to these cells.
+
+* **External localisation precision.** Use σ from photon-count / PSF-fit uncertainty, which is routine in SPT, as a fixed
+  value or an informative prior. The oracle gives the upper bound of this remedy. What remains to test is the sensitivity
+  to misspecified σ, for example by ±20–50%.
+* **Report identifiability instead of a number.** Flag tracks whose profile on (σ², D/κ) shows a ridge and report D as not
+  identified. This agrees with the existing Fisher-identifiability policy.
+* **Calibrated intervals.** Parametric-bootstrap calibration of the likelihood-ratio cutoff, or Bartlett-type corrections. Costly; needs validation.
+* **Physical constraints** on κΔt or the plateau from independent knowledge, for example compartment size. Use only with a documented source.
+
+## 7. Limitations of this investigation
+
+* 50 tracks per cell: cell coverages carry about ±0.06–0.13 uncertainty. The qualitative pattern is large relative to that.
+* One D value (0.3), no gaps, X₀ at the centre. Gaps and other D values are expected to behave the same way at
+  equal reduced noise and κΔt, but this has not been tested.
+* The archive-level evidence (section 3) used ground truth (κ, σ) regenerated from the archived seeds. The regenerated D was checked against the archived log D.
+* The hypothesis in the script docstring was written before the run. Its prediction that coverage is near nominal when the true κΔt is small was wrong for short tracks (finding 5).
+
+## 8. Reproduction (PowerShell, repository root)
+
+```powershell
+.\.venv\Scripts\python.exe -m pytest -q tests\test_m3_confined_identifiability.py
+.\.venv\Scripts\python.exe examples\m3_confined_ablation.py --out results\m3_confined_pilot_check --lengths 10 35 120 --reduced-noise 0.03 3.0 --kappa-dt 0.03 0.3 1.0 --tracks-per-cell 50
+```
+
+Expected: 4 tests pass; the second command takes about 30 min and should reproduce `summary.csv` exactly (fixed seeds).
