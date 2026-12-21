@@ -10,7 +10,7 @@ Last updated: 2026-12-21. Synthetic benchmark only; no experimental data analyse
   `20db374`) and `3fd58f0` (report v2, was `7f32c6e`), same trees. `CLAUDE.md` is untracked and stays outside research commits.
 * Historical Phase 3.3 run at `D:\Downloads\phase3_3_B200_extract\phase3_3_full_B200` is
   unmodified (summary files keep their original 2026-12-21 15:17 timestamps).
-* Test suite (pytest, local Python 3.12.4, 2026-12-21 after Milestone 12 smoke): 287 passed, 1 skipped, 0 failed (35 subtests).
+* Test suite (pytest, local Python 3.12.4, 2026-12-21 after Milestone 12 Kaggle prep): 290 passed, 1 skipped, 0 failed (35 subtests).
 
 ## Milestones
 
@@ -20,14 +20,14 @@ Last updated: 2026-12-21. Synthetic benchmark only; no experimental data analyse
 | 1 | Finalise Phase 3.3 reporting | Done 2026-12-21 (`24e5329`) |
 | 2 | Profile-likelihood numerical failures (14 tracks) | Done 2026-12-21 (`24e5329`, `aa81b01`) |
 | 3 | Confined undercoverage investigation | Diagnosis done 2026-12-21 (pilot scale); `faff151`, `e14a4d4` |
-| 4 | Directed bootstrap uncertainty investigation | Diagnosis done 2026-12-21, uncommitted |
-| 5 | Literature review and research gap | Done 2026-12-21 (targeted, not systematic): `docs/literature_review.md`, uncommitted |
-| 6 | Experimental dataset identification | Done 2026-12-21 (metadata only): `docs/dataset_inventory.md`, uncommitted |
-| 7 | Real-data ingestion | Done 2026-12-21 (Spot-On NLS + H2B, ExpA), uncommitted |
-| 8 | Real-data analysis | Done 2026-12-21 for Spot-On (negative result), uncommitted |
+| 4 | Directed bootstrap uncertainty investigation | Diagnosis done 2026-12-21 (`5baec0b`) |
+| 5 | Literature review and research gap | Done 2026-12-21 (targeted, not systematic): `docs/literature_review.md` (`5baec0b`) |
+| 6 | Experimental dataset identification | Done 2026-12-21 (metadata only): `docs/dataset_inventory.md` (`5baec0b`) |
+| 7 | Real-data ingestion | Done 2026-12-21 (Spot-On NLS + H2B, ExpA) (`42dae06`) |
+| 8 | Real-data analysis | Done 2026-12-21 for Spot-On (negative result) (`42dae06`) |
 | 9 | Fair baselines | Defined in the spec (§4); run with the development grid |
-| 10 | Select the contribution | Done 2026-12-21: user chose A (identifiability-aware, coverage-validated D intervals); spec `docs/milestone10_contribution/method_specification.md`, uncommitted |
-| 11 | Implementation | Core module, blur simulator, grid runner and summariser tested; smoke run done (2026-12-21); uncommitted |
+| 10 | Select the contribution | Done 2026-12-21: user chose A (identifiability-aware, coverage-validated D intervals); spec `docs/milestone10_contribution/method_specification.md` (`18107ef`) |
+| 11 | Implementation | Core module, blur simulator, grid runner and summariser tested; smoke run done; Kaggle setup (`18107ef`) |
 | 12–17 | Ablation, validation, interpretation, manuscript, repository package, UTRIP materials | Not started |
 
 ## Milestone 1 record (2026-12-21)

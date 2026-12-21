@@ -15,8 +15,8 @@ Success: `58 files -> dist\m12_kaggle_bundle_v1\m12_bundle.zip`. The zip contain
 ## 2. Upload (Kaggle website, your account)
 
 1. Kaggle → Datasets → New Dataset. Upload `dist\m12_kaggle_bundle_v1\m12_bundle.zip`. Keep it **Private**.
-   Kaggle may unpack zips on upload. If it does, compress it once more (zip the zip), or upload `m12_bundle.zip` inside a folder.
-   The notebook only needs one file named `m12_bundle.zip` somewhere under `/kaggle/input`.
+   Kaggle usually unpacks the zip on upload. That is fine: the notebook accepts the zip or the unpacked files, and checks a
+   fingerprint of all 58 code files (`5ae9e395…`) before running.
 2. Kaggle → Code → New Notebook → File → Import Notebook → `kaggle/m12_dev_grid_kaggle.ipynb`.
 3. In the notebook: Add Input → your bundle dataset. Settings: Accelerator **None**, Internet **Off** (not needed).
 
