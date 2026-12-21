@@ -42,9 +42,41 @@ full. Their details must be filled in from their own provenance files, not from 
 | Field | Value |
 |---|---|
 | Change | Figures only: sample sizes, hollow markers for points with n < 30 (display rule), units, bound-robust median panel, new Figure 5 (confined coverage by length × noise) |
-| Source | `3fd58f0` plus the uncommitted figure changes to `examples/report_phase3_3_intervals.py` (to be committed; then record the commit here) |
+| Source | `24e5329` |
 | Output | `results/phase3_3_report_v2_1/` |
 | Check | All 15 CSVs byte-identical to REPORT-V2; 64/64 verification; separate recomputation of category counts and coverages agrees exactly |
+
+## EXP-M2-DIAG — Profile-likelihood failure diagnostics
+
+| Field | Value |
+|---|---|
+| Research question | Why did 14 Phase 3.3 profile intervals fail, and is the cause numerical or statistical? |
+| Hypothesis | Warm-start state makes profile values path-dependent; brentq re-evaluation loses the sign change |
+| Dataset | The 14 non-computed tracks of EXP-P33-B200, rebuilt from the m3_identifiability_run1 archive (sha256 927237…) |
+| Configuration | Committed `profile_interval`, instrumented; dense memoryless profile, 81 points × 8 starts (seed 0) |
+| Source | `24e5329` (diagnostic script and profile code as committed) |
+| Environment | Windows 11, Python 3.12.4, NumPy 2.5.5, SciPy 1.18.1, pandas 3.1.2 |
+| Output | `results/milestone2_profile_diagnostics_v1/` |
+| Result | 8/11 upper failures reproduced; mechanism observed in all 8; 3 confined failures not reproduced |
+| Limitations | Environment differs from the run (SciPy 1.16.3); 3 failures not reproducible locally |
+
+## EXP-M2-COMPARE — Original vs robust profile interval
+
+| Field | Value |
+|---|---|
+| Research question | Does the path-consistent profiler fix the failures without changing successful intervals? |
+| Dataset | 14 failed tracks + 60 controls (4 per class × length, seed 20261221) |
+| Source | `24e5329` plus the uncommitted control-sampling fix in `examples/compare_profile_robust.py` |
+| Output | `results/milestone2_profile_comparison_v1/` |
+| Result | Robust ok 14/14 (13 cover truth); controls: 0 status changes, max end change 5.7e-4 |
+
+## EXP-M2-P33-CORRECTED — Phase 3.3 profile coverage with the 14 tracks recomputed
+
+| Field | Value |
+|---|---|
+| Output | `results/phase3_3_profile_corrected_v1/` (historical results unchanged) |
+| Result | Not computable 14 → 0; coverage changes ≤ 0.0007 per class |
+| Limitation | Other 3,586 tracks keep historical intervals (supported by the 60-control comparison, not a full rerun) |
 
 ---
 

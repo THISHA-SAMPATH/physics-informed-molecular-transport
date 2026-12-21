@@ -50,9 +50,9 @@ def main() -> None:
     hist = pd.concat([pd.read_csv(f) for f in sorted(shards)], ignore_index=True).sort_values("track_id")
     failed = hist[hist.profile_status != "ok"].assign(group="historical_failure")
     ok = hist[hist.profile_status == "ok"]
-    controls = (ok.groupby(["class", "n_frames"], group_keys=False)
-                .apply(lambda g: g.sample(n=min(args.controls_per_cell, len(g)), random_state=SEED))
-                .assign(group="control"))
+    controls = ok.groupby(["class", "n_frames"]).sample(n=args.controls_per_cell, random_state=SEED).assign(group="control")
+    if controls[["class", "n_frames"]].isna().any().any() or len(controls) != 15 * args.controls_per_cell:
+        raise SystemExit("control sample is malformed")
     sel = pd.concat([failed, controls], ignore_index=True)
     cfg = MechanisticFitConfig()
     t0 = time.time()

@@ -5,23 +5,21 @@ Last updated: 2026-12-21. Synthetic benchmark only; no experimental data analyse
 
 ## Current state
 
-* Branch `main`. Local history: `d99bc75` (benchmark source) and `3fd58f0` (report v2). These are
-  the user's rewrites of `20db374` and `7f32c6e` (same trees, attribution line removed from the
-  messages). `origin/main` still has the original two commits, so local `main` is 2 ahead and 2 behind;
-  publishing the rewrite needs a force-push, which is the user's decision. The v2.1 figure and report
-  edits are in `stash@{0}`. `CLAUDE.md` is untracked and stays outside research commits.
+* Branch `main`, in sync with `origin/main` at `24e5329` (Phase 3.3 v2.1 and Milestone 2 code).
+  History was rewritten by the user to remove attribution lines: `d99bc75` (benchmark source, was
+  `20db374`) and `3fd58f0` (report v2, was `7f32c6e`), same trees. `CLAUDE.md` is untracked and stays outside research commits.
 * Historical Phase 3.3 run at `D:\Downloads\phase3_3_B200_extract\phase3_3_full_B200` is
   unmodified (summary files keep their original 2026-12-21 15:17 timestamps).
-* Test suite (pytest, local Python 3.12.4): 252 passed, 1 skipped, 0 failed.
+* Test suite (pytest, local Python 3.12.4, 2026-12-21 after Milestone 2): 259 passed, 1 skipped, 0 failed (35 subtests).
 
 ## Milestones
 
 | # | Milestone | Status |
 |---|---|---|
 | 0 | Repository and research-state audit | Done 2026-12-21 |
-| 1 | Finalise Phase 3.3 reporting | Done pending commit of v2.1 figure revision and these status files |
-| 2 | Profile-likelihood numerical failures (11 tracks) | Next |
-| 3 | Confined undercoverage investigation | Not started |
+| 1 | Finalise Phase 3.3 reporting | Done 2026-12-21 (`24e5329`) |
+| 2 | Profile-likelihood numerical failures (14 tracks) | Done 2026-12-21; code in `24e5329`, final docs and a sampling fix uncommitted |
+| 3 | Confined undercoverage investigation | Next |
 | 4 | Directed bootstrap uncertainty investigation | Not started |
 | 5 | Literature review and research gap | Not started (earlier partial review: `docs/milestone2/01_literature_review_and_gap.md`) |
 | 6 | Experimental dataset identification | Not started |
@@ -51,24 +49,45 @@ Generated (git-ignored): `results/phase3_3_report_v2_1/`.
    misses have the true D below the interval. Cause unknown.
 2. Directed percentile bootstrap undercoverage; consistent with downward estimator bias plus bound
    effects, not yet tested directly.
-3. 11 profile-likelihood upper-endpoint failures; warm-start/bracketing mechanism is a hypothesis
-   (earlier replay evidence not archived).
+3. Profile-likelihood failures: resolved in Milestone 2 (mechanism reproduced; robust profiler added).
 4. Confined percentile bootstrap covers well on the common subset (0.944), which a simple bias
    argument does not predict. Unexplained.
 5. Earlier classification results (CNN 0.533 accuracy; some classical baselines near 1.0) are unverified and
    possibly affected by shortcuts; not re-audited yet.
 
+## Milestone 2 record (2026-12-21)
+
+Report: `docs/milestone2_profile/profile_likelihood_fix.md`.
+
+* 8 of the 11 upper-end failures reproduced locally. In all 8 the logged evaluations show the
+  mechanism: `brentq` re-evaluated the inner bracket end from a different warm start, reached a lower local optimum below the cutoff, and the sign change was lost.
+* The 3 confined "non-identifiable" failures were numerical as well; corrected, they give legitimate
+  confidence sets (2 open at the bound, 1 closed), all covering the truth.
+* New `profile_interval_robust` (path-consistent, cached evaluations). On the 14 tracks: 14/14 ok, 13 cover. On 60 controls:
+  no status change, max end change 5.7e-4.
+* Corrected Phase 3.3 profile coverage (versioned): not computable 14 → 0; coverage changes ≤ 0.0007.
+  The confined undercoverage is not a numerical-failure artefact.
+
+Committed in `24e5329`: `src/evaluation/profile_robust.py`, `tests/test_profile_robust.py`, both fixtures,
+`examples/diagnose_profile_failures.py`, and a first version of `examples/compare_profile_robust.py`.
+Uncommitted: the control-sampling fix in `examples/compare_profile_robust.py` (pandas 3 dropped the grouping columns
+in `groupby().apply`; the first run crashed before writing results; the reported results come from the fixed version),
+`examples/phase3_3_profile_corrected_coverage.py`, `docs/milestone2_profile/profile_likelihood_fix.md`, and updates to this file and the registry.
+Outputs (git-ignored): `results/milestone2_profile_diagnostics_v1/`, `results/milestone2_profile_comparison_v1/`,
+`results/phase3_3_profile_corrected_v1/`.
+
 ## Decisions needed from the user
 
-* Approval to commit the Milestone 1 revision (4 files listed above; `CLAUDE.md` excluded).
+* Approval to commit the remaining Milestone 2 files listed above (`CLAUDE.md` excluded).
 
-## Next actions (Milestone 2)
+## Next actions (Milestone 3: confined undercoverage)
 
-1. Load the 11 failed tracks: regenerate their increments from the benchmark archive via the same path as the runner.
-2. Reproduce one failure with the committed `profile_interval`; log every profiler evaluation
-   (psi, nuisance start, optimum, log-likelihood) to test the warm-start hypothesis directly.
-3. Write the regression test before changing code; add a corrected profiler alongside the original.
-4. Compare with a dense-grid profile; rerun only the affected tracks plus controls, into a new versioned directory.
+1. Write down the simulator's confined/OU model and noise model and the fitted OU likelihood side by side; check they agree term by term.
+2. Smallest discriminating experiment: simulate confined tracks from the fitted model's own generative
+   process at high noise, 10–35 frames, 3 noise levels, no gaps, about 200 tracks per cell. If coverage is still low there, the cause is
+   finite-sample behaviour or identifiability; if not, suspect a simulator–likelihood mismatch.
+3. Log D–σ–κ estimates and profile surfaces for missed tracks; check whether noise variance is being attributed to D.
+4. Use `profile_interval_robust` for all new profile computations.
 
 ## Active processes
 
