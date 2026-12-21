@@ -69,7 +69,17 @@ def shard_jobs(run_cfg: dict, max_shards: int | None, stride: int = 1) -> list[t
     return jobs[:max_shards] if max_shards else jobs
 
 
-def process_shard(job, zpath: str, n_boot: int, tracks_per_shard: int | None) -> tuple[str, pd.DataFrame, dict]:
+def replicate_frame(track_id: int, br, logd_star: np.ndarray) -> pd.DataFrame:
+    """One row per requested bootstrap replicate. All per-replicate fields must have length n_requested."""
+    cols = {"outcome": br.replicate_outcome, "log_D_star": logd_star, "log_sigma_star": br.replicate_log_sigma,
+            "converged": br.replicate_converged}
+    bad = {k: len(v) for k, v in cols.items() if len(v) != br.n_requested}
+    if bad:
+        raise RuntimeError(f"track {track_id}: per-replicate fields misaligned with n_requested={br.n_requested}: {bad}")
+    return pd.DataFrame({"track_id": track_id, "replicate": np.arange(br.n_requested), **cols})
+
+
+def process_shard(job, zpath: str, n_boot: int, tracks_per_shard: int | None) -> tuple[str, pd.DataFrame, pd.DataFrame, dict]:
     c_idx, cond, rep, name = job
     t0 = time.time()
     z, root, run_cfg = _archive(Path(zpath))
@@ -132,9 +142,7 @@ def process_shard(job, zpath: str, n_boot: int, tracks_per_shard: int | None) ->
         t2 = time.time()
         seed = int(np.random.SeedSequence([BOOT_ROOT_SEED, int(tid)]).generate_state(1)[0])
         br, logd_star = parametric_bootstrap(inc, cls, params, n_boot, seed, cfg)
-        rep_rows.append(pd.DataFrame({"track_id": int(tid), "replicate": np.arange(n_boot), "outcome": br.replicate_outcome,
-                                      "log_D_star": logd_star, "log_sigma_star": br.replicate_log_sigma,
-                                      "converged": br.replicate_converged}))
+        rep_rows.append(replicate_frame(int(tid), br, logd_star))
         row.update(boot_status=br.status, boot_n_requested=br.n_requested, boot_n_success=br.n_success,
                    boot_n_failed=br.n_failed, boot_n_D_at_lower_bound=br.n_D_at_lower_bound,
                    boot_n_D_at_upper_bound=br.n_D_at_upper_bound, boot_n_sigma_at_lower_bound=br.n_sigma_at_lower_bound,

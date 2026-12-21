@@ -151,6 +151,60 @@ class TestBootstrap(unittest.TestCase):
         self.assertEqual(r.status, "unreliable_failures")  # 25% > 10%
         self.assertTrue(r.failure_messages)
 
+    def test_simulation_failure_records_every_replicate(self) -> None:
+        # Force the covariance Cholesky to fail; the fitter must never be called.
+        from unittest import mock
+        import src.evaluation.profile_bootstrap as pb
+
+        inc = _inc(n=30, seed=12)
+        fit = fit_brownian(inc, CFG)
+
+        def never(sim, cfg):
+            raise AssertionError("fitter must not run when simulation is impossible")
+
+        with mock.patch.object(pb.np.linalg, "cholesky", side_effect=np.linalg.LinAlgError("forced")):
+            r, logd = parametric_bootstrap(inc, "brownian", dict(fit.params), 200, seed=3, fitter=never)
+        self.assertEqual(r.status, "simulation_failed")
+        self.assertEqual((r.n_requested, r.n_success, r.n_failed), (200, 0, 200))
+        self.assertEqual(r.replicate_outcome, ["simulation_failed"] * 200)
+        self.assertEqual(len(r.replicate_log_sigma), 200)
+        self.assertTrue(all(math.isnan(x) for x in r.replicate_log_sigma))  # no fabricated estimates
+        self.assertEqual(r.replicate_converged, [False] * 200)
+        self.assertEqual(logd.shape, (200,))
+        self.assertTrue(np.isnan(logd).all())
+        for v in (r.lower, r.upper, r.basic_lower, r.basic_upper, r.median_log_d):
+            self.assertTrue(math.isnan(v))
+        self.assertIn("forced", r.failure_messages[0])
+
+        # The runner's replicate table builds without a length mismatch and keeps all 200 rows.
+        sys.path.insert(0, str(REPO_ROOT / "examples"))
+        from run_phase3_3_interval_validation import replicate_frame
+
+        frame = replicate_frame(5, r, logd)
+        self.assertEqual(len(frame), 200)
+        self.assertEqual(list(frame.columns), ["track_id", "replicate", "outcome", "log_D_star", "log_sigma_star", "converged"])
+        self.assertTrue((frame.outcome == "simulation_failed").all())
+        self.assertTrue(frame.log_D_star.isna().all())
+        self.assertEqual(frame.replicate.tolist(), list(range(200)))
+
+    def test_successful_replicates_aligned_and_runner_frame(self) -> None:
+        # Existing success path: unchanged outcomes, lists aligned with n_requested, counts reconcile.
+        inc = _inc(n=30, seed=7)
+        fit = fit_brownian(inc, CFG)
+        r, logd = parametric_bootstrap(inc, "brownian", dict(fit.params), 40, seed=11)
+        self.assertEqual(r.status, "ok")
+        self.assertEqual(r.n_success + r.n_failed, r.n_requested)
+        self.assertEqual(len(r.replicate_outcome), 40)
+        self.assertEqual([o == "ok" for o in r.replicate_outcome], list(np.isfinite(logd)))
+        sys.path.insert(0, str(REPO_ROOT / "examples"))
+        from run_phase3_3_interval_validation import replicate_frame
+
+        frame = replicate_frame(9, r, logd)
+        np.testing.assert_array_equal(frame.log_D_star.to_numpy(), logd)
+        r.replicate_converged.pop()  # misalignment must be refused, never silently padded
+        with self.assertRaises(RuntimeError):
+            replicate_frame(9, r, logd)
+
     def test_not_computable_below_minimum(self) -> None:
         inc = _inc(n=30, seed=9)
         fit = fit_brownian(inc, CFG)

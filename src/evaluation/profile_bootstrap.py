@@ -209,7 +209,7 @@ class BootstrapResult:
     basic_upper: float = math.nan
     median_log_d: float = math.nan
     failure_messages: list[str] = field(default_factory=list)
-    # Per-replicate record (length n_requested): outcome is ok | exception | invalid_fit.
+    # Per-replicate record (length n_requested): outcome is ok | exception | invalid_fit | simulation_failed.
     replicate_outcome: list[str] = field(default_factory=list)
     replicate_log_sigma: list[float] = field(default_factory=list)
     replicate_converged: list[bool] = field(default_factory=list)
@@ -230,8 +230,15 @@ def parametric_bootstrap(inc: TrackIncrements, model: str, params: dict[str, Any
         model_moments(inc, model, params)
         np.linalg.cholesky(model_moments(inc, model, params)[0])
     except (np.linalg.LinAlgError, ValueError) as exc:
+        # No replicate can be simulated. Every requested replicate is recorded as failed, with no
+        # estimate (log D* and log sigma* stay NaN), so the per-replicate lists stay aligned with
+        # n_requested and n_success + n_failed == n_requested.
         out.status = "simulation_failed"
         out.failure_messages.append(repr(exc)[:120])
+        out.n_failed = n_boot
+        out.replicate_outcome = ["simulation_failed"] * n_boot
+        out.replicate_log_sigma = [math.nan] * n_boot
+        out.replicate_converged = [False] * n_boot
         return out, logd
     for b in range(n_boot):
         sim = simulate_increments(inc, model, params, rng)
