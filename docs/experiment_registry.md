@@ -92,6 +92,71 @@ full. Their details must be filled in from their own provenance files, not from 
 | Result | Pooled coverage full 0.654, κ known 0.868, σ known 0.944. High noise: 0.02–0.98, misses almost all below the interval. l̂ ≥ l(true) for all 900 high-noise fits. |
 | Limitations | 50 per cell; one D; no gaps; the pre-run prediction was partly wrong (short tracks fail even at small true κΔt) |
 
+## EXP-M4-DIRECTED — Directed D bias sources and interval methods
+
+| Field | Value |
+|---|---|
+| Research question | Why does the percentile bootstrap undercover on directed tracks? |
+| Hypothesis (pre-run) | D-hat biased low (sigma trade-off + drift dof); the bootstrap reproduces the bias; percentile doubles it |
+| Data | Freshly simulated, project simulator; D = 0.3, dt = 0.05, Pe = 4, no gaps; seed 20261223 |
+| Part A | n {10, 20, 35, 120} x {0.003, 0.1}, 300 tracks/cell; fit oracles full / sigma_known / drift_known / both_known |
+| Part B | n {20, 35} x {0.003, 0.1}, 60 tracks/cell, B = 200; percentile, basic, BC percentile, robust profile |
+| Source | `e14a4d4` + uncommitted `examples/m4_directed_bias.py` (hash recorded in provenance.json) |
+| Environment | Windows 11, Python 3.12.4, SciPy 1.18.1; 1,601 s |
+| Output | `results/m4_directed_bias_v1/` |
+| Result | Bias removed only with both oracles; percentile 0.55-0.72 (all misses above); basic 0.93-1.00 but width ~12.5 at n = 20; BC 0.70-0.87; profile 0.83-0.93 |
+| Limitations | One D, one Pe, no gaps; part B only n = 20 and 35 |
+
+## EXP-M7-SPOTON-INGEST — Spot-On real data ingestion and descriptive summary
+
+| Field | Value |
+|---|---|
+| Data | Zenodo 834781 (CC BY 4.0): CSV_U2OS_NLS_ExpA_PAJF549.zip (md5 c8dd3b262a169ce09e568da85d4d7311), CSV_U2OS_H2B_ExpA_PAJF549.zip (md5 7f15af17c880f5c87ee70a48c8f77585) |
+| Location | `data/raw/spoton_834781/v1/` (git-ignored) |
+| Source | uncommitted `src/data/spoton.py`, `examples/m7_spoton_ingest_summary.py` |
+| Output | `results/m7_spoton_ingest_v1/` |
+| Result | 158 files load; t = frame/100 Hz holds on every row. Median track length 1. NLS: MSD(1) and lag-1 covariance change systematically with excitation length (consistent with motion blur); H2B stable at sigma_lag1 of about 45-50 nm |
+| Limitations | No ground truth; no blur model yet; MTT selection; real interval about 9.95 ms vs nominal 10 ms |
+
+## EXP-M8-SPOTON-BLUR — Does motion blur explain the Spot-On excitation dependence?
+
+| Field | Value |
+|---|---|
+| Hypothesis (pre-run) | Blur explains it: blur-invariant CVE D constant across excitation; implied sigma^2 non-negative and not growing |
+| Data | Spot-On ExpA NLS (83 cells) + H2B (75 cells), as EXP-M7 |
+| Method | Per-cell CVE / MSD1 D from consecutive increments of tracks >= 3 or >= 10 points; R = tau/(6 dt); cell-bootstrap CIs (seed 20261224); Spearman vs pulse |
+| Source | uncommitted `src/physics/motion_blur.py`, `examples/m8_spoton_blur_consistency.py` |
+| Output | `results/m8_spoton_blur_v1/` (544 s) |
+| Result | **Hypothesis rejected.** NLS D_CVE 8.6 -> 5.1 (rho -0.81, p < 1e-4); implied sigma rises with pulse; >=10-point selection lowers D about 3.5x. H2B (>=10) no trend (p 0.45). |
+| Limitations | Selection (defocalisation, detection) not modelled; Brownian assumption; one dye and frame rate |
+
+## EXP-M11-METHOD — Identifiability-aware intervals: method implementation (no experiment yet)
+
+| Field | Value |
+|---|---|
+| Specification | `docs/milestone10_contribution/method_specification.md` (criteria S1–S4 pre-registered 2026-12-21) |
+| Source | uncommitted `src/uncertainty/identifiable_intervals.py`, `tests/test_identifiable_intervals.py` |
+| Status | Unit-tested only; development grid not run; confirmation grid must run once, after code freeze |
+
+## EXP-M12-SMOKE — Development-grid smoke run (pipeline and timing check, not a result)
+
+| Field | Value |
+|---|---|
+| Design | 360 cells (spec §6), 2 tracks/cell, 7 methods on identical tracks; seeds SeedSequence([20261225, cell, track]) |
+| Source | uncommitted `examples/m12_dev_grid.py`, `examples/m12_summarise.py`, `src/simulation/blurred.py`, `src/uncertainty/identifiable_intervals.py` |
+| Output | `results/m12_dev_grid_smoke_v1/` (1,908 s wall, 3 workers; 1.56 CPU-h) |
+| Use | Timing (7.8 CPU-s/track) and sanity checks only; no coverage conclusions (n = 2 per cell) |
+
+## EXP-M12-DEV — Development grid, full (planned; Kaggle CPU)
+
+| Field | Value |
+|---|---|
+| Design | 360 cells x 100 tracks; 9 methods (methods_version v2, incl. sigma_ext x0.5 / x2); seeds SeedSequence([20261225, cell, track]) |
+| Compute | about 104 CPU-h; 6 chunks (`--chunk k/6`, `--max-hours 10`) on Kaggle CPU, run by the user |
+| Code | `dist/m12_kaggle_bundle_v1/m12_bundle.zip` (manifest with SHA-256); notebook `kaggle/m12_dev_grid_kaggle.ipynb` |
+| Output | `results/m12_dev_grid_v1/` once downloaded; summary via `examples/m12_summarise.py` |
+| Role | Development only: may inform fixes; the pre-registered criteria S1-S4 are judged on the confirmation grid only |
+
 ---
 
 ## Backlog: earlier experiments not yet registered in full
