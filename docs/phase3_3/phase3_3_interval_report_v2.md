@@ -2,9 +2,19 @@
 
 Status: final reporting of a completed synthetic experiment. No biological claim is made.
 All numbers below are produced by `examples/report_phase3_3_intervals.py` from the saved
-per-track results; the full tables are in `results/phase3_3_report_v2/` (not tracked by git,
-regenerate with the command in §9). Where a number in this text and a CSV disagree, the CSV is
-authoritative.
+per-track results; the full tables and figures are in `results/phase3_3_report_v2_1/` (not tracked
+by git, regenerate with the command in §9). Where a number in this text and a CSV disagree, the CSV
+is authoritative.
+
+Revision history: v2 (commit 7f32c6e) first version. v2.1 (this text) revised the figures only
+(sample sizes, low-count markers, units, a new Figure 5) and added archive evidence on Fisher
+conditioning (Finding B). Every table is byte-identical between `results/phase3_3_report_v2/` and
+`results/phase3_3_report_v2_1/`. In addition, every class × method category count and coverage, the common-subset
+coverages and the confined noise breakdown were recomputed by a separate script, written
+independently of `interval_reporting.py`, with exact agreement.
+
+Finding labels in this report (A: directed bootstrap, B: Fisher at bound, C: profile failures,
+D: confined undercoverage) differ from the order used in some project notes; the content is the same.
 
 ## 1. What was run
 
@@ -89,12 +99,25 @@ for example, no directed 10-frame track is in it (`common_informative_by_class_l
 Coverage on this subset says how the methods behave *where all of them produce a usable interval*,
 not how they behave on the benchmark as a whole.
 
-### 3.3 Figures (in `results/phase3_3_report_v2/`)
+### 3.3 Figures (in `results/phase3_3_report_v2_1/`)
 
-* `fig1_coverage_by_length.png`: coverage by length, all computed intervals (top) and informative closed only (bottom; counts per point vary, down to 0–14 for the directed bootstrap at 10–20 frames).
-* `fig2_interval_categories_by_length.png`: category composition per class, method and length.
-* `fig3_estimator_bias_and_boundaries.png`: median estimation error of log D, fraction of tracks with D̂ at the lower bound, and fraction of bootstrap replicates at the lower bound, by length.
-* `fig4_coverage_by_noise.png`: coverage by noise level.
+All error bars are 95% Wilson intervals for a binomial proportion; tracks are treated as
+independent trials (each track has its own simulated parameters and noise).
+
+* `fig1_coverage_by_length.png`: coverage by length, all computed intervals (top; 240 tracks per
+  point minus not-computable) and informative closed only (bottom; count varies). Points from fewer
+  than 30 intervals are drawn hollow with their n and are not joined to the line. This is a display rule
+  only. Points with n = 0 (directed bootstrap at 10 frames) are absent.
+* `fig2_interval_categories_by_length.png`: category composition per class, method and length (240 tracks per bar).
+* `fig3_estimator_bias_and_boundaries.png`: median error of log D̂ for tracks with D̂ not at the bound
+  (solid) and for all tracks (dashed; the directed 10-frame value, −11.05, is off scale and annotated);
+  fraction of tracks with D̂ at the lower bound; fraction of bootstrap replicates with D* at the lower bound.
+* `fig4_coverage_by_noise.png`: coverage by noise level, pooled over lengths and gaps (400 tracks per point).
+* `fig5_confined_coverage_length_noise.png`: confined class, profile and Fisher coverage by length within
+  each noise level (80 tracks per point). This is the main evidence for Finding D.
+
+Interpretation of the figures: at 120 frames all methods for all classes are close to nominal. The
+departures are short-track phenomena (Figures 1 and 3), plus one strong noise interaction in the confined class (Figure 5).
 
 ## 4. Findings
 
@@ -135,6 +158,11 @@ pre-planned comparison, and any switch must be validated on new data.
 
 * 179 directed tracks (also 15 Brownian, 33 confined) have D̂ at a bound. For the 179 directed
   tracks, the Fisher interval is finite but has log-width 2,821 to 713,851 (median 75,097).
+* Evidence from the archived identifiability run (`results/archive/m3_identifiability_run1`, held-out
+  tracks): all 179 directed at-bound tracks have Fisher matrix status "ill_conditioned" (condition
+  number ≥ 2.2e8), with median SE(log D) 19,158. The same holds for the 15 Brownian at-bound tracks.
+  For confined, 22 of the 33 are "singular" and 11 "ill_conditioned". The finite SE is a numerical
+  by-product of a near-singular matrix, not a measure of uncertainty.
 * The original identifiability module already says that SEs at a bound are not interpreted. The
   historical summary nevertheless counted these as closed intervals; v2 classes them as
   uninformative closed. The historical coverage number (0.927 for directed Fisher) is unchanged,
@@ -266,7 +294,10 @@ Informative-closed subsets at short lengths can be very small (directed bootstra
   the track identifier, so results do not depend on the worker count.
 * **Integrity of inputs to this report:** the script re-checks the SHA-256 and row count of all 120
   main shard CSVs against their completion markers and refuses to run otherwise. Input hashes are
-  listed in `results/phase3_3_report_v2/provenance.json`.
+  listed in `results/phase3_3_report_v2_1/provenance.json`.
+* **Test counts:** with pytest the full suite gave 252 passed, 1 skipped (2026-12-21). The commit
+  message of 7f32c6e records 251 passed, 2 skipped from a separate run (apparently
+  `python -m unittest discover`); the runners count skips differently. Neither run had failures.
 * **Verification:** `verification_of_investigation_claims.csv` checks 64 numbers from the earlier
   investigation and the historical summary against the saved outputs: 64/64 agree.
 * The historical run directory and its `summary_20261221T151754` were not modified.
@@ -281,8 +312,8 @@ From the repository root in PowerShell:
 ```
 
 Expected: 14 tests pass; the script prints `verification: 64/64 claims agree`; every CSV and PNG in
-the new directory is byte-identical to `results/phase3_3_report_v2/` (only `provenance.json` differs,
-by its timestamps). Runtime under one minute on the 8 GB laptop.
+the new directory is byte-identical to `results/phase3_3_report_v2_1/` (only `provenance.json` differs,
+by its timestamps). Runtime under one minute on the 8 GB laptop (about 8 s measured).
 
 ## 10. Open items carried forward
 

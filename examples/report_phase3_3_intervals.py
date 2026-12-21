@@ -43,6 +43,10 @@ METHOD_LABELS = {"fisher_wald": "Fisher (Wald)", "profile": "Profile likelihood"
 CAT_COLORS = {"informative_closed": "#2a7f62", "uninformative_closed": "#e0a030",
               "open_or_infinite": "#8a8fc7", "not_computable": "#c0392b"}
 LENGTH_TICKS = [10, 20, 35, 60, 120]
+# Display rule only (no effect on any table): a coverage point estimated from fewer than this many
+# intervals is drawn as a hollow marker with its count, and is not joined to the line.
+MIN_N_SOLID = 30
+UNITS_NOTE = "log D = natural log of D; D in simulator units (length$^2$/time), no physical calibration"
 
 
 def _sha256(path: Path) -> str:
@@ -187,7 +191,8 @@ def verification_table(df, by_class, est, bnd, pfail, hist_by_model=None) -> pd.
     return pd.DataFrame(chk)
 
 
-def make_figures(out: Path, by_len: pd.DataFrame, est: pd.DataFrame, bnd: pd.DataFrame, by_noise: pd.DataFrame) -> list[str]:
+def make_figures(out: Path, by_len: pd.DataFrame, est: pd.DataFrame, bnd: pd.DataFrame, by_noise: pd.DataFrame,
+                 by_len_noise: pd.DataFrame | None = None) -> list[str]:
     import matplotlib
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
@@ -203,8 +208,16 @@ def make_figures(out: Path, by_len: pd.DataFrame, est: pd.DataFrame, bnd: pd.Dat
                 s = by_len[(by_len["class"] == cls) & (by_len.method == m)].sort_values("n_frames")
                 x = s.n_frames * (1 + 0.03 * (k - 1.5))
                 y = s[col]
+                n = s.n_tracks - s.n_not_computable if col == "coverage_defined" else s.n_informative_closed
                 yerr = [(y - s[col + "_ci_low"]).clip(lower=0), (s[col + "_ci_high"] - y).clip(lower=0)]
-                ax.errorbar(x, y, yerr=yerr, marker="o", ms=4, capsize=2, lw=1.2, label=METHOD_LABELS[m])
+                solid = (n >= MIN_N_SOLID).to_numpy()
+                line = ax.errorbar(x[solid], y[solid], yerr=[e[solid] for e in yerr], marker="o", ms=4, capsize=2, lw=1.2,
+                                   label=METHOD_LABELS[m])
+                for xi, yi, ni in zip(x[~solid], y[~solid], n[~solid]):
+                    if ni > 0:
+                        ax.plot(xi, yi, marker="o", mfc="none", ms=6, color=line[0].get_color(), ls="none")
+                        ax.annotate(f"n={int(ni)}", (xi, yi), textcoords="offset points", xytext=(4, -10), fontsize=7,
+                                    color=line[0].get_color())
             ax.axhline(0.95, color="k", ls="--", lw=0.7)
             ax.set_title(f"{cls}: {title}", fontsize=10)
             ax.set_xscale("log")
@@ -215,8 +228,9 @@ def make_figures(out: Path, by_len: pd.DataFrame, est: pd.DataFrame, bnd: pd.Dat
             if j == 0:
                 ax.set_ylabel("empirical coverage (95% Wilson CI)")
     axes[0, 0].legend(fontsize=8, loc="lower right")
-    fig.suptitle("Phase 3.3: coverage of nominal 95% intervals for log D (240 tracks per class and length; "
-                 "bottom row uses fewer tracks, see tables)", fontsize=11)
+    fig.suptitle("Phase 3.3: empirical coverage of nominal 95% intervals for log D. Top: 240 tracks per point, minus "
+                 "not-computable intervals.\nBottom: informative closed intervals only (count varies); hollow markers = "
+                 f"fewer than {MIN_N_SOLID} intervals, with n shown. Error bars: 95% Wilson intervals.", fontsize=10)
     fig.tight_layout()
     fig.savefig(out / "fig1_coverage_by_length.png", dpi=150)
     plt.close(fig)
@@ -251,11 +265,18 @@ def make_figures(out: Path, by_len: pd.DataFrame, est: pd.DataFrame, bnd: pd.Dat
     fig, axes = plt.subplots(1, 3, figsize=(15, 4.5))
     for cls in CLASSES:
         s = est[est["class"] == cls].sort_values("n_frames")
-        axes[0].plot(s.n_frames, s.median_log_error, marker="o", label=cls)
+        ln = axes[0].plot(s.n_frames, s.median_log_error_D_hat_not_at_bound, marker="o", label=f"{cls}, D-hat not at bound")
+        axes[0].plot(s.n_frames, s.median_log_error.clip(lower=-1.5), marker="x", ls="--", color=ln[0].get_color(),
+                     label=f"{cls}, all tracks")
         axes[1].plot(s.n_frames, s.n_D_hat_at_lower_bound / s.n_tracks, marker="o", label=cls)
         b = bnd[bnd["class"] == cls].sort_values("n_frames")
         axes[2].plot(b.n_frames, b.frac_replicates_D_at_lower, marker="o", label=cls)
     axes[0].axhline(0, color="k", lw=0.7)
+    axes[0].set_ylim(-1.6, 2.3)
+    d10 = est[(est["class"] == "directed") & (est.n_frames == 10)].median_log_error
+    if len(d10) and float(d10.iloc[0]) < -1.5:
+        axes[0].annotate(f"directed, all tracks, 10 frames:\nmedian {float(d10.iloc[0]):.2f} (off scale; >50% at bound)",
+                         (10, -1.5), textcoords="offset points", xytext=(8, 12), fontsize=7)
     axes[0].set_ylabel("median of log D-hat − log D-true")
     axes[1].set_ylabel("fraction of tracks with D-hat at lower bound")
     axes[2].set_ylabel("fraction of bootstrap replicates with D* at lower bound")
@@ -264,7 +285,8 @@ def make_figures(out: Path, by_len: pd.DataFrame, est: pd.DataFrame, bnd: pd.Dat
         ax.set_xticks(LENGTH_TICKS, [str(t) for t in LENGTH_TICKS])
         ax.set_xlabel("trajectory length (frames)")
         ax.legend(fontsize=8)
-    fig.suptitle("Finite-sample behaviour of the D estimator (oracle model; 240 tracks per point)", fontsize=11)
+    fig.suptitle("Finite-sample behaviour of the D estimator (oracle model; 240 tracks per point; "
+                 "48,000 bootstrap replicates per point in the right panel)\n" + UNITS_NOTE, fontsize=10)
     fig.tight_layout()
     fig.savefig(out / "fig3_estimator_bias_and_boundaries.png", dpi=150)
     plt.close(fig)
@@ -285,12 +307,39 @@ def make_figures(out: Path, by_len: pd.DataFrame, est: pd.DataFrame, bnd: pd.Dat
         ax.set_xticks(range(3), order)
         ax.set_title(f"{cls} (400 tracks per noise level)", fontsize=10)
         ax.set_xlabel("localisation-noise condition")
-    axes[0].set_ylabel("coverage, all computed intervals")
+    axes[0].set_ylabel("coverage, all computed intervals (95% Wilson CI)")
     axes[0].legend(fontsize=8)
+    fig.suptitle("Coverage by localisation-noise condition, pooled over lengths and gap conditions", fontsize=10)
     fig.tight_layout()
     fig.savefig(out / "fig4_coverage_by_noise.png", dpi=150)
     plt.close(fig)
     names.append("fig4_coverage_by_noise.png")
+
+    # Figure 5: confined class, coverage by length within each noise level (80 tracks per point).
+    if by_len_noise is not None:
+        fig, axes = plt.subplots(1, 2, figsize=(12, 4.3), sharey=True)
+        for ax, m in zip(axes, ("profile", "fisher_wald")):
+            for k, nz in enumerate(order):
+                s = by_len_noise[(by_len_noise["class"] == "confined") & (by_len_noise.method == m)
+                                 & (by_len_noise.noise == nz)].sort_values("n_frames")
+                y = s.coverage_defined
+                ax.errorbar(s.n_frames * (1 + 0.03 * (k - 1)), y,
+                            yerr=[(y - s.coverage_defined_ci_low).clip(lower=0), (s.coverage_defined_ci_high - y).clip(lower=0)],
+                            marker="o", capsize=2, label=f"{nz} noise")
+            ax.axhline(0.95, color="k", ls="--", lw=0.7)
+            ax.set_xscale("log")
+            ax.set_xticks(LENGTH_TICKS, [str(t) for t in LENGTH_TICKS])
+            ax.set_xlabel("trajectory length (frames)")
+            ax.set_title(f"confined: {METHOD_LABELS[m]}", fontsize=10)
+            ax.set_ylim(0, 1.02)
+        axes[0].set_ylabel("coverage, all computed intervals (95% Wilson CI)")
+        axes[0].legend(fontsize=8)
+        fig.suptitle("Confined motion: coverage by length and noise (80 tracks per point, pooled over gap conditions)",
+                     fontsize=10)
+        fig.tight_layout()
+        fig.savefig(out / "fig5_confined_coverage_length_noise.png", dpi=150)
+        plt.close(fig)
+        names.append("fig5_confined_coverage_length_noise.png")
     return names
 
 
@@ -351,7 +400,7 @@ def main() -> None:
     for k, t in res.items():
         t.to_csv(out / f"{k}.csv", index=False, lineterminator="\n")
     figs = make_figures(out, res["by_class_length"], res["estimator_by_class_length"],
-                        res["bootstrap_boundaries_by_class_length"], res["by_class_noise"])
+                        res["bootstrap_boundaries_by_class_length"], res["by_class_noise"], res["by_class_length_noise"])
 
     hist_runs = [json.loads(line) for line in (run_dir / "provenance_runs.jsonl").read_text(encoding="utf-8").splitlines()
                  if line.strip()]
