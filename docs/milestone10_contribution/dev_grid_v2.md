@@ -54,8 +54,23 @@ Cells here have 100 tracks, so the eligibility limit was lowered from 100 to 50 
 
 No code or criterion was changed after seeing these results.
 
-## Bootstrap baseline (incomplete)
+## Bootstrap baselines (complete, 2026-12-23)
 
-14 of 54 cells so far, all confined with n = 35 or 120. On the same 560 tracks: percentile 0.952 with median width 1.77, basic 0.770. The full method with
-sigma free has 0.964 at width 1.42, and with sigma known 0.957 reported at width 0.88. **The percentile bootstrap may therefore match the method's
-coverage**, with wider intervals and a much higher cost. No conclusion until all 54 cells are in.
+54 cells without gaps or blur, first 40 tracks each (2,160 tracks), B = 200; all runs `ok`. Every method is scored on the same tracks, counting one-sided
+intervals. The bootstrap uses plain ML with sigma free, so "full, sigma free" is the equal-information comparison.
+
+| Class | Tracks | Percentile bootstrap | Basic bootstrap | Full, sigma free | Full, sigma known | Plain profile |
+|---|---|---|---|---|---|---|
+| Brownian | 360 | 0.925 | 0.900 | 0.958 | 0.956 | 0.958 |
+| Directed | 720 | 0.660 | 0.706 | 0.967 | 0.951 | 0.825 |
+| Confined | 1,080 | 0.931 | 0.662 | 0.961 | 0.937 | 0.688 |
+
+* **Directed:** the percentile bootstrap fails on short tracks: 0.338 at 10 frames, 0.704 at 35, 0.938 at 120. All 245 misses lie below the true D, which fits
+  the drift bias of ML that REML removes.
+* **Confined:** the percentile bootstrap covers fairly well (0.931, Wilson 0.914 to 0.944), but often by returning very wide intervals: median width 16.5
+  in log D at 10 frames, close to the whole allowed range (20.7). The full method reports such tracks as one-sided or not identified. At 120 frames the
+  coverages are similar (0.944 against 0.963) and the widths are 1.44 against 1.21.
+* **Brownian:** differences are small. Without gaps or blur, the plain profile does as well as the full method.
+* Widths are not directly comparable where many tracks are not closed: the bootstrap width includes every track, the full method's only its closed intervals.
+
+Some cells reuse conditions that shaped the method, so this is still development evidence. The bootstrap is not part of the confirmation run.

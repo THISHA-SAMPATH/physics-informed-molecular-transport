@@ -184,15 +184,16 @@ full. Their details must be filled in from their own provenance files, not from 
 
 ---
 
-## EXP-M12-BOOT — Bootstrap baselines (running since 2026-12-22)
+## EXP-M12-BOOT — Bootstrap baselines (complete, 2026-12-23)
 
 | Field | Value |
 |---|---|
 | Design | 54 development cells (no gaps, no blur; n 10/35/120; x 0.1/1/3), first 40 tracks each, B = 200; same tracks as the grid |
 | Code | `examples/m12_bootstrap_subset.py`; comparison with the grid by `examples/m12_compare_bootstrap.py` |
-| Output | `results/m12_bootstrap_v1/` (about 25 CPU-h, local) |
+| Output | `results/m12_bootstrap_v1/`: 54 of 54 cells, 4,320 rows, all `ok`; 36,580 s with 5 workers, local; `comparison/` |
+| Result | Coverage, percentile / basic: Brownian 0.925 / 0.900; directed 0.660 / 0.706; confined 0.931 / 0.662. Details in `docs/milestone10_contribution/dev_grid_v2.md` |
 
-## EXP-M13-CONF — Confirmation grid (code frozen 2026-12-22, not run)
+## EXP-M13-CONF — Confirmation grid (run and scored once, 2026-12-23)
 
 | Field | Value |
 |---|---|
@@ -201,7 +202,9 @@ full. Their details must be filled in from their own provenance files, not from 
 | Crash check | `results/m13_confirmation_smoke/`: 124 cells, 1 track each, separate seed, 0 exceptions. Not confirmation data |
 | Freeze | `docs/milestone13_confirmation/code_freeze.json`: SHA-256 of 61 files (all of `src`, the runners and the scoring code) |
 | Kaggle | `dist/m13_kaggle_bundle_v1/m13_bundle.zip`, fingerprint 2ff448c8a443f303ec6723276259d9e93e472810a7a21e2f3ee990b348c2de90; notebook `kaggle/m13_confirmation_kaggle.ipynb`; instructions `kaggle/README_m13_kaggle.md` |
-| Compute | At most about 104 CPU-h (measured under load), 6 chunks |
+| Compute | 6 Kaggle chunks, 7,844 to 11,349 s each |
+| Output | `results/m13_confirmation_v1/`: 124 of 124 cells, 309,600 rows, 0 exceptions; scores copied to `docs/milestone13_confirmation/` |
+| Result | S1 passed, S2 passed, S3 not supported overall (confined 5 of 6 tests, Brownian and directed 0 of 8), S4: 6 failing cells of 206. `docs/milestone13_confirmation/confirmation_results.md` |
 
 ---
 

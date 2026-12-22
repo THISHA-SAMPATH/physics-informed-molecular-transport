@@ -1,7 +1,7 @@
 # Project status
 
 Project: Physics-Informed AI for Understanding Intracellular Molecular Transport.
-Last updated: 2026-12-21. Synthetic benchmark only; no experimental data analysed yet.
+Last updated: 2026-12-23. Synthetic benchmark only; no experimental data analysed yet.
 
 ## Current state
 
@@ -28,7 +28,9 @@ Last updated: 2026-12-21. Synthetic benchmark only; no experimental data analyse
 | 9 | Fair baselines | Defined in the spec (§4); run with the development grid |
 | 10 | Select the contribution | Done 2026-12-21: user chose A (identifiability-aware, coverage-validated D intervals); spec `docs/milestone10_contribution/method_specification.md` (`18107ef`) |
 | 11 | Implementation | Core module, blur simulator, grid runner and summariser tested; smoke run done; Kaggle setup (`18107ef`) |
-| 12–17 | Ablation, validation, interpretation, manuscript, repository package, UTRIP materials | Not started |
+| 12 | Ablations | Done 2026-12-23 on the development grid, with bootstrap baselines: `docs/milestone10_contribution/dev_grid_v2.md` |
+| 13 | Independent validation | Done 2026-12-23: S1 and S2 passed, S3 not supported overall; `docs/milestone13_confirmation/confirmation_results.md` |
+| 14–17 | Interpretation, manuscript, repository package, UTRIP materials | Not started |
 
 ## Milestone 1 record (2026-12-21)
 
@@ -185,13 +187,11 @@ are recomputed. Corrected Phase 3.3 coverage: Brownian 0.942, directed 0.837, co
 ## Next actions
 
 1. Development grid **v2**: done 2026-12-22, `results/m12_dev_grid_v2/`, write-up `docs/milestone10_contribution/dev_grid_v2.md`.
-2. Bootstrap baselines (54 cells, 40 tracks each): started locally 2026-12-22, output `results/m12_bootstrap_v1/`. When all cells are in, compare them
-   with the grid using `examples/m12_compare_bootstrap.py`.
-3. Code frozen 2026-12-22 with user approval. **Do not edit `src/` or the frozen `examples/` files until the confirmation is scored.** The user runs the
-   confirmation grid **once** on Kaggle (`kaggle/README_m13_kaggle.md`). The runner and the scoring script are
-   ready and tested (spec amendment A2).
+2. Bootstrap baselines: done 2026-12-23, `results/m12_bootstrap_v1/`, compared in `docs/milestone10_contribution/dev_grid_v2.md`.
+3. Confirmation grid: run once and scored 2026-12-23, `docs/milestone13_confirmation/confirmation_results.md`. S1 and S2 passed; S3 is not supported overall.
+   The method and these scores are final: any later method change needs a new version and new confirmation data.
 4. D2 download (1.17 GB): still pending approval.
 
 ## Active processes
 
-Bootstrap baselines (laptop, 5 workers), 14 of 54 cells finished on 2026-12-22 evening.
+None started by Claude.

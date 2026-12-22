@@ -1,0 +1,276 @@
+{
+ "S1": [
+  {
+   "class": "brownian",
+   "method": "full_ext",
+   "n_cells": 36,
+   "n_eligible": 36,
+   "n_pass": 36,
+   "share": 1.0,
+   "pass": true
+  },
+  {
+   "class": "brownian",
+   "method": "full_known",
+   "n_cells": 36,
+   "n_eligible": 36,
+   "n_pass": 35,
+   "share": 0.9722222222222222,
+   "pass": true
+  },
+  {
+   "class": "confined",
+   "method": "full_ext",
+   "n_cells": 36,
+   "n_eligible": 31,
+   "n_pass": 31,
+   "share": 1.0,
+   "pass": true
+  },
+  {
+   "class": "confined",
+   "method": "full_known",
+   "n_cells": 36,
+   "n_eligible": 31,
+   "n_pass": 30,
+   "share": 0.967741935483871,
+   "pass": true
+  },
+  {
+   "class": "directed",
+   "method": "full_ext",
+   "n_cells": 36,
+   "n_eligible": 36,
+   "n_pass": 34,
+   "share": 0.9444444444444444,
+   "pass": true
+  },
+  {
+   "class": "directed",
+   "method": "full_known",
+   "n_cells": 36,
+   "n_eligible": 36,
+   "n_pass": 34,
+   "share": 0.9444444444444444,
+   "pass": true
+  }
+ ],
+ "S2": [
+  {
+   "regime": "confined",
+   "method": "full_known",
+   "coverage": 0.9769938650306749,
+   "ci": [
+    0.9623906737988618,
+    0.9860092659037206
+   ],
+   "n_identified": 652,
+   "plain_coverage": 0.3183098591549296,
+   "plain_ci": [
+    0.2851019843923524,
+    0.3534732246936673
+   ],
+   "plain_n_identified": 710,
+   "coverage_reported": 0.8944055944055944,
+   "plain_coverage_reported": 0.253411306042885,
+   "pass": true
+  },
+  {
+   "regime": "confined",
+   "method": "full_ext",
+   "coverage": 0.9940476190476191,
+   "ci": [
+    0.9847960674759344,
+    0.9976828724201816
+   ],
+   "n_identified": 672,
+   "plain_coverage": 0.3183098591549296,
+   "plain_ci": [
+    0.2851019843923524,
+    0.3534732246936673
+   ],
+   "plain_n_identified": 710,
+   "coverage_reported": 0.9845644983461963,
+   "plain_coverage_reported": 0.253411306042885,
+   "pass": true
+  },
+  {
+   "regime": "directed",
+   "method": "full_known",
+   "coverage": 0.9517889630078835,
+   "ci": [
+    0.9439378865431374,
+    0.9585887905143233
+   ],
+   "n_identified": 3298,
+   "plain_coverage": 0.8696726374305127,
+   "plain_ci": [
+    0.8523945279231544,
+    0.8852006287040681
+   ],
+   "plain_n_identified": 1619,
+   "coverage_reported": 0.9366666666666666,
+   "plain_coverage_reported": 0.7055555555555556,
+   "pass": true
+  },
+  {
+   "regime": "directed",
+   "method": "full_ext",
+   "coverage": 0.9551407989521938,
+   "ci": [
+    0.9472100864382162,
+    0.9619279566675738
+   ],
+   "n_identified": 3054,
+   "plain_coverage": 0.8696726374305127,
+   "plain_ci": [
+    0.8523945279231544,
+    0.8852006287040681
+   ],
+   "plain_n_identified": 1619,
+   "coverage_reported": 0.9427777777777778,
+   "plain_coverage_reported": 0.7055555555555556,
+   "pass": true
+  }
+ ],
+ "S3": [
+  {
+   "class": "brownian",
+   "method": "full_ext",
+   "variable": "reduced_noise",
+   "expected_sign": 1,
+   "rho": NaN,
+   "p": NaN,
+   "pass": false,
+   "note": "constant rate"
+  },
+  {
+   "class": "brownian",
+   "method": "full_ext",
+   "variable": "n_frames",
+   "expected_sign": -1,
+   "rho": NaN,
+   "p": NaN,
+   "pass": false,
+   "note": "constant rate"
+  },
+  {
+   "class": "brownian",
+   "method": "full_known",
+   "variable": "reduced_noise",
+   "expected_sign": 1,
+   "rho": NaN,
+   "p": NaN,
+   "pass": false,
+   "note": "constant rate"
+  },
+  {
+   "class": "brownian",
+   "method": "full_known",
+   "variable": "n_frames",
+   "expected_sign": -1,
+   "rho": NaN,
+   "p": NaN,
+   "pass": false,
+   "note": "constant rate"
+  },
+  {
+   "class": "confined",
+   "method": "full_ext",
+   "variable": "reduced_noise",
+   "expected_sign": 1,
+   "rho": 0.6732941068330843,
+   "p": 3.4011300912438167e-06,
+   "pass": true
+  },
+  {
+   "class": "confined",
+   "method": "full_ext",
+   "variable": "kappa_dt",
+   "expected_sign": 1,
+   "rho": 0.2804482642582264,
+   "p": 0.04878588823799492,
+   "pass": true
+  },
+  {
+   "class": "confined",
+   "method": "full_ext",
+   "variable": "n_frames",
+   "expected_sign": -1,
+   "rho": -0.3649449216747443,
+   "p": 0.014316696004909445,
+   "pass": true
+  },
+  {
+   "class": "confined",
+   "method": "full_known",
+   "variable": "reduced_noise",
+   "expected_sign": 1,
+   "rho": 0.5260722588802248,
+   "p": 0.000491403554266759,
+   "pass": true
+  },
+  {
+   "class": "confined",
+   "method": "full_known",
+   "variable": "kappa_dt",
+   "expected_sign": 1,
+   "rho": 0.20122416609211458,
+   "p": 0.11963361047360624,
+   "pass": false
+  },
+  {
+   "class": "confined",
+   "method": "full_known",
+   "variable": "n_frames",
+   "expected_sign": -1,
+   "rho": -0.4407632439266749,
+   "p": 0.0035667138864730503,
+   "pass": true
+  },
+  {
+   "class": "directed",
+   "method": "full_ext",
+   "variable": "reduced_noise",
+   "expected_sign": 1,
+   "rho": NaN,
+   "p": NaN,
+   "pass": false,
+   "note": "constant rate"
+  },
+  {
+   "class": "directed",
+   "method": "full_ext",
+   "variable": "n_frames",
+   "expected_sign": -1,
+   "rho": NaN,
+   "p": NaN,
+   "pass": false,
+   "note": "constant rate"
+  },
+  {
+   "class": "directed",
+   "method": "full_known",
+   "variable": "reduced_noise",
+   "expected_sign": 1,
+   "rho": NaN,
+   "p": NaN,
+   "pass": false,
+   "note": "constant rate"
+  },
+  {
+   "class": "directed",
+   "method": "full_known",
+   "variable": "n_frames",
+   "expected_sign": -1,
+   "rho": NaN,
+   "p": NaN,
+   "pass": false,
+   "note": "constant rate"
+  }
+ ],
+ "S4": {
+  "n_failing_cells": 6,
+  "n_not_eligible": 10
+ }
+}
