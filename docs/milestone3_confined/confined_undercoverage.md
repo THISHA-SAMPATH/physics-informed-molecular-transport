@@ -1,5 +1,9 @@
 # Milestone 3 — Why profile intervals for log D undercover on confined tracks
 
+> **Correction notice (2026-12-22).** The profiler used here ends some intervals too early, so the coverages below are partly
+> biased low, and the conclusion that the undercoverage is not numerical is only partly right. The aliasing mechanism
+> stands. See `docs/milestone10_contribution/profiler_defect.md`. The numbers below have not been recomputed.
+
 Status: diagnosis complete (pilot scale, 50 tracks per cell). Synthetic data only. No method change has been made.
 
 ## 1. The observation

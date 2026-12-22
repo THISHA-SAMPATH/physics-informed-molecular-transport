@@ -1,6 +1,10 @@
 """Identifiability-aware profile intervals for log D (Milestone 10/11; see
 docs/milestone10_contribution/method_specification.md).
 
+SUPERSEDED SEARCH: ``fit`` and ``profile_identifiable`` optimise locally and can end an interval too early
+(docs/milestone10_contribution/profiler_defect.md). Use ``src.uncertainty.global_profile.profile_global``. They are
+kept to reproduce the v1 outputs. ``IntervalSpec`` and ``TrackLikelihood`` are still current.
+
 Components, each switchable for ablation:
   * REML for linear mean parameters (drift; experimental for the OU offset),
   * sigma information: "free", "known" or "external" (log-normal penalty around sigma_ext),
@@ -215,6 +219,10 @@ class IdentifiableInterval:
     n_evals: int = 0
     n_multimodal: int = 0
     notes: list[str] = field(default_factory=list)
+    lower_crossing: float = math.nan  # where the likelihood crosses the cutoff, before any kappa-bound rule
+    upper_crossing: float = math.nan
+    log_kappa_hat: float = math.nan
+    log_sigma_hat: float = math.nan
 
     def as_dict(self) -> dict[str, Any]:
         return {k: (";".join(v) if isinstance(v, list) else v) for k, v in self.__dict__.items()}

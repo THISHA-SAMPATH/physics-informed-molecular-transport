@@ -125,3 +125,21 @@ Not claimed in any case: biological validity, population-level D, or superiority
 About 0.2–1 s per profile. The development grid needs about 10⁵ profiles, i.e. hours on the laptop for one variant.
 Plan: develop locally on small samples, then run the full development and confirmation grids on Google Colab (free tier),
 with a cost and time estimate given before each run.
+
+## 9. Amendment A1 (2026-12-22, before any confirmation-grid data exist)
+
+Reason: defects found in the development run (`profiler_defect.md`). The success criteria S1-S4 are unchanged.
+
+1. **Search (replaces §3.4).** The cached local profiler is replaced by a global search over (log D, log kappa, log sigma)
+   (`src/uncertainty/global_profile.py`). The cutoff is unchanged. The interval is the hull of the likelihood region.
+2. **Kappa-bound rule (extends §3.5).** If an interval end is reached only because kappa is at its upper bound, that end counts as open
+   (`open_at_kappa_bound`) and is set to the D bound. Reason: as kappa grows the data constrain only D/kappa, so an upper end there
+   comes from our bound and not from the data. More confined tracks will be `bounded_one_side` than before.
+3. **Wald baseline (§4).** Uses the analytic Fisher information and the Phase 3.3 rules instead of finite differences. An interval wider than
+   the allowed D range counts as `not_identified`.
+4. **Ablations (§5).** "-robust profiler" is dropped, because the old profiler is defective. The v1 output documents its effect.
+5. **Reporting.** Coverage over `identified` intervals is always shown with coverage over all reported intervals and the share of
+   each category, so that labelling more tracks as open cannot pass for better coverage.
+
+The rule in item 2 was prompted by development data. That is what the development grid is for; it can only be judged on
+the confirmation grid.

@@ -15,8 +15,8 @@ Methods (all on the same track):
   abl_noreml    full_known without REML
   abl_sigmafree full without sigma information (sigma free)
   abl_noblur    full_known with R = 0 (only when the true R > 0)
-  plain         no REML, sigma free, no blur (Phase 3.3 setting, robust profiler)
-  wald_plain    Wald interval on log D from the observed information of the plain fit
+  plain         no REML, sigma free, no blur (Phase 3.3 setting)
+  wald_plain    Wald interval on log D from the analytic Fisher information at the plain ML estimate
 
     .\\.venv\\Scripts\\python.exe examples\\m12_dev_grid.py --out results\\m12_dev_grid_smoke --tracks-per-cell 2
 """
@@ -39,13 +39,17 @@ REPO_ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(REPO_ROOT))
 
 from src.data.run_provenance import collect_provenance, write_json_atomic  # noqa: E402
-from src.physics.gaussian_models import MechanisticFitConfig, increments_from_track  # noqa: E402
+from src.physics.gaussian_models import (MechanisticFitConfig, gaussian_loglik, increments_from_track,  # noqa: E402
+                                         ou_increment_moments)
+from src.reliability.identifiability import (analyse_fisher, brownian_fisher_terms, confined_fisher_terms,  # noqa: E402
+                                             directed_fisher_terms, gaussian_fisher)
 from src.simulation.blurred import simulate_blurred_drift_diffusion  # noqa: E402
 from src.simulation.models import apply_localization_noise, simulate_confined_ou  # noqa: E402
-from src.uncertainty.identifiable_intervals import (IntervalSpec, TrackLikelihood, fit,  # noqa: E402
-                                                    profile_identifiable)
+from src.uncertainty.global_profile import TrackSpectra, profile_global  # noqa: E402
+from src.uncertainty.identifiable_intervals import IntervalSpec  # noqa: E402
 
-SOURCES = ["examples/m12_dev_grid.py", "src/uncertainty/identifiable_intervals.py", "src/simulation/blurred.py",
+SOURCES = ["examples/m12_dev_grid.py", "src/uncertainty/global_profile.py", "src/uncertainty/identifiable_intervals.py",
+           "src/reliability/identifiability.py", "src/simulation/blurred.py",
            "src/simulation/models.py", "src/physics/gaussian_models.py", "src/physics/motion_blur.py"]
 ROOT_SEED = 20261225
 DT = 0.05
@@ -53,7 +57,7 @@ D_RANGE = (0.05, 1.0)
 P_MISS = 0.2
 EXT_LOG_SD = 0.2
 SIGMA_MISSPEC = (0.5, 2.0)
-METHODS_VERSION = "v2: 7 methods + full_ext_s0.5, full_ext_s2"
+METHODS_VERSION = "v3: global-search profiles, kappa-bound rule, analytic Fisher Wald; 9 methods"
 Z95 = 1.959963984540054
 
 # Measured CPU-seconds per track (all 9 methods), by class and length, from the smoke run
@@ -120,31 +124,53 @@ def simulate(cell: dict, rng: np.random.Generator):
     return increments_from_track(f, obs[f, 0], obs[f, 1], f * DT), d, sigma
 
 
-def wald(inc, model: str, cfg: MechanisticFitConfig) -> dict:
-    spec = IntervalSpec(model, reml=False, sigma_mode="free", cfg=cfg)
-    psi, l_hat, nuis = fit(inc, spec)
-    tl = TrackLikelihood(inc, spec)
-    th = np.concatenate([[psi], nuis])
-    k, h = th.size, 1e-4
-    f = lambda v: tl(v[0], v[1:])  # noqa: E731
-    hess = np.empty((k, k))
-    for i in range(k):
-        for j in range(i, k):
-            ei, ej = np.eye(k)[i] * h, np.eye(k)[j] * h
-            val = (f(th + ei + ej) - f(th + ei - ej) - f(th - ei + ej) + f(th - ei - ej)) / (4 * h * h)
-            hess[i, j] = hess[j, i] = val
-    info = -hess
-    out = {"category": "not_computable", "log_d_hat": psi, "lower": math.nan, "upper": math.nan}
+def wald_se(inc, model: str, d: float, sigma: float, kappa: float, cfg: MechanisticFitConfig) -> tuple[float, str]:
+    """SE of log D from the analytic Fisher information at the ML estimate, and why it is unusable (NaN) if so.
+
+    Same Fisher code and rules as Phase 3.3: no interval if the D estimate is at a bound; infinite SE if D itself is not
+    identifiable; if only other parameters are unidentifiable, the SE of D is conditional on them.
+    """
+    if model == "brownian":
+        cov, dcov, dmean, names = brownian_fisher_terms(inc, d, sigma, True)
+    elif model == "directed":
+        cov, dcov, dmean, names = directed_fisher_terms(inc, d, sigma, True)
+    else:
+        cov, h = ou_increment_moments(inc, d, kappa, sigma)
+        _, betas = gaussian_loglik(cov, (inc.dx, inc.dy), h)
+        if not betas:
+            return math.nan, "covariance not positive definite"
+        cov, dcov, dmean, names = confined_fisher_terms(inc, d, kappa, sigma, tuple(float(b[0]) for b in betas), True)
+    if min(abs(math.log(d / b)) for b in cfg.d_bounds) < 1e-3:
+        return math.nan, "D estimate at a bound"
     try:
-        if np.all(np.isfinite(info)) and np.all(np.linalg.eigvalsh(info) > 0):
-            se = math.sqrt(np.linalg.inv(info)[0, 0])
-            out.update(category="identified", lower=psi - Z95 * se, upper=psi + Z95 * se)
+        fim = gaussian_fisher(cov, dcov, dmean, 2)
     except np.linalg.LinAlgError:
-        pass
-    return out
+        return math.nan, "covariance not positive definite"
+    status, _, diag = analyse_fisher(fim, names, dict.fromkeys(names, 1.0), dict.fromkeys(names, "log"),
+                                     dict.fromkeys(names, False))
+    se = diag["D"].se
+    return float(se), f"Fisher matrix {status}"
 
 
-def run_cell(cell: dict, tracks: int, out_dir: str, deadline: float = math.inf) -> str:
+def wald(inc, plain: dict, cfg: MechanisticFitConfig, model: str) -> dict:
+    """Wald interval on log D around the ML estimate found by the plain profile."""
+    psi = plain["log_d_hat"]
+    out = {"category": "not_computable", "log_d_hat": psi, "lower": math.nan, "upper": math.nan}
+    if not math.isfinite(psi):
+        return {**out, "notes": "no ML estimate"}
+    kappa = math.exp(plain["log_kappa_hat"]) if model == "confined" else math.nan
+    se, why = wald_se(inc, model, math.exp(psi), math.exp(plain["log_sigma_hat"]), kappa, cfg)
+    if not se > 0:  # NaN, or a zero variance from rounding
+        return {**out, "notes": why}
+    if 2 * Z95 * se >= math.log(cfg.d_bounds[1] / cfg.d_bounds[0]):  # excludes nothing (Phase 3.3 reporting rule)
+        return {**out, "category": "not_identified", "notes": f"infinite or wider than the D range; {why}"}
+    return {**out, "category": "identified", "lower": psi - Z95 * se, "upper": psi + Z95 * se,
+            "lower_status": "crossed", "upper_status": "crossed"}
+
+
+def run_cell(cell: dict, tracks: int, out_dir: str, deadline: float = math.inf,
+             track_ids: list[int] | None = None) -> str:
+    """Write one cell's shard. track_ids restricts it to a subset (seeds depend only on cell and track)."""
     shard = Path(out_dir) / "shards" / f"cell_{cell['cell']:04d}.csv"
     done = shard.with_suffix(".done.json")
     if done.exists():
@@ -155,7 +181,7 @@ def run_cell(cell: dict, tracks: int, out_dir: str, deadline: float = math.inf) 
     model = cell["class"]
     rows = []
     t_cell = time.time()
-    for i in range(tracks):
+    for i in (range(tracks) if track_ids is None else track_ids):
         rng = np.random.default_rng(np.random.SeedSequence([ROOT_SEED, cell["cell"], i]))
         inc, d, sigma = simulate(cell, rng)
         r = cell["blur_r"]
@@ -173,15 +199,20 @@ def run_cell(cell: dict, tracks: int, out_dir: str, deadline: float = math.inf) 
             specs["abl_noblur"] = IntervalSpec(model, reml=True, sigma_mode="known", sigma_ext=sigma, cfg=cfg)
         base = {**{k: v for k, v in cell.items()}, "track": i, "m_increments": inc.m, "log_D_true": math.log(d),
                 "sigma_true": sigma}
-        for name, spec in specs.items():
-            t0 = time.time()
-            try:
-                res = profile_identifiable(inc, spec).as_dict()
-            except Exception as exc:  # recorded, never dropped
-                res = {"category": "not_computable", "notes": repr(exc)[:160]}
-            rows.append({**base, "method": name, **res, "seconds": time.time() - t0})
         t0 = time.time()
-        rows.append({**base, "method": "wald_plain", **wald(inc, model, cfg), "seconds": time.time() - t0})
+        spectra = TrackSpectra(inc, cfg)  # shared by every method on this track
+        results = {}
+        for name, spec in specs.items():
+            try:
+                results[name] = profile_global(inc, spec, spectra).as_dict()
+            except Exception as exc:  # recorded, never dropped
+                results[name] = {"category": "not_computable", "log_d_hat": math.nan, "notes": repr(exc)[:160]}
+        try:
+            results["wald_plain"] = wald(inc, results["plain"], cfg, model)
+        except Exception as exc:
+            results["wald_plain"] = {"category": "not_computable", "notes": repr(exc)[:160]}
+        seconds = time.time() - t0
+        rows.extend({**base, "method": name, **res, "track_seconds": seconds} for name, res in results.items())
     df = pd.DataFrame(rows)
     shard.parent.mkdir(parents=True, exist_ok=True)
     tmp = shard.with_suffix(".tmp")

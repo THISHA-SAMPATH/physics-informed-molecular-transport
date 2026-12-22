@@ -157,6 +157,8 @@ full. Their details must be filled in from their own provenance files, not from 
 | Output | `results/m12_dev_grid_v1/` once downloaded; summary via `examples/m12_summarise.py` |
 | Role | Development only: may inform fixes; the pre-registered criteria S1-S4 are judged on the confirmation grid only |
 | Progress | Chunk 1/6 done 2026-12-22: Kaggle version 2, 17,027 s, 4 CPUs, Python 3.13.18, numpy 2.1.3, scipy 1.16.3, pandas 2.3.3; code fingerprint 5ae9e395...; 60 cells, 48,000 rows, 0 exceptions, 0 deferred; copied to `results/m12_dev_grid_v1/` (original download `D:/Downloads/results.zip` kept) |
+| Progress 2 | 2026-12-22: chunk 2/6 valid (60 cells, 52,000 rows); chunk 6/6 has 59 of 60 cells (cell 257 crashed in the Wald baseline). 179 cells merged |
+| **Validity** | **Not usable for coverage conclusions**: profiler defect, `docs/milestone10_contribution/profiler_defect.md`. Superseded by a planned v2 |
 | Cross-environment check | Cell 46 rerun locally (Python 3.12.4, numpy 2.5.5, scipy 1.18.1): identical categories; interval ends within 2e-6 in log D; truth equal to 1e-16 |
 
 ---

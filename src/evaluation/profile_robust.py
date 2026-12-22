@@ -31,6 +31,9 @@ The diagnostics record how often the starts disagree (``n_multimodal``) so this 
 
 from __future__ import annotations
 
+# SUPERSEDED (2026-12-22): the local inner optimisation can end an interval too early; see
+# docs/milestone10_contribution/profiler_defect.md. Use src.uncertainty.global_profile. Kept to reproduce old outputs.
+
 from bisect import bisect_left
 from dataclasses import dataclass, field
 import math

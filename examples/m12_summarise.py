@@ -3,7 +3,7 @@
 Reads ``<run>/shards/*.csv`` and writes, into ``<run>/summary/``:
   method_overall.csv   coverage (identified intervals only) and category rates per class x method
   method_cells.csv     the same per grid cell
-  timing.csv           seconds per track per class x method
+  timing.csv           seconds per track (all methods together) per class x length
 Coverage uses Wilson 95% intervals; ``coverage_reported`` also scores one-sided outputs. Misses are split into below/above the true log D.
 Truth is used here only, for scoring.
 
@@ -43,8 +43,9 @@ def score(df: pd.DataFrame) -> pd.DataFrame:
     # Guard against a method gaining coverage by abstaining: score identified + one-sided outputs together,
     # a one-sided output covering iff the truth lies on its finite side (the open side runs to the D bound).
     one = df["category"] == "bounded_one_side"
-    lo_open = one & (df["lower_status"] == "open_at_bound")
-    hi_open = one & (df["upper_status"] == "open_at_bound")
+    is_open = lambda c: df[c].isin(["open_at_bound", "open_at_kappa_bound"])  # noqa: E731
+    lo_open = one & is_open("lower_status")
+    hi_open = one & is_open("upper_status")
     df["reported"] = ident | one
     df["covered_reported"] = df["covered"] | (lo_open & (df["log_D_true"] <= df["upper"])) | \
         (hi_open & (df["log_D_true"] >= df["lower"]))
@@ -86,7 +87,11 @@ def main() -> None:
     overall = table(df, ["class", "method"])
     overall.to_csv(out / "method_overall.csv", index=False, lineterminator="\n")
     table(df, CELL_KEYS + ["method"]).to_csv(out / "method_cells.csv", index=False, lineterminator="\n")
-    timing = df.groupby(["class", "method"])["seconds"].agg(["mean", "median", "max", "sum"]).reset_index()
+    if "track_seconds" in df:
+        one = df.drop_duplicates(["cell", "track"])
+        timing = one.groupby(["class", "n_frames"])["track_seconds"].agg(["mean", "median", "max", "sum"]).reset_index()
+    else:  # runs before methods_version v3
+        timing = df.groupby(["class", "method"])["seconds"].agg(["mean", "median", "max", "sum"]).reset_index()
     timing.to_csv(out / "timing.csv", index=False, lineterminator="\n")
     with pd.option_context("display.width", 200, "display.max_columns", 20):
         print(f"{len(files)} cells, {df['track'].count()} method-track rows")

@@ -177,6 +177,11 @@ Report: `docs/milestone8_realdata/spoton_blur_consistency.md`.
 The smoke run (2 tracks/cell, `results/m12_dev_grid_smoke_v1/`) is a pipeline check only; it reproduces the Milestone 3 confined pattern.
 Cost: 7.8 CPU-s per track, 78 CPU-h for 100 tracks/cell (about 26 h on the laptop with 3 workers).
 
+## Open defect (2026-12-22): profile intervals end too early
+
+`docs/milestone10_contribution/profiler_defect.md`. It affects Phase 3.3 and Milestones 2-4 profile coverages and development grid v1.
+Fix, spec amendment and reruns await user approval. This comes before every action below.
+
 ## Next actions
 
 1. Add misspecified sigma_ext variants and the bootstrap baselines on a subset of cells (spec §4–5).

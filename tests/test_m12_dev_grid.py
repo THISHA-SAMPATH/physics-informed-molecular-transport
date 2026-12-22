@@ -52,6 +52,31 @@ class TestGridAndSimulation(unittest.TestCase):
         self.assertGreaterEqual(a[0].m, 2)
 
 
+class TestWald(unittest.TestCase):
+    CFG = grid_mod.MechanisticFitConfig()
+
+    def _inc(self, cls):
+        cell = next(c for c in grid_mod.grid() if c["class"] == cls and c["n_frames"] == 35 and c["gaps"] == "none")
+        return grid_mod.simulate(cell, np.random.default_rng(5))[0]
+
+    def test_se_matches_theory_when_noise_is_negligible(self) -> None:
+        inc = self._inc("brownian")
+        se, _ = grid_mod.wald_se(inc, "brownian", 0.3, 2e-5, math.nan, self.CFG)
+        self.assertAlmostEqual(se, math.sqrt(1.0 / inc.m), places=3)  # information on log D is m for two axes
+
+    def test_estimates_at_a_bound_give_no_interval(self) -> None:
+        inc = self._inc("confined")
+        for d in self.CFG.d_bounds:
+            self.assertTrue(math.isnan(grid_mod.wald_se(inc, "confined", d, 0.05, 5.0, self.CFG)[0]))
+
+    def test_wald_is_not_identified_when_wider_than_the_d_range(self) -> None:
+        from unittest import mock
+        plain = {"log_d_hat": 0.0, "log_sigma_hat": -3.0, "log_kappa_hat": math.nan}
+        for se, cat in ((0.3, "identified"), (50.0, "not_identified"), (math.inf, "not_identified"), (math.nan, "not_computable")):
+            with mock.patch.object(grid_mod, "wald_se", return_value=(se, "x")):
+                self.assertEqual(grid_mod.wald(self._inc("brownian"), plain, self.CFG, "brownian")["category"], cat)
+
+
 class TestChunkingAndBudget(unittest.TestCase):
     def test_chunks_partition_grid_and_balance_cost(self) -> None:
         g = grid_mod.grid()
@@ -70,6 +95,19 @@ class TestChunkingAndBudget(unittest.TestCase):
             msg = grid_mod.run_cell(grid_mod.grid()[0], 1, tmp, deadline=0.0)
             self.assertTrue(msg.startswith("deferred"))
             self.assertFalse((Path(tmp) / "shards").exists())
+
+
+class TestTrackSubset(unittest.TestCase):
+    def test_subset_reproduces_the_same_tracks_of_a_full_run(self) -> None:
+        import tempfile
+        cell = grid_mod.grid()[1]
+        with tempfile.TemporaryDirectory() as tmp:
+            grid_mod.run_cell(cell, 3, f"{tmp}/full")
+            grid_mod.run_cell(cell, 3, f"{tmp}/part", track_ids=[2])
+            name = f"shards/cell_{cell['cell']:04d}.csv"
+            full, part = pd.read_csv(f"{tmp}/full/{name}"), pd.read_csv(f"{tmp}/part/{name}")
+        full = full[full["track"] == 2].reset_index(drop=True)
+        pd.testing.assert_frame_equal(full.drop(columns="track_seconds"), part.drop(columns="track_seconds"), check_dtype=False)
 
 
 class TestKaggleBundle(unittest.TestCase):
