@@ -183,7 +183,7 @@ Cost: 7.8 CPU-s per track, 78 CPU-h for 100 tracks/cell (about 26 h on the lapto
 2. Full development grid: user chose **Kaggle CPU** (2026-12-21). Misspecified sigma_ext (x0.5, x2) added to all cells
    (9 methods, methods_version v2); 100 tracks/cell; 6 cost-balanced chunks with a 10 h time budget and resume.
    Bundle `dist/m12_kaggle_bundle_v1/m12_bundle.zip` (zip sha256 in its manifest), notebook `kaggle/m12_dev_grid_kaggle.ipynb`,
-   instructions `kaggle/README_m12_kaggle.md`. **Waiting for the user to run the 6 chunks** and download the outputs to
+   instructions `kaggle/README_m12_kaggle.md`. **Chunk 1/6 done and verified 2026-12-22 (4.7 h on Kaggle); chunks 2-6 to be run by the user** and download the outputs to
    `results/m12_dev_grid_v1/`. Bootstrap baselines (subset of cells) can run locally meanwhile.
 3. D2 download (1.17 GB): still pending approval.
 
