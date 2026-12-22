@@ -61,10 +61,10 @@ METHODS_VERSION = "v3: global-search profiles, kappa-bound rule, analytic Fisher
 Z95 = 1.959963984540054
 
 # Measured CPU-seconds per track (all 9 methods), by class and length, from the smoke run
-# results/m12_dev_grid_smoke_v1 (the two misspecified-sigma methods costed as full_ext). Used only to balance chunks.
-CELL_COST = {"brownian": {10: 1.66, 20: 1.96, 35: 1.52, 60: 1.69, 120: 2.49},
-             "directed": {10: 2.37, 20: 2.42, 35: 2.44, 60: 2.62, 120: 3.30},
-             "confined": {10: 11.54, 20: 13.04, 35: 19.50, 60: 29.82, 120: 58.66}}
+# results/m12_dev_grid_v2_smoke (1 track per cell, 4 workers, laptop). Used only to balance chunks.
+CELL_COST = {"brownian": {10: 0.27, 20: 0.20, 35: 0.14, 60: 0.15, 120: 0.21},
+             "directed": {10: 0.29, 20: 0.24, 35: 0.23, 60: 0.25, 120: 0.25},
+             "confined": {10: 14.47, 20: 13.47, 35: 21.03, 60: 24.96, 120: 30.55}}
 
 LENGTHS = (10, 20, 35, 60, 120)
 NOISE = (0.01, 0.1, 1.0, 3.0)

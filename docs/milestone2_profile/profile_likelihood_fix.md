@@ -1,5 +1,9 @@
 # Milestone 2 — Profile-likelihood numerical failures: diagnosis and correction
 
+> **Correction (2026-12-22).** The profile-likelihood intervals reported here came from a search that could end too early.
+> Corrected coverages are in `docs/milestone10_contribution/profiler_defect.md` ("Recomputed results"): Brownian 0.942, directed 0.837,
+> confined 0.861. The other interval methods are not affected by this defect. The text below is the original record.
+
 Status: complete on synthetic data. The original implementation (`profile_interval` in
 `src/evaluation/profile_bootstrap.py`, commit `d99bc75`) is unchanged; the corrected version is a
 separate function, `profile_interval_robust` in `src/evaluation/profile_robust.py`.

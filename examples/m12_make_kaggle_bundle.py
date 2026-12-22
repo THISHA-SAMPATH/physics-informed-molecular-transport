@@ -3,6 +3,7 @@
 Writes ``<out>/m12_bundle.zip`` (all of ``src/**/*.py`` plus the grid runner and summariser) and
 ``<out>/bundle_manifest.json`` (SHA-256 of every bundled file and of the zip). The zip contains code only:
 no data, no results, no credentials. Refuses to overwrite an existing bundle directory.
+With ``--confirmation`` the zip is ``m13_bundle.zip`` and also holds the confirmation runner, the scoring script and the code-freeze file.
 
     .\\.venv\\Scripts\\python.exe examples\\m12_make_kaggle_bundle.py --out dist\\m12_kaggle_bundle_v1
 """
@@ -17,12 +18,13 @@ import zipfile
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
 EXTRA = ["examples/m12_dev_grid.py", "examples/m12_summarise.py"]
+CONFIRMATION = ["examples/m12_confirmation_grid.py", "examples/m13_evaluate_criteria.py", "docs/milestone13_confirmation/code_freeze.json"]
 
 
-def bundle_files() -> list[str]:
+def bundle_files(confirmation: bool = False) -> list[str]:
     files = sorted(p.relative_to(REPO_ROOT).as_posix() for p in (REPO_ROOT / "src").rglob("*.py")
                    if "__pycache__" not in p.parts)
-    return files + EXTRA
+    return files + EXTRA + (CONFIRMATION if confirmation else [])
 
 
 def sha256(path: Path) -> str:
@@ -32,12 +34,13 @@ def sha256(path: Path) -> str:
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--out", required=True, type=Path)
+    ap.add_argument("--confirmation", action="store_true")
     args = ap.parse_args()
     if args.out.exists():
         raise SystemExit(f"{args.out} exists; choose a new directory")
     args.out.mkdir(parents=True)
-    files = bundle_files()
-    zpath = args.out / "m12_bundle.zip"
+    files = bundle_files(args.confirmation)
+    zpath = args.out / ("m13_bundle.zip" if args.confirmation else "m12_bundle.zip")
     with zipfile.ZipFile(zpath, "w", compression=zipfile.ZIP_DEFLATED) as z:
         for rel in files:
             info = zipfile.ZipInfo(rel, date_time=(2026, 1, 1, 0, 0, 0))  # fixed timestamps: reproducible zip
@@ -45,8 +48,11 @@ def main() -> None:
             z.writestr(info, (REPO_ROOT / rel).read_bytes())
     manifest = {"files": {rel: sha256(REPO_ROOT / rel) for rel in files}, "zip_sha256": sha256(zpath),
                 "n_files": len(files)}
+    # What the notebook recomputes: sha256 over sorted "path:sha256" lines of the .py files
+    lines = "".join(f"{r}:{h}\n" for r, h in sorted(manifest["files"].items()) if r.endswith(".py"))
+    manifest["fingerprint"] = hashlib.sha256(lines.encode()).hexdigest()
     (args.out / "bundle_manifest.json").write_text(json.dumps(manifest, indent=1), encoding="utf-8")
-    print(f"{len(files)} files -> {zpath} ({zpath.stat().st_size} bytes), sha256 {manifest['zip_sha256'][:16]}...")
+    print(f"{len(files)} files -> {zpath} ({zpath.stat().st_size} bytes), fingerprint {manifest['fingerprint']}")
 
 
 if __name__ == "__main__":

@@ -158,8 +158,50 @@ full. Their details must be filled in from their own provenance files, not from 
 | Role | Development only: may inform fixes; the pre-registered criteria S1-S4 are judged on the confirmation grid only |
 | Progress | Chunk 1/6 done 2026-12-22: Kaggle version 2, 17,027 s, 4 CPUs, Python 3.13.18, numpy 2.1.3, scipy 1.16.3, pandas 2.3.3; code fingerprint 5ae9e395...; 60 cells, 48,000 rows, 0 exceptions, 0 deferred; copied to `results/m12_dev_grid_v1/` (original download `D:/Downloads/results.zip` kept) |
 | Progress 2 | 2026-12-22: chunk 2/6 valid (60 cells, 52,000 rows); chunk 6/6 has 59 of 60 cells (cell 257 crashed in the Wald baseline). 179 cells merged |
-| **Validity** | **Not usable for coverage conclusions**: profiler defect, `docs/milestone10_contribution/profiler_defect.md`. Superseded by a planned v2 |
+| Progress 3 | 2026-12-22: chunks 3, 4 and 5 valid (60 cells each, 0 exceptions). 359 of 360 cells merged; cell 257 missing |
+| **Validity** | **Not usable for coverage conclusions**: profiler defect, `docs/milestone10_contribution/profiler_defect.md`. Superseded by v2 (EXP-M12-DEV-V2) |
 | Cross-environment check | Cell 46 rerun locally (Python 3.12.4, numpy 2.5.5, scipy 1.18.1): identical categories; interval ends within 2e-6 in log D; truth equal to 1e-16 |
+
+## EXP-PROFILE-RECOMPUTE — Corrected profile intervals (2026-12-22)
+
+| Field | Value |
+|---|---|
+| Script | `examples/recompute_profiles_v2.py --part phase33 / m3 / m4`; same tracks, regenerated from the recorded seeds |
+| Output | `results/phase3_3_profile_global_v1/` (3,600 tracks, 2,755 s), `results/m3_confined_global_v1/` (2,700 intervals, 2,838 s), `results/m4_directed_global_v1/`; each has `provenance.json` |
+| Result | Table in `docs/milestone10_contribution/profiler_defect.md`. Phase 3.3 confined 0.751 → 0.861; Milestone 3 `full` 0.654 → 0.773; Milestone 4 practically unchanged |
+
+## EXP-M12-DEV-V2 — Development grid, corrected engine (complete, 2026-12-22)
+
+| Field | Value |
+|---|---|
+| Design | Same 360 cells, seeds and 100 tracks per cell as v1; 9 methods, methods_version v3 (spec amendment A1) |
+| Compute | 6 Kaggle chunks, 5,445 to 10,106 s each |
+| Output | `results/m12_dev_grid_v2/`: 360 of 360 cells, 300,000 rows, 0 exceptions, source hashes equal to the bundle; `summary/` by `examples/m12_summarise.py` |
+| Result | Reported coverage, sigma known / external / plain profile: Brownian 0.951 / 0.954 / 0.851; directed 0.949 / 0.954 / 0.731; confined 0.935 / 0.952 / 0.756. With sigma at half its true value: 0.836 / 0.823 / 0.605. Details in `docs/milestone10_contribution/dev_grid_v2.md` |
+| Code | `dist/m12_kaggle_bundle_v2/m12_bundle.zip`, 59 files, fingerprint 0021314b5a057af89de09916dfff489ea9ac437a28ba9633d1fafca6403356f4 |
+| Smoke run | `results/m12_dev_grid_v2_smoke/`: all 360 cells, 1 track each, 3,000 rows, 0 exceptions. Timing only |
+| Role | Development only |
+
+---
+
+## EXP-M12-BOOT — Bootstrap baselines (running since 2026-12-22)
+
+| Field | Value |
+|---|---|
+| Design | 54 development cells (no gaps, no blur; n 10/35/120; x 0.1/1/3), first 40 tracks each, B = 200; same tracks as the grid |
+| Code | `examples/m12_bootstrap_subset.py`; comparison with the grid by `examples/m12_compare_bootstrap.py` |
+| Output | `results/m12_bootstrap_v1/` (about 25 CPU-h, local) |
+
+## EXP-M13-CONF — Confirmation grid (code frozen 2026-12-22, not run)
+
+| Field | Value |
+|---|---|
+| Design | 108 confirmation and 16 extrapolation cells, 300 tracks each, seed 20261231 (spec amendment A2) |
+| Code | `examples/m12_confirmation_grid.py` (refuses to run without a matching code-freeze file); scoring `examples/m13_evaluate_criteria.py` |
+| Crash check | `results/m13_confirmation_smoke/`: 124 cells, 1 track each, separate seed, 0 exceptions. Not confirmation data |
+| Freeze | `docs/milestone13_confirmation/code_freeze.json`: SHA-256 of 61 files (all of `src`, the runners and the scoring code) |
+| Kaggle | `dist/m13_kaggle_bundle_v1/m13_bundle.zip`, fingerprint 2ff448c8a443f303ec6723276259d9e93e472810a7a21e2f3ee990b348c2de90; notebook `kaggle/m13_confirmation_kaggle.ipynb`; instructions `kaggle/README_m13_kaggle.md` |
+| Compute | At most about 104 CPU-h (measured under load), 6 chunks |
 
 ---
 

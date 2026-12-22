@@ -177,21 +177,21 @@ Report: `docs/milestone8_realdata/spoton_blur_consistency.md`.
 The smoke run (2 tracks/cell, `results/m12_dev_grid_smoke_v1/`) is a pipeline check only; it reproduces the Milestone 3 confined pattern.
 Cost: 7.8 CPU-s per track, 78 CPU-h for 100 tracks/cell (about 26 h on the laptop with 3 workers).
 
-## Open defect (2026-12-22): profile intervals end too early
+## Profile-interval defect: fixed 2026-12-22
 
-`docs/milestone10_contribution/profiler_defect.md`. It affects Phase 3.3 and Milestones 2-4 profile coverages and development grid v1.
-Fix, spec amendment and reruns await user approval. This comes before every action below.
+`docs/milestone10_contribution/profiler_defect.md`. The engine is replaced, spec amendment A1 is written, and the Phase 3.3 and Milestone 3-4 intervals
+are recomputed. Corrected Phase 3.3 coverage: Brownian 0.942, directed 0.837, confined 0.861.
 
 ## Next actions
 
-1. Add misspecified sigma_ext variants and the bootstrap baselines on a subset of cells (spec §4–5).
-2. Full development grid: user chose **Kaggle CPU** (2026-12-21). Misspecified sigma_ext (x0.5, x2) added to all cells
-   (9 methods, methods_version v2); 100 tracks/cell; 6 cost-balanced chunks with a 10 h time budget and resume.
-   Bundle `dist/m12_kaggle_bundle_v1/m12_bundle.zip` (zip sha256 in its manifest), notebook `kaggle/m12_dev_grid_kaggle.ipynb`,
-   instructions `kaggle/README_m12_kaggle.md`. **Chunk 1/6 done and verified 2026-12-22 (4.7 h on Kaggle); chunks 2-6 to be run by the user** and download the outputs to
-   `results/m12_dev_grid_v1/`. Bootstrap baselines (subset of cells) can run locally meanwhile.
-3. D2 download (1.17 GB): still pending approval.
+1. Development grid **v2**: done 2026-12-22, `results/m12_dev_grid_v2/`, write-up `docs/milestone10_contribution/dev_grid_v2.md`.
+2. Bootstrap baselines (54 cells, 40 tracks each): started locally 2026-12-22, output `results/m12_bootstrap_v1/`. When all cells are in, compare them
+   with the grid using `examples/m12_compare_bootstrap.py`.
+3. Code frozen 2026-12-22 with user approval. **Do not edit `src/` or the frozen `examples/` files until the confirmation is scored.** The user runs the
+   confirmation grid **once** on Kaggle (`kaggle/README_m13_kaggle.md`). The runner and the scoring script are
+   ready and tested (spec amendment A2).
+4. D2 download (1.17 GB): still pending approval.
 
 ## Active processes
 
-None started by Claude.
+Bootstrap baselines (laptop, 5 workers), 14 of 54 cells finished on 2026-12-22 evening.

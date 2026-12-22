@@ -143,3 +143,24 @@ Reason: defects found in the development run (`profiler_defect.md`). The success
 
 The rule in item 2 was prompted by development data. That is what the development grid is for; it can only be judged on
 the confirmation grid.
+
+## 10. Amendment A2 (2026-12-22, before any confirmation-grid data and before the v2 development results)
+
+The success criteria S1-S4 are unchanged. This fills in details that §4-6 left open.
+
+1. **Confirmation grid.** The values of §6, crossed with gaps {none, 20% missing} for every class and R {0, 1/6} for Brownian and directed
+   tracks: 108 cells, 300 tracks each. Seed 20261231. A cell enters S1 only if it has at least 100 `identified` intervals, as §7 states.
+   The number of excluded cells is reported.
+2. **Extrapolation set.** 16 cells, one factor outside the range at a time, reported separately and never used for S1-S3.
+3. **R = 0.25.** A rectangular shutter reaches at most R = 1/6. R = 1/4 is simulated as half of the light at the start and half at the end of
+   the frame. A test checks its increment covariance against the model.
+4. **Code freeze.** `examples/m12_confirmation_grid.py` refuses to run unless a freeze file matches the hash of every source file.
+   The crash check used a different seed, and its output is not confirmation data.
+5. **Bootstrap baselines.** Percentile and basic intervals (B = 200) on 54 development cells (no gaps, no blur, n in {10, 35, 120},
+   x in {0.1, 1, 3}), first 40 tracks of each cell. This is a subset because of cost. They are compared with the other methods on the same tracks and pooled by class,
+   since 40 tracks are too few for conclusions about single cells. The bootstrap is not part of the confirmation run.
+6. **Scoring.** `examples/m13_evaluate_criteria.py` was written before any confirmation data. It fixes what §7 left open: S2 uses confined cells with
+   x = 2 and kappa*dt = 0.6 and directed cells with n = 15, pooled; S3 needs the expected sign with one-sided p < 0.05, and a constant
+   rate counts as not supported.
+7. **Freeze scope (added 2026-12-22, after the v2 development results, before any confirmation data).** The freeze list was widened from 10 files to all of `src`,
+   the runners and the scoring code (61 files). No method, criterion or grid value changed.

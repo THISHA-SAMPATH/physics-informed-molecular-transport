@@ -1,8 +1,29 @@
 # Milestone 3 — Why profile intervals for log D undercover on confined tracks
 
-> **Correction notice (2026-12-22).** The profiler used here ends some intervals too early, so the coverages below are partly
-> biased low, and the conclusion that the undercoverage is not numerical is only partly right. The aliasing mechanism
-> stands. See `docs/milestone10_contribution/profiler_defect.md`. The numbers below have not been recomputed.
+> **Correction (2026-12-22).** The profiler used for the tables below ended some intervals too early
+> (`docs/milestone10_contribution/profiler_defect.md`). All 2,700 intervals were recomputed on the same tracks with the global
+> search (`results/m3_confined_global_v1/`). Use the corrected table here. Sections 4 and 5 are kept as the original record.
+
+### Corrected coverage (50 tracks per cell)
+
+| x | κΔt | n | full | σ known | κ known |
+|---|---|---|---|---|---|
+| 0.03 | 0.03 | 10 / 35 / 120 | 0.92 / 0.98 / 0.98 | 0.92 / 0.96 / 0.96 | 0.74 / 0.94 / 0.94 |
+| 0.03 | 0.3 | 10 / 35 / 120 | 0.92 / 0.98 / 0.96 | 0.88 / 1.00 / 0.96 | 0.84 / 0.96 / 0.98 |
+| 0.03 | 1 | 10 / 35 / 120 | 0.98 / 0.98 / 0.96 | 0.98 / 0.92 / 0.98 | 0.98 / 0.98 / 1.00 |
+| 3 | 0.03 | 10 / 35 / 120 | 0.68 / 0.86 / 0.98 | 0.90 / 0.94 / 0.96 | 0.80 / 0.98 / 0.96 |
+| 3 | 0.3 | 10 / 35 / 120 | 0.64 / 0.58 / 0.72 | 0.96 / 0.92 / 0.98 | 0.96 / 0.88 / 0.92 |
+| 3 | 1 | 10 / 35 / 120 | 0.56 / 0.16 / 0.08 | 0.98 / 0.86 / 0.92 | 0.98 / 0.92 / 0.88 |
+
+Pooled, old → corrected: full 0.654 → 0.773 [0.745, 0.799]; κ known 0.868 → 0.924; σ known 0.944 → 0.943.
+
+What changes:
+
+* Part of the reported undercoverage was numerical. Finding 5 and the conclusion that it was "not a numerical failure" were too strong.
+* The main conclusion stands. Undercoverage remains at high noise, almost always with the true D below the interval
+  (184 below, 20 above, pooled), and fixing σ removes most of it.
+* Counting ends set by the κ bound as open leaves 501 of 900 closed `full` intervals, with coverage 0.884. The rule was
+  chosen after seeing data of this kind, so this is not a validation.
 
 Status: diagnosis complete (pilot scale, 50 tracks per cell). Synthetic data only. No method change has been made.
 

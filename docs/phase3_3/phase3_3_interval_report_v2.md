@@ -1,5 +1,9 @@
 # Phase 3.3 — Interval validation of D estimates: statistical report (v2)
 
+> **Correction (2026-12-22).** The profile-likelihood intervals reported here came from a search that could end too early.
+> Corrected coverages are in `docs/milestone10_contribution/profiler_defect.md` ("Recomputed results"): Brownian 0.942, directed 0.837,
+> confined 0.861. The other interval methods are not affected by this defect. The text below is the original record.
+
 Status: final reporting of a completed synthetic experiment. No biological claim is made.
 All numbers below are produced by `examples/report_phase3_3_intervals.py` from the saved
 per-track results; the full tables and figures are in `results/phase3_3_report_v2_1/` (not tracked
