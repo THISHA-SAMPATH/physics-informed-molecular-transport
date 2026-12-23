@@ -267,7 +267,7 @@ full. Their details must be filled in from their own provenance files, not from 
 | Design | R1: 1,620 tracks at 3 noise levels; R2: 2,920 tracks from 73 movies and 1,000 simulated control tracks; seed 20270401; `docs/real_data/specification.md` |
 | Code | `examples/real_run.py`, `examples/real_score.py`, `tests/test_real_data.py` |
 | Freeze | `docs/real_data/code_freeze.json` (code and prepared tracks) |
-| Status | Running locally, `results/real_data_v1/` |
+| Status | 30 of 320 pieces done locally (`results/real_data_v1/`); 290 on Kaggle in six parts, `kaggle/README_real_kaggle.md`, fingerprint f1374b4ac6d08854b8a82a720e0148dbaf24c6eb30188a265ccb84d5f91b129f |
 
 ---
 
