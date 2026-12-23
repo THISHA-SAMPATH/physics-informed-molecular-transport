@@ -259,7 +259,7 @@ full. Their details must be filled in from their own provenance files, not from 
 
 ---
 
-## EXP-REAL — Real-data tests R1 (trapped bead) and R2 (split tracks in cells) (frozen 2026-12-23, running)
+## EXP-REAL — Real-data tests R1 (trapped bead) and R2 (split tracks in cells) (frozen, run and scored once 2026-12-23)
 
 | Field | Value |
 |---|---|
@@ -267,7 +267,29 @@ full. Their details must be filled in from their own provenance files, not from 
 | Design | R1: 1,620 tracks at 3 noise levels; R2: 2,920 tracks from 73 movies and 1,000 simulated control tracks; seed 20270401; `docs/real_data/specification.md` |
 | Code | `examples/real_run.py`, `examples/real_score.py`, `tests/test_real_data.py` |
 | Freeze | `docs/real_data/code_freeze.json` (code and prepared tracks) |
-| Status | 30 of 320 pieces done locally (`results/real_data_v1/`); 290 on Kaggle in six parts, `kaggle/README_real_kaggle.md`, fingerprint f1374b4ac6d08854b8a82a720e0148dbaf24c6eb30188a265ccb84d5f91b129f |
+| Result | R1: all four methods pass as recorded and at x = 0.3, none at x = 2. R2: crossed halves consistent in yeast, too narrow in both HeLa groups; apparent D changes along tracks in all groups. `docs/real_data/results.md` |
+| Status | Done. 30 of 320 pieces ran locally (`results/real_data_v1/`), 290 on Kaggle in six parts, `kaggle/README_real_kaggle.md`, fingerprint f1374b4ac6d08854b8a82a720e0148dbaf24c6eb30188a265ccb84d5f91b129f |
+
+---
+
+## EXP-REAL-DIAG — Cause of the HeLa result in R2 (exploratory, 2026-12-23)
+
+| Field | Value |
+|---|---|
+| Data | The R2 tracks, altered versions of them, and 2,120 simulated HeLa-like tracks per mechanism; seed 99990008 |
+| Code | `examples/real_diagnose_signs.py`, `real_diagnose_surrogates.py`, `real_diagnose_mechanisms.py`, `tests/test_real_diagnosis.py` |
+| Output | `results/real_diagnosis_v1/` |
+| Result | Uneven step sizes and directional memory together account for the excess (crossed rate 0.126 to 0.046 when removed); the simulated mechanisms reproduce about one third. `docs/real_diagnosis/results.md` |
+
+---
+
+## EXP-GROUP-CHECK — False differences between identical groups (exploratory, 2026-12-23)
+
+| Field | Value |
+|---|---|
+| Data | GEM tracks (Zenodo 24546145), at least 10 points; Spot-On ExpA (Zenodo 834781), at least 5 points; seed 99990010 |
+| Code | `examples/group_comparison_check.py` (prints the table; no output files) |
+| Result | Tests that count tracks call identical groups different in 51 to 93% of splits, a test on pooled steps in 76 to 100%, tests on movie or cell means in 2 to 7%, over 14 conditions in two datasets. `docs/group_comparison/gap.md` |
 
 ---
 
