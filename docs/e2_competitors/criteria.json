@@ -1,0 +1,1096 @@
+{
+ "primary_external": {
+  "acceptable": {
+   "brownian": {
+    "profile": {
+     "coverage": 0.9448148148148148,
+     "ci": [
+      0.9355528704904665,
+      0.9528128257170523
+     ],
+     "coverage_informative": 0.9492667459373761,
+     "ci_informative": [
+      0.9399999594862438,
+      0.9571675268577688
+     ],
+     "n_informative": 2523,
+     "mean_cwidth": 1.1843570100949057,
+     "bad_cells": [],
+     "bad_cells_informative": [],
+     "s1_cells_ok": "8/9",
+     "acceptable": true
+    },
+    "wald": {
+     "coverage": 0.95,
+     "ci": [
+      0.9411208878500671,
+      0.9576004451159076
+     ],
+     "coverage_informative": 0.9491725768321513,
+     "ci_informative": [
+      0.9399280324543732,
+      0.9570594614304037
+     ],
+     "n_informative": 2538,
+     "mean_cwidth": 1.1369550016661454,
+     "bad_cells": [],
+     "bad_cells_informative": [],
+     "s1_cells_ok": "9/9",
+     "acceptable": true
+    },
+    "bayes_et": {
+     "coverage": 0.9433333333333334,
+     "ci": [
+      0.9339660099253041,
+      0.9514409329226562
+     ],
+     "coverage_informative": 0.9505582137161085,
+     "ci_informative": [
+      0.9413632986621702,
+      0.9583750156584586
+     ],
+     "n_informative": 2508,
+     "mean_cwidth": 1.2699373304270334,
+     "bad_cells": [
+      2
+     ],
+     "bad_cells_informative": [],
+     "s1_cells_ok": "8/9",
+     "acceptable": false
+    },
+    "bayes_hpd": {
+     "coverage": 0.9437037037037037,
+     "ci": [
+      0.9343625672151347,
+      0.9517840639727152
+     ],
+     "coverage_informative": 0.9494828957836118,
+     "ci_informative": [
+      0.9402151376609574,
+      0.9573791060443385
+     ],
+     "n_informative": 2514,
+     "mean_cwidth": 1.2466973200422935,
+     "bad_cells": [
+      2
+     ],
+     "bad_cells_informative": [],
+     "s1_cells_ok": "8/9",
+     "acceptable": false
+    },
+    "bayes_et_w": {
+     "coverage": 0.9437037037037037,
+     "ci": [
+      0.9343625672151347,
+      0.9517840639727152
+     ],
+     "coverage_informative": 0.950597609561753,
+     "ci_informative": [
+      0.9414097750386246,
+      0.9584083069899696
+     ],
+     "n_informative": 2510,
+     "mean_cwidth": 1.2271903759359362,
+     "bad_cells": [],
+     "bad_cells_informative": [],
+     "s1_cells_ok": "8/9",
+     "acceptable": true
+    },
+    "profile_ml": {
+     "coverage": 0.9448148148148148,
+     "ci": [
+      0.9355528704904665,
+      0.9528128257170523
+     ],
+     "coverage_informative": 0.9492667459373761,
+     "ci_informative": [
+      0.9399999594862438,
+      0.9571675268577688
+     ],
+     "n_informative": 2523,
+     "mean_cwidth": 1.1843570100949057,
+     "bad_cells": [],
+     "bad_cells_informative": [],
+     "s1_cells_ok": "8/9",
+     "acceptable": true
+    }
+   },
+   "directed": {
+    "profile": {
+     "coverage": 0.9475925925925925,
+     "ci": [
+      0.9413242889769098,
+      0.9532245309388667
+     ],
+     "coverage_informative": 0.9491455631047973,
+     "ci_informative": [
+      0.9426041916568911,
+      0.9549770269370029
+     ],
+     "n_informative": 4857,
+     "mean_cwidth": 1.4374103248957215,
+     "bad_cells": [],
+     "bad_cells_informative": [],
+     "s1_cells_ok": "18/18",
+     "acceptable": true
+    },
+    "wald": {
+     "coverage": 0.9527777777777777,
+     "ci": [
+      0.9467913248950677,
+      0.9581204933482395
+     ],
+     "coverage_informative": 0.9498077312284963,
+     "ci_informative": [
+      0.9433626018640822,
+      0.955553983635526
+     ],
+     "n_informative": 4941,
+     "mean_cwidth": 1.3202208531744264,
+     "bad_cells": [],
+     "bad_cells_informative": [],
+     "s1_cells_ok": "18/18",
+     "acceptable": true
+    },
+    "bayes_et": {
+     "coverage": 0.937037037037037,
+     "ci": [
+      0.9302427476529582,
+      0.9432099685246307
+     ],
+     "coverage_informative": 0.950188363331938,
+     "ci_informative": [
+      0.9436498662339892,
+      0.9560035490971344
+     ],
+     "n_informative": 4778,
+     "mean_cwidth": 1.6707381691715866,
+     "bad_cells": [
+      11,
+      20
+     ],
+     "bad_cells_informative": [],
+     "s1_cells_ok": "16/18",
+     "acceptable": false
+    },
+    "bayes_hpd": {
+     "coverage": 0.9353703703703704,
+     "ci": [
+      0.9284980954514385,
+      0.9416236569780158
+     ],
+     "coverage_informative": 0.9505219206680584,
+     "ci_informative": [
+      0.9440113518558828,
+      0.9563104541684979
+     ],
+     "n_informative": 4790,
+     "mean_cwidth": 1.6261759554810304,
+     "bad_cells": [
+      11,
+      20
+     ],
+     "bad_cells_informative": [],
+     "s1_cells_ok": "16/18",
+     "acceptable": false
+    },
+    "bayes_et_w": {
+     "coverage": 0.9411111111111111,
+     "ci": [
+      0.9345129711847371,
+      0.9470821008216261
+     ],
+     "coverage_informative": 0.9500731146856068,
+     "ci_informative": [
+      0.9435344822765325,
+      0.9558899793838408
+     ],
+     "n_informative": 4787,
+     "mean_cwidth": 1.565562181870819,
+     "bad_cells": [
+      11
+     ],
+     "bad_cells_informative": [],
+     "s1_cells_ok": "16/18",
+     "acceptable": false
+    },
+    "profile_ml": {
+     "coverage": 0.9068518518518518,
+     "ci": [
+      0.89880812090972,
+      0.9143171407183152
+     ],
+     "coverage_informative": 0.9427907958623601,
+     "ci_informative": [
+      0.9358113714853289,
+      0.9490526418840457
+     ],
+     "n_informative": 4737,
+     "mean_cwidth": 1.6276908993232293,
+     "bad_cells": [
+      11,
+      20,
+      23
+     ],
+     "bad_cells_informative": [],
+     "s1_cells_ok": "11/18",
+     "acceptable": false
+    }
+   },
+   "confined": {
+    "profile": {
+     "coverage": 0.9418518518518518,
+     "ci": [
+      0.9352902594967567,
+      0.9477852408421108
+     ],
+     "coverage_informative": 0.9447499345378372,
+     "ci_informative": [
+      0.9370468879363811,
+      0.9515591493770099
+     ],
+     "n_informative": 3819,
+     "mean_cwidth": 3.1030627882271156,
+     "bad_cells": [],
+     "bad_cells_informative": [
+      44
+     ],
+     "s1_cells_ok": "15/18",
+     "acceptable": false
+    },
+    "wald": {
+     "coverage": 0.9359259259259259,
+     "ci": [
+      0.9290795060960206,
+      0.9421525675828117
+     ],
+     "coverage_informative": 0.9278951201747997,
+     "ci_informative": [
+      0.9195908343262001,
+      0.9354020231988859
+     ],
+     "n_informative": 4119,
+     "mean_cwidth": 2.336863971311448,
+     "bad_cells": [
+      32,
+      41,
+      44
+     ],
+     "bad_cells_informative": [
+      32,
+      44
+     ],
+     "s1_cells_ok": "13/18",
+     "acceptable": false
+    },
+    "bayes_et": {
+     "coverage": 0.95,
+     "ci": [
+      0.9438604048675276,
+      0.955499807128888
+     ],
+     "coverage_informative": 0.9542743538767395,
+     "ci_informative": [
+      0.9468655640115998,
+      0.960692985038799
+     ],
+     "n_informative": 3521,
+     "mean_cwidth": 3.423154629787943,
+     "bad_cells": [],
+     "bad_cells_informative": [],
+     "s1_cells_ok": "18/18",
+     "acceptable": true
+    },
+    "bayes_hpd": {
+     "coverage": 0.9492592592592592,
+     "ci": [
+      0.9430796775341509,
+      0.9548001061297605
+     ],
+     "coverage_informative": 0.9540358744394619,
+     "ci_informative": [
+      0.9466628034171679,
+      0.9604323287026498
+     ],
+     "n_informative": 3568,
+     "mean_cwidth": 3.2867302069591218,
+     "bad_cells": [],
+     "bad_cells_informative": [],
+     "s1_cells_ok": "16/18",
+     "acceptable": true
+    },
+    "bayes_et_w": {
+     "coverage": 0.9507407407407408,
+     "ci": [
+      0.9446414836614179,
+      0.9561991566675023
+     ],
+     "coverage_informative": 0.9543521406294301,
+     "ci_informative": [
+      0.946955576427043,
+      0.9607600594572356
+     ],
+     "n_informative": 3527,
+     "mean_cwidth": 3.2257019547206327,
+     "bad_cells": [],
+     "bad_cells_informative": [],
+     "s1_cells_ok": "18/18",
+     "acceptable": true
+    },
+    "profile_ml": {
+     "coverage": 0.9331481481481482,
+     "ci": [
+      0.9261738152550423,
+      0.9395066521768987
+     ],
+     "coverage_informative": 0.944794952681388,
+     "ci_informative": [
+      0.9370785440984033,
+      0.9516139176534157
+     ],
+     "n_informative": 3804,
+     "mean_cwidth": 2.993439270689741,
+     "bad_cells": [
+      29,
+      38,
+      41
+     ],
+     "bad_cells_informative": [],
+     "s1_cells_ok": "13/18",
+     "acceptable": false
+    }
+   }
+  },
+  "verdicts": [
+   {
+    "class": "brownian",
+    "rival": "wald",
+    "coverage_difference": [
+     -0.005185185185185185,
+     -0.00965656276692927,
+     -0.0007138076034410995
+    ],
+    "width_difference": [
+     0.047402008428760335,
+     0.02668929431092455,
+     0.06811472254659612
+    ],
+    "verdict": "no clear difference"
+   },
+   {
+    "class": "brownian",
+    "rival": "bayes_et",
+    "coverage_difference": [
+     0.0014814814814814814,
+     -0.0010329981964451666,
+     0.003995961159408129
+    ],
+    "width_difference": [
+     -0.08558032033212763,
+     -0.10817600880416312,
+     -0.06298463186009215
+    ],
+    "verdict": "no clear difference"
+   },
+   {
+    "class": "brownian",
+    "rival": "bayes_hpd",
+    "coverage_difference": [
+     0.0011111111111111111,
+     -0.0018821640739025691,
+     0.004104386296124791
+    ],
+    "width_difference": [
+     -0.062340309947387616,
+     -0.08193268650057389,
+     -0.04274793339420134
+    ],
+    "verdict": "no clear difference"
+   },
+   {
+    "class": "directed",
+    "rival": "wald",
+    "coverage_difference": [
+     -0.005185185185185185,
+     -0.00858752220957986,
+     -0.0017828481607905103
+    ],
+    "width_difference": [
+     0.11718947172129522,
+     0.0904745303654278,
+     0.14390441307716265
+    ],
+    "verdict": "rival better"
+   },
+   {
+    "class": "directed",
+    "rival": "bayes_et",
+    "coverage_difference": [
+     0.010555555555555556,
+     0.007260568133969665,
+     0.013850542977141448
+    ],
+    "width_difference": [
+     -0.23332784427586528,
+     -0.26274039147877526,
+     -0.2039152970729553
+    ],
+    "verdict": "profile better"
+   },
+   {
+    "class": "directed",
+    "rival": "bayes_hpd",
+    "coverage_difference": [
+     0.012222222222222223,
+     0.008326318460945456,
+     0.01611812598349899
+    ],
+    "width_difference": [
+     -0.18876563058530896,
+     -0.21585891448087938,
+     -0.16167234668973854
+    ],
+    "verdict": "profile better"
+   },
+   {
+    "class": "confined",
+    "rival": "wald",
+    "coverage_difference": [
+     0.005925925925925926,
+     0.0009249528585089555,
+     0.010926898993342895
+    ],
+    "width_difference": [
+     0.7661988169156679,
+     0.7023736451646528,
+     0.830023988666683
+    ],
+    "verdict": "neither acceptable"
+   },
+   {
+    "class": "confined",
+    "rival": "bayes_et",
+    "coverage_difference": [
+     -0.008148148148148147,
+     -0.01273450055514906,
+     -0.003561795741147235
+    ],
+    "width_difference": [
+     -0.32009184156082743,
+     -0.37841179672669734,
+     -0.2617718863949575
+    ],
+    "verdict": "rival better"
+   },
+   {
+    "class": "confined",
+    "rival": "bayes_hpd",
+    "coverage_difference": [
+     -0.007407407407407408,
+     -0.012353985048337904,
+     -0.002460829766476911
+    ],
+    "width_difference": [
+     -0.18366741873200584,
+     -0.24332294791293865,
+     -0.12401188955107303
+    ],
+    "verdict": "rival better"
+   }
+  ]
+ },
+ "secondary_free": {
+  "acceptable": {
+   "brownian": {
+    "profile": {
+     "coverage": 0.9503703703703704,
+     "ci": [
+      0.9415194906334989,
+      0.9579415306723655
+     ],
+     "coverage_informative": 0.9634408602150538,
+     "ci_informative": [
+      0.9550158239000298,
+      0.9703369912681074
+     ],
+     "n_informative": 2325,
+     "mean_cwidth": 1.5385930320869179,
+     "bad_cells": [],
+     "bad_cells_informative": [],
+     "s1_cells_ok": "7/9",
+     "acceptable": true
+    },
+    "wald": {
+     "coverage": 0.9492592592592592,
+     "ci": [
+      0.9403240516900935,
+      0.9569179045961018
+     ],
+     "coverage_informative": 0.952175786299009,
+     "ci_informative": [
+      0.9427222245596023,
+      0.9601350399803825
+     ],
+     "n_informative": 2321,
+     "mean_cwidth": 1.4649625483125552,
+     "bad_cells": [],
+     "bad_cells_informative": [],
+     "s1_cells_ok": "8/9",
+     "acceptable": true
+    },
+    "bayes_et": {
+     "coverage": 0.9292592592592592,
+     "ci": [
+      0.9189660840860614,
+      0.9383327018460905
+     ],
+     "coverage_informative": 0.9278825995807128,
+     "ci_informative": [
+      0.9167983368440876,
+      0.9375907196015362
+     ],
+     "n_informative": 2385,
+     "mean_cwidth": 1.574173943867862,
+     "bad_cells": [
+      2,
+      7
+     ],
+     "bad_cells_informative": [
+      2,
+      7
+     ],
+     "s1_cells_ok": "6/9",
+     "acceptable": false
+    },
+    "bayes_hpd": {
+     "coverage": 0.9177777777777778,
+     "ci": [
+      0.906812922470595,
+      0.9275555249249767
+     ],
+     "coverage_informative": 0.9160781055255505,
+     "ci_informative": [
+      0.9043273216693988,
+      0.9265029233769939
+     ],
+     "n_informative": 2407,
+     "mean_cwidth": 1.5192654575142828,
+     "bad_cells": [
+      2,
+      7
+     ],
+     "bad_cells_informative": [
+      2,
+      7
+     ],
+     "s1_cells_ok": "5/9",
+     "acceptable": false
+    },
+    "bayes_et_w": {
+     "coverage": 0.9307407407407408,
+     "ci": [
+      0.920539248639706,
+      0.9397182906520046
+     ],
+     "coverage_informative": 0.9285415796071876,
+     "ci_informative": [
+      0.9175195947853372,
+      0.9381899025833971
+     ],
+     "n_informative": 2393,
+     "mean_cwidth": 1.4930620831103971,
+     "bad_cells": [
+      2,
+      7
+     ],
+     "bad_cells_informative": [
+      2,
+      7
+     ],
+     "s1_cells_ok": "6/9",
+     "acceptable": false
+    },
+    "profile_ml": {
+     "coverage": 0.9503703703703704,
+     "ci": [
+      0.9415194906334989,
+      0.9579415306723655
+     ],
+     "coverage_informative": 0.9634408602150538,
+     "ci_informative": [
+      0.9550158239000298,
+      0.9703369912681074
+     ],
+     "n_informative": 2325,
+     "mean_cwidth": 1.5385930320869179,
+     "bad_cells": [],
+     "bad_cells_informative": [],
+     "s1_cells_ok": "7/9",
+     "acceptable": true
+    }
+   },
+   "directed": {
+    "profile": {
+     "coverage": 0.9531481481481482,
+     "ci": [
+      0.9471825097348024,
+      0.9584695226747572
+     ],
+     "coverage_informative": 0.9574959574959575,
+     "ci_informative": [
+      0.9510698374922721,
+      0.9631108537804933
+     ],
+     "n_informative": 4329,
+     "mean_cwidth": 2.05586059807696,
+     "bad_cells": [],
+     "bad_cells_informative": [],
+     "s1_cells_ok": "18/18",
+     "acceptable": true
+    },
+    "wald": {
+     "coverage": 0.9461111111111111,
+     "ci": [
+      0.9397653438230813,
+      0.9518226194276864
+     ],
+     "coverage_informative": 0.936735165088894,
+     "ci_informative": [
+      0.9290909305682049,
+      0.9436053458555183
+     ],
+     "n_informative": 4331,
+     "mean_cwidth": 1.815259841697921,
+     "bad_cells": [],
+     "bad_cells_informative": [],
+     "s1_cells_ok": "15/18",
+     "acceptable": false
+    },
+    "bayes_et": {
+     "coverage": 0.9324074074074075,
+     "ci": [
+      0.9253995277343595,
+      0.9388005113650771
+     ],
+     "coverage_informative": 0.9262704174228675,
+     "ci_informative": [
+      0.9181790241696036,
+      0.933619490141591
+     ],
+     "n_informative": 4408,
+     "mean_cwidth": 2.2310199400671236,
+     "bad_cells": [
+      13,
+      16,
+      25
+     ],
+     "bad_cells_informative": [
+      13,
+      16,
+      25
+     ],
+     "s1_cells_ok": "11/18",
+     "acceptable": false
+    },
+    "bayes_hpd": {
+     "coverage": 0.9155555555555556,
+     "ci": [
+      0.9078407402376314,
+      0.9226795542973303
+     ],
+     "coverage_informative": 0.908622620380739,
+     "ci_informative": [
+      0.8998159129986334,
+      0.9167268159445754
+     ],
+     "n_informative": 4465,
+     "mean_cwidth": 2.114846173721079,
+     "bad_cells": [
+      11,
+      13,
+      16,
+      20,
+      22,
+      23,
+      25
+     ],
+     "bad_cells_informative": [
+      13,
+      16,
+      22,
+      25
+     ],
+     "s1_cells_ok": "10/18",
+     "acceptable": false
+    },
+    "bayes_et_w": {
+     "coverage": 0.9337037037037037,
+     "ci": [
+      0.926754684144521,
+      0.9400361045367983
+     ],
+     "coverage_informative": 0.925033768572715,
+     "ci_informative": [
+      0.916917063607328,
+      0.9324159670405132
+     ],
+     "n_informative": 4442,
+     "mean_cwidth": 1.999027952548478,
+     "bad_cells": [
+      13,
+      16,
+      25
+     ],
+     "bad_cells_informative": [
+      13,
+      16,
+      25
+     ],
+     "s1_cells_ok": "11/18",
+     "acceptable": false
+    },
+    "profile_ml": {
+     "coverage": 0.8646296296296296,
+     "ci": [
+      0.8552450858895595,
+      0.8734957607857257
+     ],
+     "coverage_informative": 0.9388902468834026,
+     "ci_informative": [
+      0.9311304144655339,
+      0.9458266145458409
+     ],
+     "n_informative": 4091,
+     "mean_cwidth": 2.4366640480164166,
+     "bad_cells": [
+      9,
+      10,
+      11,
+      18,
+      19,
+      20,
+      23
+     ],
+     "bad_cells_informative": [],
+     "s1_cells_ok": "9/18",
+     "acceptable": false
+    }
+   },
+   "confined": {
+    "profile": {
+     "coverage": 0.9622222222222222,
+     "ci": [
+      0.9567996499643863,
+      0.9669876295183519
+     ],
+     "coverage_informative": 0.9513060303128024,
+     "ci_informative": [
+      0.9431565620743145,
+      0.9583387436032702
+     ],
+     "n_informative": 3101,
+     "mean_cwidth": 4.202701824473393,
+     "bad_cells": [],
+     "bad_cells_informative": [
+      32
+     ],
+     "s1_cells_ok": "17/18",
+     "acceptable": false
+    },
+    "wald": {
+     "coverage": 0.8196296296296296,
+     "ci": [
+      0.8091483761460067,
+      0.8296564493296367
+     ],
+     "coverage_informative": 0.773674492218412,
+     "ci_informative": [
+      0.7600809229024603,
+      0.7867139886944099
+     ],
+     "n_informative": 3791,
+     "mean_cwidth": 2.5945037878361825,
+     "bad_cells": [
+      29,
+      31,
+      34,
+      38,
+      40,
+      41,
+      43,
+      44
+     ],
+     "bad_cells_informative": [
+      28,
+      31,
+      32,
+      34,
+      40,
+      41,
+      43,
+      44
+     ],
+     "s1_cells_ok": "8/18",
+     "acceptable": false
+    },
+    "bayes_et": {
+     "coverage": 0.9424074074074074,
+     "ci": [
+      0.9358734118848323,
+      0.9483124097034134
+     ],
+     "coverage_informative": 0.907608695652174,
+     "ci_informative": [
+      0.8969546600872685,
+      0.9172628006395626
+     ],
+     "n_informative": 3128,
+     "mean_cwidth": 4.592180443425637,
+     "bad_cells": [
+      32,
+      34,
+      35,
+      43,
+      44
+     ],
+     "bad_cells_informative": [
+      32,
+      34,
+      35,
+      43
+     ],
+     "s1_cells_ok": "13/18",
+     "acceptable": false
+    },
+    "bayes_hpd": {
+     "coverage": 0.9262962962962963,
+     "ci": [
+      0.9190201362097451,
+      0.9329663691465303
+     ],
+     "coverage_informative": 0.8841577958672511,
+     "ci_informative": [
+      0.8725945188055206,
+      0.8947981213865264
+     ],
+     "n_informative": 3194,
+     "mean_cwidth": 4.487913434474331,
+     "bad_cells": [
+      32,
+      34,
+      35,
+      43,
+      44
+     ],
+     "bad_cells_informative": [
+      32,
+      34,
+      35,
+      43
+     ],
+     "s1_cells_ok": "11/18",
+     "acceptable": false
+    },
+    "bayes_et_w": {
+     "coverage": 0.9414814814814815,
+     "ci": [
+      0.9349015801456979,
+      0.9474337060269173
+     ],
+     "coverage_informative": 0.9072262543389081,
+     "ci_informative": [
+      0.8966264599401114,
+      0.9168399655015574
+     ],
+     "n_informative": 3169,
+     "mean_cwidth": 4.100451259670159,
+     "bad_cells": [
+      32,
+      34,
+      35,
+      43,
+      44
+     ],
+     "bad_cells_informative": [
+      32,
+      34,
+      35,
+      43
+     ],
+     "s1_cells_ok": "13/18",
+     "acceptable": false
+    },
+    "profile_ml": {
+     "coverage": 0.8207407407407408,
+     "ci": [
+      0.8102833732085575,
+      0.8307420947658426
+     ],
+     "coverage_informative": 0.8396660909614277,
+     "ci_informative": [
+      0.8270907765263016,
+      0.8514910472697306
+     ],
+     "n_informative": 3474,
+     "mean_cwidth": 3.2546412622824223,
+     "bad_cells": [
+      28,
+      29,
+      32,
+      38,
+      40,
+      41,
+      43,
+      44
+     ],
+     "bad_cells_informative": [
+      32,
+      40,
+      41,
+      43,
+      44
+     ],
+     "s1_cells_ok": "9/18",
+     "acceptable": false
+    }
+   }
+  },
+  "verdicts": [
+   {
+    "class": "brownian",
+    "rival": "wald",
+    "coverage_difference": [
+     0.0011111111111111111,
+     -0.004919742982506826,
+     0.007141965204729049
+    ],
+    "width_difference": [
+     0.07363048377436239,
+     0.04559524273186385,
+     0.10166572481686093
+    ],
+    "verdict": "no clear difference"
+   },
+   {
+    "class": "brownian",
+    "rival": "bayes_et",
+    "coverage_difference": [
+     0.021111111111111112,
+     0.011762380100554677,
+     0.030459842121667545
+    ],
+    "width_difference": [
+     -0.035580911780944455,
+     -0.0635606032142838,
+     -0.007601220347605103
+    ],
+    "verdict": "profile better"
+   },
+   {
+    "class": "brownian",
+    "rival": "bayes_hpd",
+    "coverage_difference": [
+     0.03259259259259259,
+     0.02229572346846582,
+     0.042889461716719354
+    ],
+    "width_difference": [
+     0.019327574572634943,
+     -0.0048520154139012305,
+     0.04350716455917111
+    ],
+    "verdict": "profile better"
+   },
+   {
+    "class": "directed",
+    "rival": "wald",
+    "coverage_difference": [
+     0.007037037037037037,
+     0.0024781874002352275,
+     0.011595886673838846
+    ],
+    "width_difference": [
+     0.24060075637903866,
+     0.20038161858667844,
+     0.28081989417139885
+    ],
+    "verdict": "profile better"
+   },
+   {
+    "class": "directed",
+    "rival": "bayes_et",
+    "coverage_difference": [
+     0.02074074074074074,
+     0.014311851985015597,
+     0.027169629496465883
+    ],
+    "width_difference": [
+     -0.1751593419901636,
+     -0.20295656705881793,
+     -0.14736211692150925
+    ],
+    "verdict": "profile better"
+   },
+   {
+    "class": "directed",
+    "rival": "bayes_hpd",
+    "coverage_difference": [
+     0.037592592592592594,
+     0.030176852715248455,
+     0.045008332469936733
+    ],
+    "width_difference": [
+     -0.0589855756441193,
+     -0.08015823939141095,
+     -0.037812911896827645
+    ],
+    "verdict": "profile better"
+   },
+   {
+    "class": "confined",
+    "rival": "wald",
+    "coverage_difference": [
+     0.1425925925925926,
+     0.13262388452861953,
+     0.15256130065656567
+    ],
+    "width_difference": [
+     1.60819803663721,
+     1.506953979915422,
+     1.709442093358998
+    ],
+    "verdict": "neither acceptable"
+   },
+   {
+    "class": "confined",
+    "rival": "bayes_et",
+    "coverage_difference": [
+     0.019814814814814816,
+     0.013974400698204414,
+     0.025655228931425217
+    ],
+    "width_difference": [
+     -0.3894786189522438,
+     -0.45295344128988646,
+     -0.3260037966146011
+    ],
+    "verdict": "neither acceptable"
+   },
+   {
+    "class": "confined",
+    "rival": "bayes_hpd",
+    "coverage_difference": [
+     0.035925925925925924,
+     0.029262016798183958,
+     0.04258983505366789
+    ],
+    "width_difference": [
+     -0.2852116100009386,
+     -0.3427050085167329,
+     -0.22771821148514426
+    ],
+    "verdict": "neither acceptable"
+   }
+  ]
+ }
+}

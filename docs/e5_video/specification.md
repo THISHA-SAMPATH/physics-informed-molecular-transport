@@ -1,7 +1,7 @@
 # E5: do the intervals stay reliable when the tracks come from video? — specification
 
-Status: **proposed 2026-12-23, awaiting approval. No E5 data exist except practice videos and a timing pilot with other seeds; interval coverage was not computed on any of them.**
-Once approved and frozen, nothing in sections 2-5 may change.
+Status: **approved by the user and frozen 2026-12-23 (`code_freeze.json` in this folder), before any E5 data existed. Only practice videos and a timing pilot with other seeds were run; interval coverage was not computed on any of them.**
+Nothing in sections 2-5 may change.
 
 ## 1. Question
 
@@ -74,3 +74,11 @@ The paper may claim reliability from video only for groups that are acceptable. 
 no tracks in an empty video; the bootstrap respects video clusters; the scorer detects an artificial linking failure.
 Practice videos: about 97% of spots found; about 2% wrong links on average, but 18 to 49% of crowded tracks contain at least one mixed identity.
 Pilot (`results/e5_smoke_v1/`): 20 cells, 1 video each, 709 rows, no failed computations. Full run: about 6 CPU-hours, so it can run on the laptop in roughly 1.5 to 2 hours with 4 workers.
+
+## 8. Change after the freeze (recorded 2026-12-23, before scoring)
+
+**D1. A video without molecules crashed the run.** The number of particles per video is random. Video 23 of cell 0 (Brownian, density 5, 200 photons, exposure 0.2) had none, and the frozen
+`match_truth` cannot read the empty array it was given. The other 19 cells had finished. The test for empty videos did not include this function.
+
+With the user's approval, cell 0 was run with `examples/e5_finish_empty_video.py`, which only gives the empty arrays the right shape. No frozen file was edited; seed, videos, settings and
+criteria are the same, and the 19 finished cells were not rerun. The empty video has 2 false detections and no tracks, so it adds no interval and cannot change coverage. No coverage had been computed when this was decided.

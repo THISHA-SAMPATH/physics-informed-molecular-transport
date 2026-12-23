@@ -223,7 +223,7 @@ full. Their details must be filled in from their own provenance files, not from 
 
 ---
 
-## EXP-E2 — Competitors with equal information (frozen 2026-12-23, not run)
+## EXP-E2 — Competitors with equal information (done 2026-12-23)
 
 | Field | Value |
 |---|---|
@@ -232,18 +232,20 @@ full. Their details must be filled in from their own provenance files, not from 
 | Pilot | `results/e2_smoke_v1/`: 1 track per cell, separate seed, no failed computations. Not E2 data |
 | Freeze | `docs/e2_competitors/code_freeze.json` |
 | Kaggle | `dist/e2_kaggle_bundle_v1/e2_bundle.zip`, fingerprint 8d4798102022dcbb9aa4c34fbc3b8ddd795295f1e20791853e5820d70ed36297; notebook `kaggle/e2_competitors_kaggle.ipynb`; instructions `kaggle/README_e2_kaggle.md` |
-| Status | Waiting for the six Kaggle chunks (about 37 CPU-hours) |
+| Status | Run and scored once, `results/e2_competitors_v1/`; `docs/e2_competitors/results.md`. Of 9 verdicts: 3 rival better (Wald for directed, both Bayesian for confined), 2 profile better, 3 no clear difference, 1 neither acceptable |
 
 ---
 
-## EXP-E5 — Intervals from simulated microscope video (designed 2026-12-23, not run)
+## EXP-E5 — Intervals from simulated microscope video (done 2026-12-23, main criterion failed)
 
 | Field | Value |
 |---|---|
 | Design | 20 cells, 60 videos each, seed 20270301; criteria V1-V5 in `docs/e5_video/specification.md` |
 | Code | `examples/e5_video.py`, `examples/e5_run.py`, scoring `examples/e5_score.py`; tracker settings `examples/e5_tune_tracker.py`; 9 tests |
 | Pilot | `results/e5_smoke_v1/`: 1 video per cell, separate seed. Not E5 data. Demo animation: `results/e5_demo_v1/` |
-| Status | Waiting for approval of the design (about 6 CPU-hours, laptop) |
+| Freeze | `docs/e5_video/code_freeze.json` |
+| Change after the freeze | D1: cell 0 finished with `examples/e5_finish_empty_video.py` after a crash on a video without molecules; decided before scoring |
+| Status | Run and scored once, `results/e5_video_v1/`; `docs/e5_video/results.md`. V1, V2 and V3 failed (0 of 10 groups acceptable), V4 damage in 3 of 10, V5 passed |
 
 ---
 

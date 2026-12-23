@@ -1,0 +1,978 @@
+[
+ {
+  "class": "brownian",
+  "density": 5,
+  "exposure": 0.2,
+  "methods": {
+   "ideal_links": {
+    "n_tracks": 962,
+    "n_videos": 119,
+    "coverage": [
+     0.9313929313929314,
+     0.9142821067821068,
+     0.9486411037426254
+    ],
+    "n_informative": 960,
+    "coverage_informative": [
+     0.9322916666666666,
+     0.9150943396226415,
+     0.9494962235880501
+    ],
+    "share_informative": 0.997920997920998,
+    "median_cwidth": 0.7760857300221993,
+    "interval_too_low": 0.02494802494802495,
+    "interval_too_high": 0.04365904365904366,
+    "not_computable": 0.0,
+    "mixed_tracks": 0.0,
+    "acceptable": false
+   },
+   "video": {
+    "n_tracks": 953,
+    "n_videos": 119,
+    "coverage": [
+     0.9275970619097587,
+     0.9100193963509575,
+     0.9449543666104585
+    ],
+    "n_informative": 951,
+    "coverage_informative": [
+     0.9284963196635121,
+     0.9110878661087866,
+     0.9456081154934135
+    ],
+    "share_informative": 0.9979013641133263,
+    "median_cwidth": 0.7587561413470336,
+    "interval_too_low": 0.023084994753410283,
+    "interval_too_high": 0.04931794333683106,
+    "not_computable": 0.0,
+    "mixed_tracks": 0.09024134312696747,
+    "acceptable": false
+   },
+   "video_free": {
+    "n_tracks": 953,
+    "n_videos": 119,
+    "coverage": [
+     0.9391395592864638,
+     0.923329507399333,
+     0.9542153840193062
+    ],
+    "n_informative": 887,
+    "coverage_informative": [
+     0.9458850056369785,
+     0.9292013684484806,
+     0.9608745684695051
+    ],
+    "share_informative": 0.9307450157397692,
+    "median_cwidth": 1.026408855600293,
+    "interval_too_low": 0.03672612801678909,
+    "interval_too_high": 0.024134312696747113,
+    "not_computable": 0.0,
+    "mixed_tracks": 0.09024134312696747,
+    "acceptable": true
+   },
+   "video_noblur": {
+    "n_tracks": 953,
+    "n_videos": 119,
+    "coverage": [
+     0.919202518363064,
+     0.8997911204490521,
+     0.9386248227313889
+    ],
+    "n_informative": 951,
+    "coverage_informative": [
+     0.9200841219768665,
+     0.9005398475398475,
+     0.9392624728850325
+    ],
+    "share_informative": 0.9979013641133263,
+    "median_cwidth": 0.7542955466729696,
+    "interval_too_low": 0.048268625393494226,
+    "interval_too_high": 0.03252885624344176,
+    "not_computable": 0.0,
+    "mixed_tracks": 0.09024134312696747,
+    "acceptable": false
+   }
+  },
+  "linking_effect": [
+   0.003795869483172787,
+   -0.008880395896308464,
+   0.01684819743959744
+  ],
+  "noise_ratio": 1.0349970252953038,
+  "noise_ok": true
+ },
+ {
+  "class": "brownian",
+  "density": 5,
+  "exposure": 1.0,
+  "methods": {
+   "ideal_links": {
+    "n_tracks": 1011,
+    "n_videos": 120,
+    "coverage": [
+     0.9208704253214639,
+     0.9021516089411076,
+     0.9390964246133696
+    ],
+    "n_informative": 1005,
+    "coverage_informative": [
+     0.9203980099502488,
+     0.901603953502452,
+     0.9387118524963192
+    ],
+    "share_informative": 0.9940652818991098,
+    "median_cwidth": 0.8112696813938274,
+    "interval_too_low": 0.024727992087042534,
+    "interval_too_high": 0.05440158259149357,
+    "not_computable": 0.0,
+    "mixed_tracks": 0.0,
+    "acceptable": false
+   },
+   "video": {
+    "n_tracks": 1009,
+    "n_videos": 120,
+    "coverage": [
+     0.9038652130822596,
+     0.8832024394524394,
+     0.9237840737078542
+    ],
+    "n_informative": 1003,
+    "coverage_informative": [
+     0.9032901296111665,
+     0.8826355129538522,
+     0.9232362955396662
+    ],
+    "share_informative": 0.9940535183349851,
+    "median_cwidth": 0.8155191661222161,
+    "interval_too_low": 0.030723488602576808,
+    "interval_too_high": 0.06541129831516353,
+    "not_computable": 0.0,
+    "mixed_tracks": 0.0802775024777007,
+    "acceptable": false
+   },
+   "video_free": {
+    "n_tracks": 1009,
+    "n_videos": 120,
+    "coverage": [
+     0.9286422200198216,
+     0.9116504854368932,
+     0.9446036990318026
+    ],
+    "n_informative": 958,
+    "coverage_informative": [
+     0.9290187891440501,
+     0.91151016294959,
+     0.9456168870337307
+    ],
+    "share_informative": 0.9494549058473737,
+    "median_cwidth": 1.022546519788322,
+    "interval_too_low": 0.04757185332011893,
+    "interval_too_high": 0.023785926660059464,
+    "not_computable": 0.0,
+    "mixed_tracks": 0.0802775024777007,
+    "acceptable": false
+   },
+   "video_noblur": {
+    "n_tracks": 1009,
+    "n_videos": 120,
+    "coverage": [
+     0.5401387512388504,
+     0.5054506719445857,
+     0.5753701423097974
+    ],
+    "n_informative": 1006,
+    "coverage_informative": [
+     0.5387673956262425,
+     0.5048823375182393,
+     0.5737717019491416
+    ],
+    "share_informative": 0.9970267591674926,
+    "median_cwidth": 0.7685484457113381,
+    "interval_too_low": 0.4390485629335976,
+    "interval_too_high": 0.02081268582755203,
+    "not_computable": 0.0,
+    "mixed_tracks": 0.0802775024777007,
+    "acceptable": false
+   }
+  },
+  "linking_effect": [
+   0.01700521223920426,
+   0.006036070652427677,
+   0.02856332344123608
+  ],
+  "noise_ratio": 1.0617244178012966,
+  "noise_ok": true
+ },
+ {
+  "class": "brownian",
+  "density": 25,
+  "exposure": 0.2,
+  "methods": {
+   "ideal_links": {
+    "n_tracks": 1200,
+    "n_videos": 120,
+    "coverage": [
+     0.8616666666666667,
+     0.8375,
+     0.8841666666666667
+    ],
+    "n_informative": 1192,
+    "coverage_informative": [
+     0.8624161073825504,
+     0.8373813337871363,
+     0.885357393379463
+    ],
+    "share_informative": 0.9933333333333333,
+    "median_cwidth": 0.7957278159374619,
+    "interval_too_low": 0.019166666666666665,
+    "interval_too_high": 0.11916666666666667,
+    "not_computable": 0.0,
+    "mixed_tracks": 0.0,
+    "acceptable": false
+   },
+   "video": {
+    "n_tracks": 1200,
+    "n_videos": 120,
+    "coverage": [
+     0.7958333333333333,
+     0.765,
+     0.825
+    ],
+    "n_informative": 1188,
+    "coverage_informative": [
+     0.7946127946127947,
+     0.7633113737647743,
+     0.8240740740740741
+    ],
+    "share_informative": 0.99,
+    "median_cwidth": 0.7760017391051367,
+    "interval_too_low": 0.021666666666666667,
+    "interval_too_high": 0.1825,
+    "not_computable": 0.0,
+    "mixed_tracks": 0.2675,
+    "acceptable": false
+   },
+   "video_free": {
+    "n_tracks": 1200,
+    "n_videos": 120,
+    "coverage": [
+     0.8691666666666666,
+     0.8475,
+     0.89
+    ],
+    "n_informative": 1101,
+    "coverage_informative": [
+     0.8746594005449592,
+     0.8512773722627737,
+     0.8968994679993822
+    ],
+    "share_informative": 0.9175,
+    "median_cwidth": 1.0791641914999892,
+    "interval_too_low": 0.04666666666666667,
+    "interval_too_high": 0.08416666666666667,
+    "not_computable": 0.0,
+    "mixed_tracks": 0.2675,
+    "acceptable": false
+   },
+   "video_noblur": {
+    "n_tracks": 1200,
+    "n_videos": 120,
+    "coverage": [
+     0.81,
+     0.7808333333333334,
+     0.8383333333333334
+    ],
+    "n_informative": 1190,
+    "coverage_informative": [
+     0.8092436974789916,
+     0.7801992573347732,
+     0.8371116708648195
+    ],
+    "share_informative": 0.9916666666666667,
+    "median_cwidth": 0.7724835194213537,
+    "interval_too_low": 0.041666666666666664,
+    "interval_too_high": 0.14833333333333334,
+    "not_computable": 0.0,
+    "mixed_tracks": 0.2675,
+    "acceptable": false
+   }
+  },
+  "linking_effect": [
+   0.06583333333333341,
+   0.03833333333333333,
+   0.09583333333333333
+  ],
+  "noise_ratio": 1.0949498565206797,
+  "noise_ok": true
+ },
+ {
+  "class": "brownian",
+  "density": 25,
+  "exposure": 1.0,
+  "methods": {
+   "ideal_links": {
+    "n_tracks": 1200,
+    "n_videos": 120,
+    "coverage": [
+     0.8533333333333334,
+     0.8275,
+     0.8783333333333333
+    ],
+    "n_informative": 1188,
+    "coverage_informative": [
+     0.8552188552188552,
+     0.8306655433866892,
+     0.8791946308724832
+    ],
+    "share_informative": 0.99,
+    "median_cwidth": 0.8511598675297805,
+    "interval_too_low": 0.021666666666666667,
+    "interval_too_high": 0.125,
+    "not_computable": 0.0,
+    "mixed_tracks": 0.0,
+    "acceptable": false
+   },
+   "video": {
+    "n_tracks": 1200,
+    "n_videos": 120,
+    "coverage": [
+     0.8375,
+     0.8141666666666667,
+     0.8608333333333333
+    ],
+    "n_informative": 1186,
+    "coverage_informative": [
+     0.8381112984822934,
+     0.8149071116359481,
+     0.8609750139586823
+    ],
+    "share_informative": 0.9883333333333333,
+    "median_cwidth": 0.8446359381299366,
+    "interval_too_low": 0.016666666666666666,
+    "interval_too_high": 0.14583333333333334,
+    "not_computable": 0.0,
+    "mixed_tracks": 0.25083333333333335,
+    "acceptable": false
+   },
+   "video_free": {
+    "n_tracks": 1200,
+    "n_videos": 120,
+    "coverage": [
+     0.91,
+     0.8941666666666667,
+     0.9266666666666666
+    ],
+    "n_informative": 1130,
+    "coverage_informative": [
+     0.911504424778761,
+     0.8949189276092542,
+     0.9281346732988979
+    ],
+    "share_informative": 0.9416666666666667,
+    "median_cwidth": 1.0456919831175897,
+    "interval_too_low": 0.03333333333333333,
+    "interval_too_high": 0.056666666666666664,
+    "not_computable": 0.0,
+    "mixed_tracks": 0.25083333333333335,
+    "acceptable": false
+   },
+   "video_noblur": {
+    "n_tracks": 1200,
+    "n_videos": 120,
+    "coverage": [
+     0.5808333333333333,
+     0.5458333333333333,
+     0.6158333333333333
+    ],
+    "n_informative": 1192,
+    "coverage_informative": [
+     0.5805369127516778,
+     0.5456812402894149,
+     0.6146711635750421
+    ],
+    "share_informative": 0.9933333333333333,
+    "median_cwidth": 0.7849472557045305,
+    "interval_too_low": 0.3591666666666667,
+    "interval_too_high": 0.06,
+    "not_computable": 0.0,
+    "mixed_tracks": 0.25083333333333335,
+    "acceptable": false
+   }
+  },
+  "linking_effect": [
+   0.015833333333333366,
+   -0.010833333333333361,
+   0.04249999999999998
+  ],
+  "noise_ratio": 1.1150765132621552,
+  "noise_ok": true
+ },
+ {
+  "class": "confined",
+  "density": 5,
+  "exposure": 0.2,
+  "methods": {
+   "ideal_links": {
+    "n_tracks": 942,
+    "n_videos": 120,
+    "coverage": [
+     0.9320594479830149,
+     0.9130878670612338,
+     0.9503697875195501
+    ],
+    "n_informative": 839,
+    "coverage_informative": [
+     0.9344457687723481,
+     0.9148418491484185,
+     0.9521599826574043
+    ],
+    "share_informative": 0.8906581740976646,
+    "median_cwidth": 0.9588188831000984,
+    "interval_too_low": 0.03078556263269639,
+    "interval_too_high": 0.037154989384288746,
+    "not_computable": 0.0,
+    "mixed_tracks": 0.0,
+    "acceptable": false
+   },
+   "video": {
+    "n_tracks": 937,
+    "n_videos": 120,
+    "coverage": [
+     0.9231590181430096,
+     0.9025397891690782,
+     0.9427686082864271
+    ],
+    "n_informative": 845,
+    "coverage_informative": [
+     0.9218934911242603,
+     0.8999970896391153,
+     0.9421386246686418
+    ],
+    "share_informative": 0.9018143009605123,
+    "median_cwidth": 0.9504849352771843,
+    "interval_too_low": 0.033084311632870865,
+    "interval_too_high": 0.04375667022411953,
+    "not_computable": 0.0,
+    "mixed_tracks": 0.06296691568836713,
+    "acceptable": false
+   },
+   "video_free": {
+    "n_tracks": 937,
+    "n_videos": 120,
+    "coverage": [
+     0.9370330843116329,
+     0.9199549485125857,
+     0.9534890006285356
+    ],
+    "n_informative": 715,
+    "coverage_informative": [
+     0.9370629370629371,
+     0.9171402116402116,
+     0.9567567567567568
+    ],
+    "share_informative": 0.7630736392742796,
+    "median_cwidth": 1.4140836093641542,
+    "interval_too_low": 0.04375667022411953,
+    "interval_too_high": 0.0192102454642476,
+    "not_computable": 0.0,
+    "mixed_tracks": 0.06296691568836713,
+    "acceptable": false
+   }
+  },
+  "linking_effect": [
+   0.008900429840005275,
+   -0.000999015532820267,
+   0.019265881760363784
+  ],
+  "noise_ratio": 1.0267773573104977,
+  "noise_ok": true
+ },
+ {
+  "class": "confined",
+  "density": 25,
+  "exposure": 0.2,
+  "methods": {
+   "ideal_links": {
+    "n_tracks": 1200,
+    "n_videos": 120,
+    "coverage": [
+     0.8691666666666666,
+     0.8458333333333333,
+     0.8925
+    ],
+    "n_informative": 1064,
+    "coverage_informative": [
+     0.8759398496240601,
+     0.8528058877644894,
+     0.8988471073933285
+    ],
+    "share_informative": 0.8866666666666667,
+    "median_cwidth": 1.0097460079790381,
+    "interval_too_low": 0.025833333333333333,
+    "interval_too_high": 0.105,
+    "not_computable": 0.0,
+    "mixed_tracks": 0.0,
+    "acceptable": false
+   },
+   "video": {
+    "n_tracks": 1200,
+    "n_videos": 120,
+    "coverage": [
+     0.8583333333333333,
+     0.8366666666666667,
+     0.8791666666666667
+    ],
+    "n_informative": 1097,
+    "coverage_informative": [
+     0.8614402917046491,
+     0.8402194422431035,
+     0.8825202515927804
+    ],
+    "share_informative": 0.9141666666666667,
+    "median_cwidth": 0.9637541429081046,
+    "interval_too_low": 0.029166666666666667,
+    "interval_too_high": 0.1125,
+    "not_computable": 0.0,
+    "mixed_tracks": 0.20333333333333334,
+    "acceptable": false
+   },
+   "video_free": {
+    "n_tracks": 1200,
+    "n_videos": 120,
+    "coverage": [
+     0.9141666666666667,
+     0.8966666666666666,
+     0.9308333333333333
+    ],
+    "n_informative": 918,
+    "coverage_informative": [
+     0.9030501089324618,
+     0.8811111111111111,
+     0.9236739725513724
+    ],
+    "share_informative": 0.765,
+    "median_cwidth": 1.4020202159980144,
+    "interval_too_low": 0.035833333333333335,
+    "interval_too_high": 0.05,
+    "not_computable": 0.0,
+    "mixed_tracks": 0.20333333333333334,
+    "acceptable": false
+   }
+  },
+  "linking_effect": [
+   0.010833333333333361,
+   -0.012499999999999956,
+   0.03499999999999992
+  ],
+  "noise_ratio": 1.0992056314169711,
+  "noise_ok": true
+ },
+ {
+  "class": "directed",
+  "density": 5,
+  "exposure": 0.2,
+  "methods": {
+   "ideal_links": {
+    "n_tracks": 972,
+    "n_videos": 120,
+    "coverage": [
+     0.9382716049382716,
+     0.9225336563048556,
+     0.9538304140770038
+    ],
+    "n_informative": 960,
+    "coverage_informative": [
+     0.9375,
+     0.9215686274509803,
+     0.9531581525123607
+    ],
+    "share_informative": 0.9876543209876543,
+    "median_cwidth": 0.7898517391706887,
+    "interval_too_low": 0.033950617283950615,
+    "interval_too_high": 0.027777777777777776,
+    "not_computable": 0.0,
+    "mixed_tracks": 0.0,
+    "acceptable": true
+   },
+   "video": {
+    "n_tracks": 972,
+    "n_videos": 120,
+    "coverage": [
+     0.9300411522633745,
+     0.9136681289723684,
+     0.9465365848699859
+    ],
+    "n_informative": 958,
+    "coverage_informative": [
+     0.930062630480167,
+     0.9133675766957501,
+     0.9466677115987461
+    ],
+    "share_informative": 0.98559670781893,
+    "median_cwidth": 0.7793630246778944,
+    "interval_too_low": 0.03189300411522634,
+    "interval_too_high": 0.03806584362139918,
+    "not_computable": 0.0,
+    "mixed_tracks": 0.06275720164609054,
+    "acceptable": false
+   },
+   "video_free": {
+    "n_tracks": 972,
+    "n_videos": 120,
+    "coverage": [
+     0.9300411522633745,
+     0.9138764699934913,
+     0.9454741594099987
+    ],
+    "n_informative": 850,
+    "coverage_informative": [
+     0.9376470588235294,
+     0.9212956162684424,
+     0.9527200716755843
+    ],
+    "share_informative": 0.8744855967078189,
+    "median_cwidth": 1.096221530505699,
+    "interval_too_low": 0.053497942386831275,
+    "interval_too_high": 0.01646090534979424,
+    "not_computable": 0.0,
+    "mixed_tracks": 0.06275720164609054,
+    "acceptable": false
+   },
+   "video_noblur": {
+    "n_tracks": 972,
+    "n_videos": 120,
+    "coverage": [
+     0.9094650205761317,
+     0.8919746547394852,
+     0.92596543274244
+    ],
+    "n_informative": 959,
+    "coverage_informative": [
+     0.9092805005213764,
+     0.8914623461511717,
+     0.9262040819776516
+    ],
+    "share_informative": 0.9866255144032922,
+    "median_cwidth": 0.7730636299860376,
+    "interval_too_low": 0.0668724279835391,
+    "interval_too_high": 0.023662551440329218,
+    "not_computable": 0.0,
+    "mixed_tracks": 0.06275720164609054,
+    "acceptable": false
+   }
+  },
+  "linking_effect": [
+   0.008230452674897082,
+   -0.0038848564195242846,
+   0.020774823303891517
+  ],
+  "noise_ratio": 1.0301387542033482,
+  "noise_ok": true
+ },
+ {
+  "class": "directed",
+  "density": 5,
+  "exposure": 1.0,
+  "methods": {
+   "ideal_links": {
+    "n_tracks": 925,
+    "n_videos": 119,
+    "coverage": [
+     0.9308108108108109,
+     0.9155701754385965,
+     0.9452487097861171
+    ],
+    "n_informative": 916,
+    "coverage_informative": [
+     0.9323144104803494,
+     0.917025747432135,
+     0.9471911039418549
+    ],
+    "share_informative": 0.9902702702702703,
+    "median_cwidth": 0.8124530766151086,
+    "interval_too_low": 0.034594594594594595,
+    "interval_too_high": 0.034594594594594595,
+    "not_computable": 0.0,
+    "mixed_tracks": 0.0,
+    "acceptable": false
+   },
+   "video": {
+    "n_tracks": 925,
+    "n_videos": 119,
+    "coverage": [
+     0.9232432432432433,
+     0.904812701886006,
+     0.940983606557377
+    ],
+    "n_informative": 916,
+    "coverage_informative": [
+     0.9246724890829694,
+     0.9060766022696085,
+     0.9422314485374013
+    ],
+    "share_informative": 0.9902702702702703,
+    "median_cwidth": 0.8127773619760579,
+    "interval_too_low": 0.032432432432432434,
+    "interval_too_high": 0.04432432432432432,
+    "not_computable": 0.0,
+    "mixed_tracks": 0.06918918918918919,
+    "acceptable": false
+   },
+   "video_free": {
+    "n_tracks": 925,
+    "n_videos": 119,
+    "coverage": [
+     0.9275675675675675,
+     0.9113630506091847,
+     0.943311224489796
+    ],
+    "n_informative": 853,
+    "coverage_informative": [
+     0.9413833528722158,
+     0.9258823172039168,
+     0.9565714621059691
+    ],
+    "share_informative": 0.9221621621621622,
+    "median_cwidth": 1.0315717423169595,
+    "interval_too_low": 0.055135135135135134,
+    "interval_too_high": 0.017297297297297298,
+    "not_computable": 0.0,
+    "mixed_tracks": 0.06918918918918919,
+    "acceptable": false
+   },
+   "video_noblur": {
+    "n_tracks": 925,
+    "n_videos": 119,
+    "coverage": [
+     0.5135135135135135,
+     0.4752688172043011,
+     0.5523560443490702
+    ],
+    "n_informative": 919,
+    "coverage_informative": [
+     0.5125136017410229,
+     0.47441122840131894,
+     0.550755939524838
+    ],
+    "share_informative": 0.9935135135135135,
+    "median_cwidth": 0.7620473505976388,
+    "interval_too_low": 0.4756756756756757,
+    "interval_too_high": 0.010810810810810811,
+    "not_computable": 0.0,
+    "mixed_tracks": 0.06918918918918919,
+    "acceptable": false
+   }
+  },
+  "linking_effect": [
+   0.007567567567567601,
+   -0.004618816584126195,
+   0.020364913969515525
+  ],
+  "noise_ratio": 1.0488910745026077,
+  "noise_ok": true
+ },
+ {
+  "class": "directed",
+  "density": 25,
+  "exposure": 0.2,
+  "methods": {
+   "ideal_links": {
+    "n_tracks": 1200,
+    "n_videos": 120,
+    "coverage": [
+     0.8683333333333333,
+     0.8458333333333333,
+     0.89
+    ],
+    "n_informative": 1183,
+    "coverage_informative": [
+     0.8689771766694844,
+     0.8464784037105034,
+     0.890939987348738
+    ],
+    "share_informative": 0.9858333333333333,
+    "median_cwidth": 0.8296852322303001,
+    "interval_too_low": 0.028333333333333332,
+    "interval_too_high": 0.10333333333333333,
+    "not_computable": 0.0,
+    "mixed_tracks": 0.0,
+    "acceptable": false
+   },
+   "video": {
+    "n_tracks": 1200,
+    "n_videos": 120,
+    "coverage": [
+     0.8491666666666666,
+     0.825,
+     0.8725
+    ],
+    "n_informative": 1187,
+    "coverage_informative": [
+     0.8491996630160067,
+     0.8250630782169891,
+     0.8727908628789285
+    ],
+    "share_informative": 0.9891666666666666,
+    "median_cwidth": 0.8115376454462369,
+    "interval_too_low": 0.028333333333333332,
+    "interval_too_high": 0.1225,
+    "not_computable": 0.0,
+    "mixed_tracks": 0.27666666666666667,
+    "acceptable": false
+   },
+   "video_free": {
+    "n_tracks": 1200,
+    "n_videos": 120,
+    "coverage": [
+     0.9008333333333334,
+     0.8825,
+     0.9183333333333333
+    ],
+    "n_informative": 1036,
+    "coverage_informative": [
+     0.9025096525096525,
+     0.8812530320143684,
+     0.9228517020089285
+    ],
+    "share_informative": 0.8633333333333333,
+    "median_cwidth": 1.151260016569663,
+    "interval_too_low": 0.04666666666666667,
+    "interval_too_high": 0.0525,
+    "not_computable": 0.0,
+    "mixed_tracks": 0.27666666666666667,
+    "acceptable": false
+   },
+   "video_noblur": {
+    "n_tracks": 1200,
+    "n_videos": 120,
+    "coverage": [
+     0.8525,
+     0.8283333333333334,
+     0.875
+    ],
+    "n_informative": 1189,
+    "coverage_informative": [
+     0.8528174936921783,
+     0.8288339771576214,
+     0.8757396449704142
+    ],
+    "share_informative": 0.9908333333333333,
+    "median_cwidth": 0.8061995121239737,
+    "interval_too_low": 0.05333333333333334,
+    "interval_too_high": 0.09416666666666666,
+    "not_computable": 0.0,
+    "mixed_tracks": 0.27666666666666667,
+    "acceptable": false
+   }
+  },
+  "linking_effect": [
+   0.019166666666666665,
+   -0.004166666666666652,
+   0.04249999999999998
+  ],
+  "noise_ratio": 1.0938935685691464,
+  "noise_ok": true
+ },
+ {
+  "class": "directed",
+  "density": 25,
+  "exposure": 1.0,
+  "methods": {
+   "ideal_links": {
+    "n_tracks": 1200,
+    "n_videos": 120,
+    "coverage": [
+     0.8416666666666667,
+     0.8175,
+     0.865
+    ],
+    "n_informative": 1179,
+    "coverage_informative": [
+     0.8396946564885496,
+     0.8153136087199755,
+     0.8635224287121785
+    ],
+    "share_informative": 0.9825,
+    "median_cwidth": 0.8851391978934646,
+    "interval_too_low": 0.019166666666666665,
+    "interval_too_high": 0.13916666666666666,
+    "not_computable": 0.0,
+    "mixed_tracks": 0.0,
+    "acceptable": false
+   },
+   "video": {
+    "n_tracks": 1200,
+    "n_videos": 120,
+    "coverage": [
+     0.7966666666666666,
+     0.77,
+     0.8233333333333334
+    ],
+    "n_informative": 1177,
+    "coverage_informative": [
+     0.7935429056924383,
+     0.7661528499102459,
+     0.8204478447410459
+    ],
+    "share_informative": 0.9808333333333333,
+    "median_cwidth": 0.8503474074554656,
+    "interval_too_low": 0.0175,
+    "interval_too_high": 0.18583333333333332,
+    "not_computable": 0.0,
+    "mixed_tracks": 0.2816666666666667,
+    "acceptable": false
+   },
+   "video_free": {
+    "n_tracks": 1200,
+    "n_videos": 120,
+    "coverage": [
+     0.8691666666666666,
+     0.845,
+     0.8933333333333333
+    ],
+    "n_informative": 1077,
+    "coverage_informative": [
+     0.8625812441968431,
+     0.8367725018201674,
+     0.8880526810912511
+    ],
+    "share_informative": 0.8975,
+    "median_cwidth": 1.0768290854898084,
+    "interval_too_low": 0.030833333333333334,
+    "interval_too_high": 0.1,
+    "not_computable": 0.0,
+    "mixed_tracks": 0.2816666666666667,
+    "acceptable": false
+   },
+   "video_noblur": {
+    "n_tracks": 1200,
+    "n_videos": 120,
+    "coverage": [
+     0.5866666666666667,
+     0.5533333333333333,
+     0.6216666666666667
+    ],
+    "n_informative": 1191,
+    "coverage_informative": [
+     0.5835432409739715,
+     0.5504201680672269,
+     0.6179730548499787
+    ],
+    "share_informative": 0.9925,
+    "median_cwidth": 0.7931627124750564,
+    "interval_too_low": 0.3225,
+    "interval_too_high": 0.09083333333333334,
+    "not_computable": 0.0,
+    "mixed_tracks": 0.2816666666666667,
+    "acceptable": false
+   }
+  },
+  "linking_effect": [
+   0.04500000000000004,
+   0.015833333333333255,
+   0.07499999999999996
+  ],
+  "noise_ratio": 1.1160876757510085,
+  "noise_ok": true
+ }
+]
