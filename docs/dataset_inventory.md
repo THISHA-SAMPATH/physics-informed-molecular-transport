@@ -58,7 +58,7 @@ value may still be inside the data archives.
 | Download | 40–107 MB per condition | 1.17 GB, a single file | — |
 | Licence | CC BY 4.0 | CC BY 4.0 | Subscription paper; data unknown |
 
-Constraints for any real-data analysis (CLAUDE.md §7):
+Constraints for any real-data analysis:
 
 * No biological claims from classification alone.
 * No claim that a motor mechanism was identified.

@@ -97,10 +97,8 @@ python -m unittest discover -s tests                  # about 10 minutes
 python -m unittest tests.test_sptcompare              # tool only, seconds
 ```
 
-## Data and AI use
+## Data
 
 Data: Zenodo [24546145](https://zenodo.org/records/24546145), [834781](https://zenodo.org/records/834781), [7063294](https://zenodo.org/records/7063294), [7417870](https://zenodo.org/records/7417870), [18490732](https://zenodo.org/records/18490732), [21185514](https://zenodo.org/records/21185514), [7905013](https://zenodo.org/records/7905013) and [10705766](https://zenodo.org/records/10705766). Thanks to the authors for sharing them; they are not involved in this project.
-
-Much of the code and text was written with an AI assistant (Claude). The author chose the questions, approved the designs before each run and is responsible for the content.
 
 MIT licence.

@@ -8,8 +8,6 @@ Last updated: 2026-12-23.
 ## Current state
 
 * Branch `main`, in sync with `origin/main` at `24e5329` (Phase 3.3 v2.1 and Milestone 2 code).
-  History was rewritten by the user to remove attribution lines: `d99bc75` (benchmark source, was
-  `20db374`) and `3fd58f0` (report v2, was `7f32c6e`), same trees. `CLAUDE.md` is untracked and stays outside research commits.
 * Historical Phase 3.3 run at `D:\Downloads\phase3_3_B200_extract\phase3_3_full_B200` is
   unmodified (summary files keep their original 2026-12-21 15:17 timestamps).
 * Test suite (pytest, local Python 3.12.4, 2026-12-21 after Milestone 12 Kaggle prep): 290 passed, 1 skipped, 0 failed (35 subtests).
@@ -88,7 +86,7 @@ Outputs (git-ignored): `results/milestone2_profile_diagnostics_v1/`, `results/mi
 
 ## Decisions needed from the user
 
-* Commit Milestone 4 and Milestone 5 files (`CLAUDE.md` excluded).
+* Commit Milestone 4 and Milestone 5 files.
 * The untracked file `h origin main` (stray `git log` output) is the user's to delete or keep.
 
 ## Milestone 3 record (2026-12-21)
@@ -213,4 +211,4 @@ are recomputed. Corrected Phase 3.3 coverage: Brownian 0.942, directed 0.837, co
 
 ## Active processes
 
-None started by Claude.
+None.
