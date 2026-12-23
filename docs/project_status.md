@@ -202,7 +202,7 @@ are recomputed. Corrected Phase 3.3 coverage: Brownian 0.942, directed 0.837, co
 8. E5 (tracks from simulated video): designed 2026-12-23 at the user's request, `docs/e5_video/specification.md`; code, 9 tests and pilot done. Approved, frozen, run and scored once 2026-12-23: `docs/e5_video/results.md`.
    **The main criterion failed**: coverage 0.90 to 0.93 in sparse and 0.80 to 0.86 in crowded videos. No reliability claim from video. One recorded change after the freeze (empty video, D1).
    Cause found on new practice videos (exploratory): overlapping spots, `docs/e5_diagnosis/results.md`.
-9. Real data (user decision 2026-12-23: before the paper): `docs/real_data/plan.md`. Downloads wait for approval.
+9. Real data (user decision 2026-12-23: before the paper): `docs/real_data/plan.md`. R1 and R2 data downloaded and checked (`structure.md`); rules approved 2026-12-23. Code (`examples/real_run.py`, `real_score.py`), tests and track cutting done. One rule changed before the freeze (20 ms wait after a trap jump, not 5 ms). The change was approved and the code frozen 2026-12-23 (`docs/real_data/code_freeze.json`); run started locally (`results/real_data_v1/`).
    New code must stay outside `src`, because the freezes cover every file there.
    Later experiments: `docs/next_experiments_plan.md`. The user decided on 2026-12-23 not to apply to UTRIP, so Milestone 17 is dropped.
 

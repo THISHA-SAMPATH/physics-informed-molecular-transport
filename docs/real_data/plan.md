@@ -1,4 +1,4 @@
-# Real-data plan (draft 2026-12-23, nothing downloaded)
+# Real-data plan (2026-12-23; R1 and R2 data downloaded, see `structure.md`; rules drafted in `specification.md`)
 
 User decision 2026-12-23: finish real-data tests before writing the paper; there is time. Each test gets its own specification, with criteria fixed before its intervals are computed.
 

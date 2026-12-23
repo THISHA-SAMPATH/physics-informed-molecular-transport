@@ -259,6 +259,18 @@ full. Their details must be filled in from their own provenance files, not from 
 
 ---
 
+## EXP-REAL — Real-data tests R1 (trapped bead) and R2 (split tracks in cells) (frozen 2026-12-23, running)
+
+| Field | Value |
+|---|---|
+| Data | Zenodo 10705766 (`SwitchingTrap.zip`, CC0) and 24546145 (CC BY 4.0), `docs/real_data/structure.md` |
+| Design | R1: 1,620 tracks at 3 noise levels; R2: 2,920 tracks from 73 movies and 1,000 simulated control tracks; seed 20270401; `docs/real_data/specification.md` |
+| Code | `examples/real_run.py`, `examples/real_score.py`, `tests/test_real_data.py` |
+| Freeze | `docs/real_data/code_freeze.json` (code and prepared tracks) |
+| Status | Running locally, `results/real_data_v1/` |
+
+---
+
 ## Backlog: earlier experiments not yet registered in full
 
 Output directories present under `results/` (git-ignored): `milestone2_mlf_preliminary`,
