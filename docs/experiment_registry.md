@@ -293,6 +293,20 @@ full. Their details must be filled in from their own provenance files, not from 
 
 ---
 
+## EXP-GROUP — Reliable comparison of groups (design approved 2026-12-23)
+
+| Field | Value |
+|---|---|
+| Design | `docs/group_comparison/specification.md` (approved and frozen 2026-12-23, `freeze.json`) |
+| Run | Once, 2026-12-23, seed 99990013, 67 s, `results/group_v1/` |
+| Result | G1, G2, G5 pass in both sets; G3 fails in both; G4 passes in one: `docs/group_comparison/results.md` |
+| Exploratory | `examples/group_own_pilot.py`, seed 99990014: planning from own movies |
+| Practice run | `examples/group_methods_pilot.py`, development data only, seed 99990011 |
+| Confirmation data | Zenodo 7063294; Zenodo 7417870, 18490732, 21185514 (the vesicle set was replaced before the freeze: its files are crops of 54 movies) |
+| Code | `examples/group_study.py`, `examples/group_structure.py`, `tests/test_group_study.py`; rehearsed on development data |
+
+---
+
 ## Backlog: earlier experiments not yet registered in full
 
 Output directories present under `results/` (git-ignored): `milestone2_mlf_preliminary`,

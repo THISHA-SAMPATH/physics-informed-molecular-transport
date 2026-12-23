@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sptcompare"
+description = "Is the difference between two groups of particle tracks real? Counts movies, not tracks."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = ["numpy>=1.26", "scipy>=1.11", "pandas>=2.1", "matplotlib>=3.8"]
+dynamic = ["version"]
+
+[project.scripts]
+sptcompare = "sptcompare.cli:main"
+
+[project.urls]
+Source = "https://github.com/THISHA-SAMPATH/physics-informed-molecular-transport"
+
+[tool.setuptools]
+packages = ["sptcompare"]
+
+[tool.setuptools.dynamic]
+version = { attr = "sptcompare.__version__" }

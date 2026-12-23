@@ -1,7 +1,9 @@
 # Project status
 
 Project: Physics-Informed AI for Understanding Intracellular Molecular Transport.
-Last updated: 2026-12-23. Synthetic benchmark only; no experimental data analysed yet.
+Last updated: 2026-12-23.
+
+**Now:** the main study is reliable comparison of groups of tracks. The confirmation run is done (`docs/group_comparison/results.md`): counting tracks misleads in 26 of 26 conditions, counting movies is safe, planning from other laboratories' data fails. The tool `sptcompare` implements the safe test. Next: short summary, talk preparation, paper. The sections below are the history of earlier work.
 
 ## Current state
 
@@ -205,7 +207,7 @@ are recomputed. Corrected Phase 3.3 coverage: Brownian 0.942, directed 0.837, co
 9. Real data (user decision 2026-12-23: before the paper): `docs/real_data/plan.md`. R1 and R2 data downloaded and checked (`structure.md`); rules approved 2026-12-23. Code (`examples/real_run.py`, `real_score.py`), tests and track cutting done. One rule changed before the freeze (20 ms wait after a trap jump, not 5 ms). The change was approved and the code frozen 2026-12-23 (`docs/real_data/code_freeze.json`); run started locally (`results/real_data_v1/`), stopped at the user's request after 30 of 320 pieces; the other 290 ran on Kaggle. **Scored once 2026-12-23: `docs/real_data/results.md`.**
    Known D (trapped bead): all methods pass at low noise, none at high noise (x = 2). Cells: consistent in yeast, too narrow in HeLa; D changes along tracks in all four groups. R3 and R4 not started.
    HeLa diagnosis (exploratory), `docs/real_diagnosis/results.md`: the motion does not fit the models (uneven step sizes and directional memory); removing both removes the excess. Exact mechanism only partly identified.
-   **Main direction since 2026-12-23 (user decision): reliable comparison of groups**, `docs/group_comparison/gap.md`. Provisional go; Scopus search open. The warning (`docs/motion_warning/pilot.md`) is useful per movie or group, not per track.
+   **Main direction since 2026-12-23 (user decision): reliable comparison of groups**, `docs/group_comparison/gap.md`. Go; Scopus list screened; run done 2026-12-23. The warning (`docs/motion_warning/pilot.md`) is useful per movie or group, not per track.
    New code must stay outside `src`, because the freezes cover every file there.
    Later experiments: `docs/next_experiments_plan.md`. The user decided on 2026-12-23 not to apply to UTRIP, so Milestone 17 is dropped.
 

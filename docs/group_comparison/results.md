@@ -1,0 +1,59 @@
+# Results: is the difference between two groups of tracks real?
+
+Single run on 2026-12-23 after the freeze (`freeze.json`, SHA-256 `a835d272...`); 67 s; output `results/group_v1/`. Design and criteria: `specification.md`.
+Data: public tracks from four sets not used during development. 11 conditions (HaloTag proteins in U2OS cells) and 15 conditions (10 in *E. coli*, 5 in human cells of two other laboratories).
+
+![False differences per condition](../figures/false_differences.png)
+
+## Criteria
+
+| Criterion | Proteins (11) | Other laboratories (15) |
+|---|---|---|
+| **G1** false differences when tracks are counted (Welch): lower limit above 0.20 | **0.75** (0.67 to 0.83), **pass** | **0.43** (0.33 to 0.53), **pass** |
+| **G2** false differences when movies are counted (Welch): upper limit below 0.08, none above 0.12 | **0.040** (0.029 to 0.049), worst 0.062, **pass** | **0.041** (0.034 to 0.046), worst 0.057, **pass** |
+| **G3** power predicted from the practice data within 0.10 | largest error 0.12, **fail** | largest error 0.37, **fail** |
+| **G4** (secondary) moderated test | rate 0.057, worst 0.0995, gain 0.13, pass | rate 0.086, worst 0.124, **fail** |
+| **G5** known real difference is found | 1.00, pass | 1.00, pass |
+
+## Other tests, false differences at the main size (target 0.05)
+
+| Test | Proteins | Other laboratories |
+|---|---|---|
+| Kolmogorov-Smirnov on pooled steps | 0.91 | 0.52 |
+| Mann-Whitney on tracks | 0.76 | 0.44 |
+| Bootstrap of movies | 0.13 | 0.12 |
+| Student / permutation / weighted, on movies | 0.05 / 0.05 / 0.05 | 0.05 / 0.05 / 0.05 |
+| Welch on movies, noise-free D | 0.04 | 0.04 |
+
+Whole repeats against each other: 0 of 3 pairs (proteins) and 8 of 89 pairs (9%, other laboratories) with p < 0.05. The pairs overlap, so this is only a hint that days may differ slightly.
+
+## Reading
+
+* Counting tracks is badly misleading in every condition (0.15 to 0.97), in human cells and in bacteria. It is worse with many tracks per movie: 0.55 to 0.97 in human cells (about 150 to 13,000 tracks per movie), 0.15 to 0.46 in bacteria (11 to 24).
+* One value per movie is safe in all 26 conditions.
+* **The spread between movies cannot be carried over from other laboratories.** Tables of "cells needed" from our practice data would have promised far too much (0.57 instead of 0.24 for 4 movies and a 1.5-fold change). The numbers given in the design are therefore not a general guide.
+
+## Exploratory, after the run: planning from one's own movies
+
+`examples/group_own_pilot.py`: 26 conditions with at least 15 movies (practice and confirmation data together), 150 random pilots each, change of 1.5 times. A plan is enough if it reaches 80% power with the spread of all movies.
+
+| Pilot movies | Usual best guess is enough | Careful plan (upper 80% limit of the spread) is enough | Careful plan / truly needed, median (10 to 90%) |
+|---|---|---|---|
+| 3 | 41% | **82%** | 2.7 (0.6 to 8.5) |
+| 5 | 47% | **84%** | 1.9 (0.8 to 4.0) |
+| 8 | 55% | **87%** | 1.6 (0.8 to 2.6) |
+
+The upper limit of a variance is textbook statistics; that it works for this kind of data was checked here. It costs more movies than needed. Not a confirmed result, and pilots were drawn from the same movies that define the truth.
+
+## Checks
+
+* Separate recomputation with plain SciPy calls, another seed and the summary code of `sptcompare`: tracks 0.74 and 0.44, movies 0.038 and 0.045.
+* Data complete and checksums verified; no file twice; freeze hashes checked by the run itself.
+
+## Limits
+
+* Random splits reuse few movies; with 11 movies, 5 against 5 uses nearly all of them, which makes rates per condition imprecise and can make them too low (`dCTD`: 0.001).
+* The ten bacterial conditions come from one laboratory and are related. The first set comes from the same laboratory and cell line as part of the practice data.
+* One measure of motion. Localization noise is part of it; the noise-free version behaves the same.
+* Splitting at random spreads day effects over both groups. If all control cells are from one day and all treated cells from another, even counting movies can mislead.
+* That tracks of one cell are not independent is known. New here, as far as the searches show, is the measurement over many public tracking conditions. **No claim of a new statistical method.**

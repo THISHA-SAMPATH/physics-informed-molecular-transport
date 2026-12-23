@@ -1,135 +1,106 @@
-# Physics-Informed AI for Intracellular Molecular Transport Analysis
+# Is the difference real? Reliable group comparison for particle tracking
 
-**Research-oriented computational project | Machine Learning | Biophysics | Single-Particle Tracking**
+[![tests](https://github.com/THISHA-SAMPATH/physics-informed-molecular-transport/actions/workflows/tests.yml/badge.svg)](https://github.com/THISHA-SAMPATH/physics-informed-molecular-transport/actions/workflows/tests.yml)
 
-## Overview
+**In one sentence:** when scientists compare how molecules move in two groups of cells, a common way of counting finds differences that do not exist. This project measures how often that happens and offers a tool that avoids it.
 
-This project investigates machine learning approaches for analysing intracellular molecular transport using single-particle tracking (SPT) trajectories.
+![Rotating 3D view of real molecule tracks: free proteins wander, DNA-bound proteins stay in place](https://raw.githubusercontent.com/THISHA-SAMPATH/physics-informed-molecular-transport/main/docs/figures/real_tracks_3d.gif)
 
-The objective is to develop a reproducible computational framework for characterising molecular motion, estimating physical parameters and evaluating prediction reliability under noisy and unfamiliar observation conditions.
+*Real data, not an animation of an idea. Left: a free protein wanders. Right: a protein held by DNA stays almost in place, so its lines go straight up. The longest tracks of a fixed square are shown ([code](examples/readme_3d.py), data: [Zenodo 7063294](https://zenodo.org/records/7063294)).*
 
-## Research Questions
+## The problem, without jargon
 
-- How reliably can different molecular motion patterns be identified from short trajectories?
-- Can machine learning estimate meaningful physical parameters from noisy observations?
-- Can physics-informed constraints improve generalisation?
-- Can uncertainty estimation identify unreliable predictions under distribution shifts?
+Imagine asking whether students in school A are taller than in school B. You visit **one** class in each and measure every student 100 times. You now have thousands of numbers, but still only two classes. The numbers look like strong evidence and are not.
 
-These questions are exploratory. Research gaps and novelty will be established through literature review and controlled experiments.
+The same happens under the microscope. One cell gives hundreds of tracks, but they share that cell: its age, its health, its temperature. **The cells are the evidence, not the tracks.**
 
-## Motion Models
-
-- Free diffusion
-- Directed motion
-- Confined diffusion
-- Subdiffusion
-- State-switching motion (planned)
-
-## Methodology
-
-1. Trajectory data ingestion and quality control.
-2. Synthetic trajectory generation.
-3. Statistical and physical baselines.
-4. Machine learning model development.
-5. Physics-guided inference.
-6. Uncertainty and robustness evaluation.
-7. Benchmark comparison and visualisation.
-
-## Technology
-
-- **Currently used (Phase 1):** Python 3.12, NumPy, Pandas, SciPy, Matplotlib, JupyterLab.
-- **Planned for later phases:** Scikit-learn, PyTorch.
-
-## Input Data Format (Phase 1)
-
-Trajectory ingestion currently supports **CSV files** containing 2D single-particle tracking (SPT) coordinates over discrete frames.
-
-### Required CSV Columns
-
-| Column | Type | Description |
-| --- | --- | --- |
-| `track_id` | integer or non-empty string | Identifier of a tracked particle |
-| `frame` | integer | Discrete observation frame index |
-| `x` | finite float | Particle x-coordinate (in unspecified coordinate units) |
-| `y` | finite float | Particle y-coordinate (in unspecified coordinate units) |
-
-### Optional CSV Columns
-
-| Column | Type | Description |
-| --- | --- | --- |
-| `time` | finite float | Observation timestamp (non-decreasing within each track; unspecified time units) |
-
-No coordinate units or frame intervals are assumed from CSV data alone. Physical quantities (such as diffusion coefficients) are not computed unless explicit physical scaling metadata is supplied.
-
-## Usage: Trajectory Loader, Basic Analysis, and Plots
-
-```python
-from src.data import (
-    load_trajectory_csv,
-    plot_displacement_vs_frame,
-    plot_multiple_tracks,
-    plot_xy_trajectory,
-    summarize_trajectories,
-)
-
-dataset = load_trajectory_csv("path/to/trajectories.csv")
-print(dataset.report)
-
-summary = summarize_trajectories(dataset)
-print(summary.track_summary)
-print(summary.overview)
-
-plot_xy_trajectory(dataset, track_id=dataset.data["track_id"].iloc[0])
-plot_multiple_tracks(dataset)
-plot_displacement_vs_frame(dataset)
+```mermaid
+flowchart LR
+    A[Film of one cell] --> B[Hundreds of tracks]
+    B -->|count every track| C[Looks like huge evidence]
+    C --> D[False differences: 43 to 75%]
+    B -->|one average per cell| E[Honest amount of evidence]
+    E --> F[False differences: 4%]
 ```
 
-## Running Tests
+**Why it matters:** such comparisons are used to decide whether a drug or a mutation changes how a protein behaves. A false difference can send a laboratory after an effect that is not there.
 
-Run the automated `unittest` suite from the repository root using the project virtual environment:
+## What was tested
 
-```powershell
-.\.venv\Scripts\python.exe -m unittest discover -s tests -v
+Cells of the **same** kind were split at random into two groups, thousands of times. There is no true difference, so a sound test should report one in only 5% of cases.
+
+![False differences in 26 conditions](https://raw.githubusercontent.com/THISHA-SAMPATH/physics-informed-molecular-transport/main/docs/figures/false_differences.png)
+
+| What is counted | Human cells, one laboratory (11 conditions) | Other laboratories, human cells and bacteria (15 conditions) |
+|---|---|---|
+| every track | **75%** false differences | **43%** false differences |
+| one average per cell | 4% | 4% |
+
+The rules and pass marks were fixed before these data were analysed, and the test was run once. **Not everything worked:** the number of cells a laboratory needs could not be predicted from other laboratories' data. [Full results](docs/group_comparison/results.md) · [design and pass marks](docs/group_comparison/specification.md)
+
+## The tool
+
+Needs Python 3.10 or newer.
+
+```bash
+git clone https://github.com/THISHA-SAMPATH/physics-informed-molecular-transport.git
+cd physics-informed-molecular-transport
+pip install .
+
+sptcompare demo demo                                  # simulated example data
+sptcompare compare demo/control demo/treated          # report.html and movies.csv
+sptcompare plan demo/control --change 1.5             # how many movies are needed?
 ```
 
-## Repository Structure
+The answer comes in plain words:
 
-- `data/` — datasets and synthetic trajectories
-- `notebooks/` — exploratory research
-- `src/` — reusable implementation
-- `tests/` — validation and unit tests
-- `configs/` — experiment configurations
-- `results/` — generated experimental outputs
+```text
+The groups differ. The mean squared step in treated is 1.34 times that in control (95% range 1.01 to 1.77).
+p = 0.044, 8 and 8 movies
+```
 
-## Current Status
+**Input:** two folders with one file per movie, CSV (columns `track_id, frame, x, y`; common other names are recognised) or TrackMate XML. For days, pieces of one movie or frame times, use a table:
 
-**Stage:** Phase 1 — SPT Trajectory Data Foundation completed.
+```bash
+sptcompare compare --manifest movies.csv              # columns: file, group, and optionally cell, replicate, frame_time
+```
 
-Implemented in `src/data/` and `tests/`:
-- CSV trajectory loader (`load_trajectory_csv`) and schema contract (`TrajectoryMetadata`, `TrajectoryDataset`)
-- Structural and numeric validation (`validate_trajectory_dataframe`) with duplicate `(track_id, frame)` detection and per-track missing frame reporting
-- Basic coordinate-unit analysis (`compute_frame_displacements`, `summarize_tracks`, `compute_track_length_statistics`, `summarize_trajectories`)
-- Matplotlib visualizations (`plot_xy_trajectory`, `plot_multiple_tracks`, `plot_displacement_vs_frame`)
-- Programmatic `unittest` suite covering loader, validation, analysis, and visualization
+**It stops or warns when** files are pieces or copies of one movie, frame times or units differ, a group has only one movie, there are too few days, or one movie is far from the rest. If nothing is found, it says how large a change could have been missed.
 
-No experimental biological dataset is included, and no biological validation or novel scientific contribution is claimed at this stage.
+**It does not** track particles, name the type of motion, or correct for localization noise. Use movies with the same frame time, pixel size and brightness.
 
-## Known Limitations
+Files are treated as untrusted: sizes are limited, tables with shifted columns and XML with entities are refused, names are escaped in the report, and nothing is sent anywhere.
 
-- **No assumed physical scales:** Spatial displacements are reported in raw coordinate units; diffusion coefficients and physical velocities are not estimated without verified coordinate units and frame interval metadata.
-- **2D coordinates only:** Current schema requires `(x, y)` and does not yet ingest 3D (`z`) trajectories or raw microscopy video.
-- **Missing-frame handling:** Missing frames within tracks are detected and reflected in `delta_frame > 1`, but interpolation, blinking correction, and drift correction are not implemented.
-- **No motion classification or ML models:** Motion-regime classification, physical baselines (MSD fitting), state switching, and physics-informed ML models are deferred to subsequent phases.
+## How it works, for specialists
 
-## Reproducibility
+Track value: logarithm of the mean squared step between neighbouring frames. Movie value: mean over its tracks. The two groups are compared with Welch's t-test on movie values. If days are given, a stricter test with one value per day is added. The planning number uses the upper 80% limit of the spread between your own movies; in an exploratory check this was enough in 82 to 87% of cases, the usual best guess in only 41 to 55%.
 
-Install dependencies using:
+That tracks of one cell are not independent is well known in statistics ([Lord et al. 2020](https://doi.org/10.1083/jcb.202001064)), and variation between cells has been measured in tracking before ([Wieser et al. 2009](https://doi.org/10.1039/b902266j)). This project adds a measurement across many public tracking conditions and a tool. It does not claim a new statistical method.
+
+## Earlier work in this repository
+
+| Study | Outcome |
+|---|---|
+| Honest ranges for the diffusion coefficient of one short track | Works in many settings, fails for strong noise and for motion outside the models. [Confirmation](docs/milestone13_confirmation/confirmation_results.md) · [real data](docs/real_data/results.md) |
+| Why ranges fail in HeLa cells | Partly explained. [Diagnosis](docs/real_diagnosis/results.md) |
+| Warning for unusual motion | Not reliable for one track. [Practice run](docs/motion_warning/pilot.md) |
+
+All experiments, including failed ones: [registry](docs/experiment_registry.md).
+
+## Repository
+
+`sptcompare/` tool · `src/` motion models and inference · `examples/` experiments · `tests/` · `docs/` designs and results. Raw data are not included; Zenodo records are named in the design documents.
 
 ```bash
 pip install -r requirements.txt
+python -m unittest discover -s tests                  # about 10 minutes
+python -m unittest tests.test_sptcompare              # tool only, seconds
 ```
 
-## Research Integrity
+## Data and AI use
 
-Simulation results will be distinguished from experimental biological validation. Comparisons will use appropriate established baselines, and limitations will be documented.
+Data: Zenodo [24546145](https://zenodo.org/records/24546145), [834781](https://zenodo.org/records/834781), [7063294](https://zenodo.org/records/7063294), [7417870](https://zenodo.org/records/7417870), [18490732](https://zenodo.org/records/18490732), [21185514](https://zenodo.org/records/21185514), [7905013](https://zenodo.org/records/7905013) and [10705766](https://zenodo.org/records/10705766). Thanks to the authors for sharing them; they are not involved in this project.
 
+Much of the code and text was written with an AI assistant (Claude). The author chose the questions, approved the designs before each run and is responsible for the content.
+
+MIT licence.
