@@ -198,6 +198,8 @@ are recomputed. Corrected Phase 3.3 coverage: Brownian 0.942, directed 0.837, co
    Frozen, run once and scored 2026-12-23: `docs/e1_motion_type/results.md`. BIC selection fails; the union rule passes, mostly because it includes the confined model.
    Open weakness: confident answers on CTRW and D-switching tracks. 
 7. E2 (equal-information competitors): designed 2026-12-23, `docs/e2_competitors/specification.md`; code, 10 tests and timing pilot done. Approved and frozen 2026-12-23. **Not run yet**: waiting for the six Kaggle chunks (`kaggle/README_e2_kaggle.md`).
+8. E5 (tracks from simulated video): designed 2026-12-23 at the user's request, `docs/e5_video/specification.md`; code, 9 tests and pilot done. **Not approved, not frozen, not run.**
+   New code must stay outside `src`, because the three freezes cover every file there.
    Later experiments: `docs/next_experiments_plan.md`. The user decided on 2026-12-23 not to apply to UTRIP, so Milestone 17 is dropped.
 
 ## Active processes

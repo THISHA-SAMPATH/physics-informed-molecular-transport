@@ -236,6 +236,17 @@ full. Their details must be filled in from their own provenance files, not from 
 
 ---
 
+## EXP-E5 — Intervals from simulated microscope video (designed 2026-12-23, not run)
+
+| Field | Value |
+|---|---|
+| Design | 20 cells, 60 videos each, seed 20270301; criteria V1-V5 in `docs/e5_video/specification.md` |
+| Code | `examples/e5_video.py`, `examples/e5_run.py`, scoring `examples/e5_score.py`; tracker settings `examples/e5_tune_tracker.py`; 9 tests |
+| Pilot | `results/e5_smoke_v1/`: 1 video per cell, separate seed. Not E5 data. Demo animation: `results/e5_demo_v1/` |
+| Status | Waiting for approval of the design (about 6 CPU-hours, laptop) |
+
+---
+
 ## Backlog: earlier experiments not yet registered in full
 
 Output directories present under `results/` (git-ignored): `milestone2_mlf_preliminary`,
