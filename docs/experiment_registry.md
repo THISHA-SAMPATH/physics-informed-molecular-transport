@@ -208,7 +208,7 @@ full. Their details must be filled in from their own provenance files, not from 
 
 ---
 
-## EXP-E1 — Wrong or unknown motion type (frozen 2026-12-23, not run)
+## EXP-E1 — Wrong or unknown motion type (run and scored once, 2026-12-23)
 
 | Field | Value |
 |---|---|
@@ -217,7 +217,22 @@ full. Their details must be filled in from their own provenance files, not from 
 | Pilot | `results/e1_smoke_v1/`: 1 track per cell, separate seed, 0 exceptions. Not E1 data |
 | Freeze | `docs/e1_motion_type/code_freeze.json` |
 | Kaggle | `dist/e1_kaggle_bundle_v1/e1_bundle.zip`, fingerprint cdeb97821bfe013e6f3d28cabdaf73c0c0fa45b548965bd7219bc269b69eee1b; notebook `kaggle/e1_motion_type_kaggle.ipynb`; instructions `kaggle/README_e1_kaggle.md` |
-| Status | Waiting for the six Kaggle chunks (about 39 CPU-hours) |
+| Compute | 6 Kaggle chunks, 2,981 to 8,238 s each |
+| Output | `results/e1_motion_type_v1/`: 72 of 72 cells, 129,600 rows, 0 exceptions; scores copied to `docs/e1_motion_type/` |
+| Result | C0, C1, C3, C4 met; C2 (BIC) and C5 (switching drift) not met. `docs/e1_motion_type/results.md` |
+
+---
+
+## EXP-E2 — Competitors with equal information (frozen 2026-12-23, not run)
+
+| Field | Value |
+|---|---|
+| Design | 45 cells, 300 tracks each, seed 20270201; criteria in `docs/e2_competitors/specification.md` |
+| Code | `examples/e2_run.py`, `examples/e2_competitors.py`, scoring `examples/e2_score.py`, `tests/test_e2_competitors.py` (10 tests) |
+| Pilot | `results/e2_smoke_v1/`: 1 track per cell, separate seed, no failed computations. Not E2 data |
+| Freeze | `docs/e2_competitors/code_freeze.json` |
+| Kaggle | `dist/e2_kaggle_bundle_v1/e2_bundle.zip`, fingerprint 8d4798102022dcbb9aa4c34fbc3b8ddd795295f1e20791853e5820d70ed36297; notebook `kaggle/e2_competitors_kaggle.ipynb`; instructions `kaggle/README_e2_kaggle.md` |
+| Status | Waiting for the six Kaggle chunks (about 37 CPU-hours) |
 
 ---
 

@@ -195,7 +195,10 @@ are recomputed. Corrected Phase 3.3 coverage: Brownian 0.942, directed 0.837, co
 5. Literature search 2026-12-23: `docs/literature_search/README.md`. **Coverage of D intervals was already reported for long tracks (Ling et al. 2022)**; the claim is narrowed to
    short tracks, confinement and explicit not-identified output.
 6. E1 (wrong or unknown motion type): designed 2026-12-23, `docs/e1_motion_type/specification.md`; runner, scorer and 12 tests written, timing pilot done.
-   Approved and frozen 2026-12-23. **Not run yet**: waiting for the six Kaggle chunks (`kaggle/README_e1_kaggle.md`). Later experiments: `docs/next_experiments_plan.md`. The user decided on 2026-12-23 not to apply to UTRIP, so Milestone 17 is dropped.
+   Frozen, run once and scored 2026-12-23: `docs/e1_motion_type/results.md`. BIC selection fails; the union rule passes, mostly because it includes the confined model.
+   Open weakness: confident answers on CTRW and D-switching tracks. 
+7. E2 (equal-information competitors): designed 2026-12-23, `docs/e2_competitors/specification.md`; code, 10 tests and timing pilot done. Approved and frozen 2026-12-23. **Not run yet**: waiting for the six Kaggle chunks (`kaggle/README_e2_kaggle.md`).
+   Later experiments: `docs/next_experiments_plan.md`. The user decided on 2026-12-23 not to apply to UTRIP, so Milestone 17 is dropped.
 
 ## Active processes
 

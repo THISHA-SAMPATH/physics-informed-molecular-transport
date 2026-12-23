@@ -1,0 +1,235 @@
+{
+ "coverage_tests": {
+  "correct": {
+   "brownian": {
+    "n_cells": 9,
+    "n_eligible": 9,
+    "n_pass": 9,
+    "share": 1.0,
+    "pass": true,
+    "failing_cells": []
+   },
+   "directed": {
+    "n_cells": 18,
+    "n_eligible": 18,
+    "n_pass": 18,
+    "share": 1.0,
+    "pass": true,
+    "failing_cells": []
+   },
+   "confined": {
+    "n_cells": 18,
+    "n_eligible": 17,
+    "n_pass": 17,
+    "share": 1.0,
+    "pass": true,
+    "failing_cells": []
+   }
+  },
+  "bic": {
+   "brownian": {
+    "n_cells": 9,
+    "n_eligible": 9,
+    "n_pass": 9,
+    "share": 1.0,
+    "pass": true,
+    "failing_cells": []
+   },
+   "directed": {
+    "n_cells": 18,
+    "n_eligible": 18,
+    "n_pass": 13,
+    "share": 0.7222222222222222,
+    "pass": false,
+    "failing_cells": [
+     9,
+     11,
+     13,
+     20,
+     23
+    ]
+   },
+   "confined": {
+    "n_cells": 18,
+    "n_eligible": 17,
+    "n_pass": 6,
+    "share": 0.35294117647058826,
+    "pass": false,
+    "failing_cells": [
+     28,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     40,
+     41,
+     44
+    ]
+   }
+  },
+  "always_confined": {
+   "brownian": {
+    "n_cells": 9,
+    "n_eligible": 9,
+    "n_pass": 8,
+    "share": 0.8888888888888888,
+    "pass": false,
+    "failing_cells": [
+     0
+    ]
+   },
+   "directed": {
+    "n_cells": 18,
+    "n_eligible": 18,
+    "n_pass": 16,
+    "share": 0.8888888888888888,
+    "pass": false,
+    "failing_cells": [
+     9,
+     13
+    ]
+   },
+   "confined": {
+    "n_cells": 18,
+    "n_eligible": 17,
+    "n_pass": 17,
+    "share": 1.0,
+    "pass": true,
+    "failing_cells": []
+   }
+  },
+  "union": {
+   "brownian": {
+    "n_cells": 9,
+    "n_eligible": 9,
+    "n_pass": 9,
+    "share": 1.0,
+    "pass": true,
+    "failing_cells": []
+   },
+   "directed": {
+    "n_cells": 18,
+    "n_eligible": 18,
+    "n_pass": 18,
+    "share": 1.0,
+    "pass": true,
+    "failing_cells": []
+   },
+   "confined": {
+    "n_cells": 18,
+    "n_eligible": 16,
+    "n_pass": 16,
+    "share": 1.0,
+    "pass": true,
+    "failing_cells": []
+   }
+  }
+ },
+ "C0": true,
+ "C1": [
+  {
+   "truth": "directed",
+   "peclet": 3.0,
+   "rule": "always_brownian",
+   "n_identified": 2699,
+   "coverage": 0.6068914412745461,
+   "ci": [
+    0.5883248330249125,
+    0.6251542070116263
+   ],
+   "supported": true
+  },
+  {
+   "truth": "confined",
+   "kappa_dt": 0.6,
+   "rule": "always_brownian",
+   "n_identified": 2100,
+   "coverage": 0.38476190476190475,
+   "ci": [
+    0.3641810293318229,
+    0.40576361266068467
+   ],
+   "supported": true
+  },
+  {
+   "truth": "confined",
+   "kappa_dt": 0.6,
+   "rule": "always_directed",
+   "n_identified": 2155,
+   "coverage": 0.4440835266821346,
+   "ci": [
+    0.4232235830286508,
+    0.465142466726735
+   ],
+   "supported": true
+  }
+ ],
+ "C2": false,
+ "C3": true,
+ "C4": {
+  "closed_share": {
+   "correct": {
+    "brownian": 0.9862962962962963,
+    "directed": 0.9527777777777777,
+    "confined": 0.7957407407407407
+   },
+   "bic": {
+    "brownian": 0.9522222222222222,
+    "directed": 0.9524074074074074,
+    "confined": 0.8411111111111111
+   },
+   "always_confined": {
+    "brownian": 0.9218518518518518,
+    "directed": 0.9359259259259259,
+    "confined": 0.7957407407407407
+   },
+   "union": {
+    "brownian": 0.9214814814814815,
+    "directed": 0.9355555555555556,
+    "confined": 0.7838888888888889
+   }
+  },
+  "pass": true
+ },
+ "C5": {
+  "bic": {
+   "n_cells": 9,
+   "n_eligible": 9,
+   "n_pass": 4,
+   "share": 0.4444444444444444,
+   "pass": false,
+   "failing_cells": [
+    46,
+    49,
+    50,
+    52,
+    53
+   ]
+  },
+  "always_confined": {
+   "n_cells": 9,
+   "n_eligible": 9,
+   "n_pass": 7,
+   "share": 0.7777777777777778,
+   "pass": false,
+   "failing_cells": [
+    46,
+    52
+   ]
+  },
+  "union": {
+   "n_cells": 9,
+   "n_eligible": 9,
+   "n_pass": 8,
+   "share": 0.8888888888888888,
+   "pass": false,
+   "failing_cells": [
+    46
+   ]
+  }
+ },
+ "recommended": "union"
+}
