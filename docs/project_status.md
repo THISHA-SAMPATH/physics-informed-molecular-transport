@@ -201,7 +201,9 @@ are recomputed. Corrected Phase 3.3 coverage: Brownian 0.942, directed 0.837, co
    **The profile interval is not the best method overall**: Wald is better for directed and Bayes for confined motion when the noise is measured. With unknown noise (secondary) the profile does best. The paper's contribution is the coverage study, not the interval.
 8. E5 (tracks from simulated video): designed 2026-12-23 at the user's request, `docs/e5_video/specification.md`; code, 9 tests and pilot done. Approved, frozen, run and scored once 2026-12-23: `docs/e5_video/results.md`.
    **The main criterion failed**: coverage 0.90 to 0.93 in sparse and 0.80 to 0.86 in crowded videos. No reliability claim from video. One recorded change after the freeze (empty video, D1).
-   New code must stay outside `src`, because the three freezes cover every file there.
+   Cause found on new practice videos (exploratory): overlapping spots, `docs/e5_diagnosis/results.md`.
+9. Real data (user decision 2026-12-23: before the paper): `docs/real_data/plan.md`. Downloads wait for approval.
+   New code must stay outside `src`, because the freezes cover every file there.
    Later experiments: `docs/next_experiments_plan.md`. The user decided on 2026-12-23 not to apply to UTRIP, so Milestone 17 is dropped.
 
 ## Active processes

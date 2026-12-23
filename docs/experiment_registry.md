@@ -249,6 +249,16 @@ full. Their details must be filled in from their own provenance files, not from 
 
 ---
 
+## EXP-E5D — Cause of the video failure (exploratory, 2026-12-23)
+
+| Field | Value |
+|---|---|
+| Design | 300 new practice videos, seed 99990006, 6 position variants on the same tracks; `docs/e5_diagnosis/plan.md` |
+| Code and output | `examples/e5_diagnose.py`, `results/e5_diagnosis_v1/` |
+| Result | Overlapping spots (closer than about 0.5 um) explain most of the lost coverage; `docs/e5_diagnosis/results.md`. Confined motion not tested |
+
+---
+
 ## Backlog: earlier experiments not yet registered in full
 
 Output directories present under `results/` (git-ignored): `milestone2_mlf_preliminary`,
