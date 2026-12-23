@@ -1,5 +1,8 @@
 # Literature review and research-gap matrix (Milestone 5)
 
+**Update 2026-12-23:** a structured search found closer prior work and corrected several citations. Read `docs/literature_search/README.md` first; it replaces the novelty
+assessment below.
+
 Status: compiled 2026-12-21. **Targeted, not systematic.** This review extends
 `docs/milestone2/01_literature_review_and_gap.md` (references R1–R19, compiled 2026-12-16), which stays the record for those entries.
 New references R20–R32 cover the questions raised by Milestones 2–4:

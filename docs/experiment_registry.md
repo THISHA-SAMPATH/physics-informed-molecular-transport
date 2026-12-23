@@ -208,6 +208,19 @@ full. Their details must be filled in from their own provenance files, not from 
 
 ---
 
+## EXP-E1 — Wrong or unknown motion type (frozen 2026-12-23, not run)
+
+| Field | Value |
+|---|---|
+| Design | 72 cells, 300 tracks each, seed 20270115; criteria C0-C5 in `docs/e1_motion_type/specification.md` |
+| Code | `examples/e1_motion_type.py`, scoring `examples/e1_score.py`, `tests/test_e1_motion_type.py` (12 tests) |
+| Pilot | `results/e1_smoke_v1/`: 1 track per cell, separate seed, 0 exceptions. Not E1 data |
+| Freeze | `docs/e1_motion_type/code_freeze.json` |
+| Kaggle | `dist/e1_kaggle_bundle_v1/e1_bundle.zip`, fingerprint cdeb97821bfe013e6f3d28cabdaf73c0c0fa45b548965bd7219bc269b69eee1b; notebook `kaggle/e1_motion_type_kaggle.ipynb`; instructions `kaggle/README_e1_kaggle.md` |
+| Status | Waiting for the six Kaggle chunks (about 39 CPU-hours) |
+
+---
+
 ## Backlog: earlier experiments not yet registered in full
 
 Output directories present under `results/` (git-ignored): `milestone2_mlf_preliminary`,

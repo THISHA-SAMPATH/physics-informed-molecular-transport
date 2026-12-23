@@ -30,7 +30,8 @@ Last updated: 2026-12-23. Synthetic benchmark only; no experimental data analyse
 | 11 | Implementation | Core module, blur simulator, grid runner and summariser tested; smoke run done; Kaggle setup (`18107ef`) |
 | 12 | Ablations | Done 2026-12-23 on the development grid, with bootstrap baselines: `docs/milestone10_contribution/dev_grid_v2.md` |
 | 13 | Independent validation | Done 2026-12-23: S1 and S2 passed, S3 not supported overall; `docs/milestone13_confirmation/confirmation_results.md` |
-| 14–17 | Interpretation, manuscript, repository package, UTRIP materials | Not started |
+| 14–16 | Interpretation, manuscript, repository package | Not started; experiments E1–E4 come first |
+| 17 | UTRIP materials | Dropped by the user 2026-12-23 |
 
 ## Milestone 1 record (2026-12-21)
 
@@ -191,6 +192,10 @@ are recomputed. Corrected Phase 3.3 coverage: Brownian 0.942, directed 0.837, co
 3. Confirmation grid: run once and scored 2026-12-23, `docs/milestone13_confirmation/confirmation_results.md`. S1 and S2 passed; S3 is not supported overall.
    The method and these scores are final: any later method change needs a new version and new confirmation data.
 4. D2 download (1.17 GB): still pending approval.
+5. Literature search 2026-12-23: `docs/literature_search/README.md`. **Coverage of D intervals was already reported for long tracks (Ling et al. 2022)**; the claim is narrowed to
+   short tracks, confinement and explicit not-identified output.
+6. E1 (wrong or unknown motion type): designed 2026-12-23, `docs/e1_motion_type/specification.md`; runner, scorer and 12 tests written, timing pilot done.
+   Approved and frozen 2026-12-23. **Not run yet**: waiting for the six Kaggle chunks (`kaggle/README_e1_kaggle.md`). Later experiments: `docs/next_experiments_plan.md`. The user decided on 2026-12-23 not to apply to UTRIP, so Milestone 17 is dropped.
 
 ## Active processes
 
