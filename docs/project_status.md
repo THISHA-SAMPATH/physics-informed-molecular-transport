@@ -1,11 +1,11 @@
 # Project status
 
 Project: Physics-Informed AI for Understanding Intracellular Molecular Transport.
-Last updated: 2026-12-23.
+Last updated: 2026-12-24.
 
-**Now:** the main study is reliable comparison of groups of tracks. The confirmation run is done (`docs/group_comparison/results.md`): counting tracks misleads in 26 of 26 conditions, counting movies is safe, planning from other laboratories' data fails. The tool `sptcompare` implements the safe test. Next: short summary, talk preparation, paper. The sections below are the history of earlier work.
+**Now:** the main study is reliable comparison of groups of tracks. The confirmation run is done (`docs/group_comparison/results.md`): counting tracks misleads in 26 of 26 conditions, counting movies is safe, planning from other laboratories' data fails. The tool `sptcompare` implements the safe test. A preliminary survey of 60 papers (`docs/paper_survey/results.md`) and a two-page summary (`docs/summary/`) are done. Full test suite on 2026-12-24: 395 tests, 1 skipped, 0 failed. Open: a person must check the survey; paper. The sections below are the history of earlier work.
 
-## Current state
+## State on 2026-12-21
 
 * Branch `main`, in sync with `origin/main` at `24e5329` (Phase 3.3 v2.1 and Milestone 2 code).
 * Historical Phase 3.3 run at `D:\Downloads\phase3_3_B200_extract\phase3_3_full_B200` is

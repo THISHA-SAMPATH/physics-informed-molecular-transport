@@ -1,0 +1,210 @@
+{
+ "proteins": {
+  "conditions": 11,
+  "G1": {
+   "rate": 0.7486818181818182,
+   "low": 0.6663613636363637,
+   "high": 0.834869318181818,
+   "pass": true
+  },
+  "G2": {
+   "rate": 0.03977272727272727,
+   "low": 0.028589772727272728,
+   "high": 0.04945568181818181,
+   "worst": 0.0615,
+   "pass": true
+  },
+  "G3": {
+   "cells": [
+    {
+     "k": 3,
+     "ratio": 1.25,
+     "observed": 0.119,
+     "predicted": 0.17867531730171607
+    },
+    {
+     "k": 3,
+     "ratio": 1.5,
+     "observed": 0.29627272727272724,
+     "predicted": 0.42069781014221513
+    },
+    {
+     "k": 3,
+     "ratio": 2.0,
+     "observed": 0.6775454545454545,
+     "predicted": 0.7331796983032265
+    },
+    {
+     "k": 4,
+     "ratio": 1.25,
+     "observed": 0.1748,
+     "predicted": 0.2516017076155129
+    },
+    {
+     "k": 4,
+     "ratio": 1.5,
+     "observed": 0.45810000000000006,
+     "predicted": 0.5660502722853765
+    },
+    {
+     "k": 4,
+     "ratio": 2.0,
+     "observed": 0.83865,
+     "predicted": 0.8479200818897923
+    },
+    {
+     "k": 5,
+     "ratio": 1.25,
+     "observed": 0.22064999999999996,
+     "predicted": 0.3179932618026675
+    },
+    {
+     "k": 5,
+     "ratio": 1.5,
+     "observed": 0.58355,
+     "predicted": 0.6630230141973174
+    },
+    {
+     "k": 5,
+     "ratio": 2.0,
+     "observed": 0.8889000000000001,
+     "predicted": 0.9011621553548527
+    }
+   ],
+   "largest_error": 0.12442508286948789,
+   "pass": false
+  },
+  "G4": {
+   "rate": 0.05672727272727274,
+   "worst": 0.0995,
+   "gain_at_3": 0.12572727272727274,
+   "pass": true
+  },
+  "G5": {
+   "groups": [
+    "u2os_h2b-halotag_pajfx549",
+    "u2os_halotag_pajfx549"
+   ],
+   "movies": [
+    22,
+    22
+   ],
+   "ln_difference": 3.176966440713719,
+   "found": 1.0,
+   "pass": true
+  },
+  "repeats": {
+   "pairs": 3,
+   "share_p_below_0.05": 0.0
+  },
+  "noise_free": {
+   "movies_without_value": 0,
+   "welch_false_rate": 0.03754545454545454,
+   "worst": 0.05
+  }
+ },
+ "other laboratories": {
+  "conditions": 15,
+  "G1": {
+   "rate": 0.42789999999999995,
+   "low": 0.33159833333333333,
+   "high": 0.5300666666666667,
+   "pass": true
+  },
+  "G2": {
+   "rate": 0.04053333333333333,
+   "low": 0.033933333333333336,
+   "high": 0.046033333333333336,
+   "worst": 0.0565,
+   "pass": true
+  },
+  "G3": {
+   "cells": [
+    {
+     "k": 3,
+     "ratio": 1.25,
+     "observed": 0.0932,
+     "predicted": 0.17867531730171607
+    },
+    {
+     "k": 3,
+     "ratio": 1.5,
+     "observed": 0.18053333333333335,
+     "predicted": 0.42069781014221513
+    },
+    {
+     "k": 3,
+     "ratio": 2.0,
+     "observed": 0.36313333333333336,
+     "predicted": 0.7331796983032265
+    },
+    {
+     "k": 4,
+     "ratio": 1.25,
+     "observed": 0.1127,
+     "predicted": 0.2516017076155129
+    },
+    {
+     "k": 4,
+     "ratio": 1.5,
+     "observed": 0.23876666666666665,
+     "predicted": 0.5660502722853765
+    },
+    {
+     "k": 4,
+     "ratio": 2.0,
+     "observed": 0.48826666666666674,
+     "predicted": 0.8479200818897923
+    },
+    {
+     "k": 5,
+     "ratio": 1.25,
+     "observed": 0.13553571428571426,
+     "predicted": 0.3179932618026675
+    },
+    {
+     "k": 5,
+     "ratio": 1.5,
+     "observed": 0.3008571428571428,
+     "predicted": 0.6630230141973174
+    },
+    {
+     "k": 5,
+     "ratio": 2.0,
+     "observed": 0.5711785714285714,
+     "predicted": 0.9011621553548527
+    }
+   ],
+   "largest_error": 0.3700463649698931,
+   "pass": false
+  },
+  "G4": {
+   "rate": 0.08606666666666667,
+   "worst": 0.124,
+   "gain_at_3": 0.16317777777777775,
+   "pass": false
+  },
+  "G5": {
+   "groups": [
+    "Halo-RPB1",
+    "1xNLS-Halo"
+   ],
+   "movies": [
+    24,
+    33
+   ],
+   "ln_difference": 1.7087829409539825,
+   "found": 1.0,
+   "pass": true
+  },
+  "repeats": {
+   "pairs": 89,
+   "share_p_below_0.05": 0.0898876404494382
+  },
+  "noise_free": {
+   "movies_without_value": 0,
+   "welch_false_rate": 0.03623333333333333,
+   "worst": 0.056
+  }
+ }
+}

@@ -1,6 +1,7 @@
 # Results: is the difference between two groups of tracks real?
 
 Single run on 2026-12-23 after the freeze (`freeze.json`, SHA-256 `a835d272...`); 67 s; output `results/group_v1/`. Design and criteria: `specification.md`.
+Tables behind the numbers: [`tables/`](tables/) (copy of `results/group_v1/`; only the local folder name was removed from the file paths).
 Data: public tracks from four sets not used during development. 11 conditions (HaloTag proteins in U2OS cells) and 15 conditions (10 in *E. coli*, 5 in human cells of two other laboratories).
 
 ![False differences per condition](../figures/false_differences.png)

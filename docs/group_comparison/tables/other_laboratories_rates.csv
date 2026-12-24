@@ -1,0 +1,1585 @@
+group,movies,k,ratio,test,rate
+1xNLS-Halo,33,3,1.0,steps KS,0.9145
+1xNLS-Halo,33,3,1.0,tracks Welch,0.5715
+1xNLS-Halo,33,3,1.0,tracks Mann-Whitney,0.606
+1xNLS-Halo,33,3,1.0,means Welch,0.0205
+1xNLS-Halo,33,3,1.0,means Student,0.0335
+1xNLS-Halo,33,3,1.0,means permutation,0.0
+1xNLS-Halo,33,3,1.0,weighted,0.0365
+1xNLS-Halo,33,3,1.0,moderated,0.049
+1xNLS-Halo,33,3,1.0,bootstrap of movies,0.212
+1xNLS-Halo,33,3,1.25,steps KS,0.9475
+1xNLS-Halo,33,3,1.25,tracks Welch,0.717
+1xNLS-Halo,33,3,1.25,tracks Mann-Whitney,0.749
+1xNLS-Halo,33,3,1.25,means Welch,0.095
+1xNLS-Halo,33,3,1.25,means Student,0.1575
+1xNLS-Halo,33,3,1.25,means permutation,0.0
+1xNLS-Halo,33,3,1.25,weighted,0.156
+1xNLS-Halo,33,3,1.25,moderated,0.19
+1xNLS-Halo,33,3,1.25,bootstrap of movies,0.4
+1xNLS-Halo,33,3,1.5,steps KS,0.993
+1xNLS-Halo,33,3,1.5,tracks Welch,0.8945
+1xNLS-Halo,33,3,1.5,tracks Mann-Whitney,0.9215
+1xNLS-Halo,33,3,1.5,means Welch,0.2365
+1xNLS-Halo,33,3,1.5,means Student,0.336
+1xNLS-Halo,33,3,1.5,means permutation,0.0
+1xNLS-Halo,33,3,1.5,weighted,0.342
+1xNLS-Halo,33,3,1.5,moderated,0.4485
+1xNLS-Halo,33,3,1.5,bootstrap of movies,0.5935
+1xNLS-Halo,33,3,2.0,steps KS,1.0
+1xNLS-Halo,33,3,2.0,tracks Welch,0.9935
+1xNLS-Halo,33,3,2.0,tracks Mann-Whitney,0.999
+1xNLS-Halo,33,3,2.0,means Welch,0.4845
+1xNLS-Halo,33,3,2.0,means Student,0.586
+1xNLS-Halo,33,3,2.0,means permutation,0.0
+1xNLS-Halo,33,3,2.0,weighted,0.6105
+1xNLS-Halo,33,3,2.0,moderated,0.8435
+1xNLS-Halo,33,3,2.0,bootstrap of movies,0.92
+1xNLS-Halo,33,4,1.0,steps KS,0.918
+1xNLS-Halo,33,4,1.0,tracks Welch,0.565
+1xNLS-Halo,33,4,1.0,tracks Mann-Whitney,0.6135
+1xNLS-Halo,33,4,1.0,means Welch,0.023
+1xNLS-Halo,33,4,1.0,means Student,0.035
+1xNLS-Halo,33,4,1.0,means permutation,0.028
+1xNLS-Halo,33,4,1.0,weighted,0.03
+1xNLS-Halo,33,4,1.0,moderated,0.054
+1xNLS-Halo,33,4,1.0,bootstrap of movies,0.162
+1xNLS-Halo,33,4,1.25,steps KS,0.9655
+1xNLS-Halo,33,4,1.25,tracks Welch,0.756
+1xNLS-Halo,33,4,1.25,tracks Mann-Whitney,0.7875
+1xNLS-Halo,33,4,1.25,means Welch,0.1445
+1xNLS-Halo,33,4,1.25,means Student,0.184
+1xNLS-Halo,33,4,1.25,means permutation,0.164
+1xNLS-Halo,33,4,1.25,weighted,0.1915
+1xNLS-Halo,33,4,1.25,moderated,0.223
+1xNLS-Halo,33,4,1.25,bootstrap of movies,0.341
+1xNLS-Halo,33,4,1.5,steps KS,0.9975
+1xNLS-Halo,33,4,1.5,tracks Welch,0.937
+1xNLS-Halo,33,4,1.5,tracks Mann-Whitney,0.963
+1xNLS-Halo,33,4,1.5,means Welch,0.363
+1xNLS-Halo,33,4,1.5,means Student,0.42
+1xNLS-Halo,33,4,1.5,means permutation,0.3335
+1xNLS-Halo,33,4,1.5,weighted,0.4505
+1xNLS-Halo,33,4,1.5,moderated,0.542
+1xNLS-Halo,33,4,1.5,bootstrap of movies,0.6505
+1xNLS-Halo,33,4,2.0,steps KS,1.0
+1xNLS-Halo,33,4,2.0,tracks Welch,0.999
+1xNLS-Halo,33,4,2.0,tracks Mann-Whitney,1.0
+1xNLS-Halo,33,4,2.0,means Welch,0.7805
+1xNLS-Halo,33,4,2.0,means Student,0.8275
+1xNLS-Halo,33,4,2.0,means permutation,0.673
+1xNLS-Halo,33,4,2.0,weighted,0.843
+1xNLS-Halo,33,4,2.0,moderated,0.9335
+1xNLS-Halo,33,4,2.0,bootstrap of movies,0.9745
+1xNLS-Halo,33,5,1.0,steps KS,0.932
+1xNLS-Halo,33,5,1.0,tracks Welch,0.5495
+1xNLS-Halo,33,5,1.0,tracks Mann-Whitney,0.5755
+1xNLS-Halo,33,5,1.0,means Welch,0.0285
+1xNLS-Halo,33,5,1.0,means Student,0.0395
+1xNLS-Halo,33,5,1.0,means permutation,0.041
+1xNLS-Halo,33,5,1.0,weighted,0.034
+1xNLS-Halo,33,5,1.0,moderated,0.0485
+1xNLS-Halo,33,5,1.0,bootstrap of movies,0.126
+1xNLS-Halo,33,5,1.25,steps KS,0.9645
+1xNLS-Halo,33,5,1.25,tracks Welch,0.787
+1xNLS-Halo,33,5,1.25,tracks Mann-Whitney,0.821
+1xNLS-Halo,33,5,1.25,means Welch,0.1735
+1xNLS-Halo,33,5,1.25,means Student,0.2005
+1xNLS-Halo,33,5,1.25,means permutation,0.2145
+1xNLS-Halo,33,5,1.25,weighted,0.214
+1xNLS-Halo,33,5,1.25,moderated,0.26
+1xNLS-Halo,33,5,1.25,bootstrap of movies,0.355
+1xNLS-Halo,33,5,1.5,steps KS,0.999
+1xNLS-Halo,33,5,1.5,tracks Welch,0.9625
+1xNLS-Halo,33,5,1.5,tracks Mann-Whitney,0.9795
+1xNLS-Halo,33,5,1.5,means Welch,0.4715
+1xNLS-Halo,33,5,1.5,means Student,0.516
+1xNLS-Halo,33,5,1.5,means permutation,0.515
+1xNLS-Halo,33,5,1.5,weighted,0.5385
+1xNLS-Halo,33,5,1.5,moderated,0.626
+1xNLS-Halo,33,5,1.5,bootstrap of movies,0.711
+1xNLS-Halo,33,5,2.0,steps KS,1.0
+1xNLS-Halo,33,5,2.0,tracks Welch,0.9995
+1xNLS-Halo,33,5,2.0,tracks Mann-Whitney,1.0
+1xNLS-Halo,33,5,2.0,means Welch,0.9315
+1xNLS-Halo,33,5,2.0,means Student,0.9455
+1xNLS-Halo,33,5,2.0,means permutation,0.9375
+1xNLS-Halo,33,5,2.0,weighted,0.951
+1xNLS-Halo,33,5,2.0,moderated,0.979
+1xNLS-Halo,33,5,2.0,bootstrap of movies,0.9895
+CFP-24xMS2,9,3,1.0,steps KS,0.1935
+CFP-24xMS2,9,3,1.0,tracks Welch,0.169
+CFP-24xMS2,9,3,1.0,tracks Mann-Whitney,0.184
+CFP-24xMS2,9,3,1.0,means Welch,0.0105
+CFP-24xMS2,9,3,1.0,means Student,0.012
+CFP-24xMS2,9,3,1.0,means permutation,0.0
+CFP-24xMS2,9,3,1.0,weighted,0.0235
+CFP-24xMS2,9,3,1.0,moderated,0.0755
+CFP-24xMS2,9,3,1.0,bootstrap of movies,0.2075
+CFP-24xMS2,9,3,1.25,steps KS,0.3215
+CFP-24xMS2,9,3,1.25,tracks Welch,0.322
+CFP-24xMS2,9,3,1.25,tracks Mann-Whitney,0.3185
+CFP-24xMS2,9,3,1.25,means Welch,0.0195
+CFP-24xMS2,9,3,1.25,means Student,0.049
+CFP-24xMS2,9,3,1.25,means permutation,0.0
+CFP-24xMS2,9,3,1.25,weighted,0.049
+CFP-24xMS2,9,3,1.25,moderated,0.1835
+CFP-24xMS2,9,3,1.25,bootstrap of movies,0.3245
+CFP-24xMS2,9,3,1.5,steps KS,0.487
+CFP-24xMS2,9,3,1.5,tracks Welch,0.5235
+CFP-24xMS2,9,3,1.5,tracks Mann-Whitney,0.514
+CFP-24xMS2,9,3,1.5,means Welch,0.1095
+CFP-24xMS2,9,3,1.5,means Student,0.174
+CFP-24xMS2,9,3,1.5,means permutation,0.0
+CFP-24xMS2,9,3,1.5,weighted,0.1645
+CFP-24xMS2,9,3,1.5,moderated,0.381
+CFP-24xMS2,9,3,1.5,bootstrap of movies,0.526
+CFP-24xMS2,9,3,2.0,steps KS,0.7515
+CFP-24xMS2,9,3,2.0,tracks Welch,0.848
+CFP-24xMS2,9,3,2.0,tracks Mann-Whitney,0.7995
+CFP-24xMS2,9,3,2.0,means Welch,0.3115
+CFP-24xMS2,9,3,2.0,means Student,0.4395
+CFP-24xMS2,9,3,2.0,means permutation,0.0
+CFP-24xMS2,9,3,2.0,weighted,0.4655
+CFP-24xMS2,9,3,2.0,moderated,0.6725
+CFP-24xMS2,9,3,2.0,bootstrap of movies,0.683
+CFP-24xMS2,9,4,1.0,steps KS,0.187
+CFP-24xMS2,9,4,1.0,tracks Welch,0.1455
+CFP-24xMS2,9,4,1.0,tracks Mann-Whitney,0.1805
+CFP-24xMS2,9,4,1.0,means Welch,0.0065
+CFP-24xMS2,9,4,1.0,means Student,0.0185
+CFP-24xMS2,9,4,1.0,means permutation,0.0305
+CFP-24xMS2,9,4,1.0,weighted,0.0265
+CFP-24xMS2,9,4,1.0,moderated,0.0825
+CFP-24xMS2,9,4,1.0,bootstrap of movies,0.156
+CFP-24xMS2,9,4,1.25,steps KS,0.3555
+CFP-24xMS2,9,4,1.25,tracks Welch,0.381
+CFP-24xMS2,9,4,1.25,tracks Mann-Whitney,0.3565
+CFP-24xMS2,9,4,1.25,means Welch,0.069
+CFP-24xMS2,9,4,1.25,means Student,0.083
+CFP-24xMS2,9,4,1.25,means permutation,0.0675
+CFP-24xMS2,9,4,1.25,weighted,0.085
+CFP-24xMS2,9,4,1.25,moderated,0.218
+CFP-24xMS2,9,4,1.25,bootstrap of movies,0.311
+CFP-24xMS2,9,4,1.5,steps KS,0.5245
+CFP-24xMS2,9,4,1.5,tracks Welch,0.566
+CFP-24xMS2,9,4,1.5,tracks Mann-Whitney,0.5405
+CFP-24xMS2,9,4,1.5,means Welch,0.192
+CFP-24xMS2,9,4,1.5,means Student,0.235
+CFP-24xMS2,9,4,1.5,means permutation,0.211
+CFP-24xMS2,9,4,1.5,weighted,0.2455
+CFP-24xMS2,9,4,1.5,moderated,0.393
+CFP-24xMS2,9,4,1.5,bootstrap of movies,0.473
+CFP-24xMS2,9,4,2.0,steps KS,0.8375
+CFP-24xMS2,9,4,2.0,tracks Welch,0.946
+CFP-24xMS2,9,4,2.0,tracks Mann-Whitney,0.8805
+CFP-24xMS2,9,4,2.0,means Welch,0.4335
+CFP-24xMS2,9,4,2.0,means Student,0.5155
+CFP-24xMS2,9,4,2.0,means permutation,0.544
+CFP-24xMS2,9,4,2.0,weighted,0.511
+CFP-24xMS2,9,4,2.0,moderated,0.6805
+CFP-24xMS2,9,4,2.0,bootstrap of movies,0.7055
+DMSO,22,3,1.0,steps KS,0.886
+DMSO,22,3,1.0,tracks Welch,0.6625
+DMSO,22,3,1.0,tracks Mann-Whitney,0.678
+DMSO,22,3,1.0,means Welch,0.034
+DMSO,22,3,1.0,means Student,0.0485
+DMSO,22,3,1.0,means permutation,0.0
+DMSO,22,3,1.0,weighted,0.0525
+DMSO,22,3,1.0,moderated,0.12
+DMSO,22,3,1.0,bootstrap of movies,0.1965
+DMSO,22,3,1.25,steps KS,0.887
+DMSO,22,3,1.25,tracks Welch,0.7275
+DMSO,22,3,1.25,tracks Mann-Whitney,0.7485
+DMSO,22,3,1.25,means Welch,0.0645
+DMSO,22,3,1.25,means Student,0.0835
+DMSO,22,3,1.25,means permutation,0.0
+DMSO,22,3,1.25,weighted,0.0855
+DMSO,22,3,1.25,moderated,0.187
+DMSO,22,3,1.25,bootstrap of movies,0.261
+DMSO,22,3,1.5,steps KS,0.92
+DMSO,22,3,1.5,tracks Welch,0.826
+DMSO,22,3,1.5,tracks Mann-Whitney,0.831
+DMSO,22,3,1.5,means Welch,0.103
+DMSO,22,3,1.5,means Student,0.135
+DMSO,22,3,1.5,means permutation,0.0
+DMSO,22,3,1.5,weighted,0.1355
+DMSO,22,3,1.5,moderated,0.314
+DMSO,22,3,1.5,bootstrap of movies,0.394
+DMSO,22,3,2.0,steps KS,0.977
+DMSO,22,3,2.0,tracks Welch,0.9245
+DMSO,22,3,2.0,tracks Mann-Whitney,0.9175
+DMSO,22,3,2.0,means Welch,0.2265
+DMSO,22,3,2.0,means Student,0.3025
+DMSO,22,3,2.0,means permutation,0.0
+DMSO,22,3,2.0,weighted,0.303
+DMSO,22,3,2.0,moderated,0.61
+DMSO,22,3,2.0,bootstrap of movies,0.686
+DMSO,22,4,1.0,steps KS,0.8775
+DMSO,22,4,1.0,tracks Welch,0.6495
+DMSO,22,4,1.0,tracks Mann-Whitney,0.653
+DMSO,22,4,1.0,means Welch,0.044
+DMSO,22,4,1.0,means Student,0.0525
+DMSO,22,4,1.0,means permutation,0.03
+DMSO,22,4,1.0,weighted,0.0545
+DMSO,22,4,1.0,moderated,0.103
+DMSO,22,4,1.0,bootstrap of movies,0.1325
+DMSO,22,4,1.25,steps KS,0.8875
+DMSO,22,4,1.25,tracks Welch,0.729
+DMSO,22,4,1.25,tracks Mann-Whitney,0.734
+DMSO,22,4,1.25,means Welch,0.063
+DMSO,22,4,1.25,means Student,0.076
+DMSO,22,4,1.25,means permutation,0.038
+DMSO,22,4,1.25,weighted,0.08
+DMSO,22,4,1.25,moderated,0.165
+DMSO,22,4,1.25,bootstrap of movies,0.2025
+DMSO,22,4,1.5,steps KS,0.9335
+DMSO,22,4,1.5,tracks Welch,0.864
+DMSO,22,4,1.5,tracks Mann-Whitney,0.866
+DMSO,22,4,1.5,means Welch,0.154
+DMSO,22,4,1.5,means Student,0.1765
+DMSO,22,4,1.5,means permutation,0.109
+DMSO,22,4,1.5,weighted,0.18
+DMSO,22,4,1.5,moderated,0.3445
+DMSO,22,4,1.5,bootstrap of movies,0.404
+DMSO,22,4,2.0,steps KS,0.9905
+DMSO,22,4,2.0,tracks Welch,0.958
+DMSO,22,4,2.0,tracks Mann-Whitney,0.95
+DMSO,22,4,2.0,means Welch,0.422
+DMSO,22,4,2.0,means Student,0.464
+DMSO,22,4,2.0,means permutation,0.2885
+DMSO,22,4,2.0,weighted,0.4625
+DMSO,22,4,2.0,moderated,0.6735
+DMSO,22,4,2.0,bootstrap of movies,0.73
+DMSO,22,5,1.0,steps KS,0.8795
+DMSO,22,5,1.0,tracks Welch,0.6765
+DMSO,22,5,1.0,tracks Mann-Whitney,0.6715
+DMSO,22,5,1.0,means Welch,0.045
+DMSO,22,5,1.0,means Student,0.0525
+DMSO,22,5,1.0,means permutation,0.05
+DMSO,22,5,1.0,weighted,0.0505
+DMSO,22,5,1.0,moderated,0.0955
+DMSO,22,5,1.0,bootstrap of movies,0.1195
+DMSO,22,5,1.25,steps KS,0.9075
+DMSO,22,5,1.25,tracks Welch,0.745
+DMSO,22,5,1.25,tracks Mann-Whitney,0.76
+DMSO,22,5,1.25,means Welch,0.0965
+DMSO,22,5,1.25,means Student,0.1115
+DMSO,22,5,1.25,means permutation,0.1035
+DMSO,22,5,1.25,weighted,0.1095
+DMSO,22,5,1.25,moderated,0.1885
+DMSO,22,5,1.25,bootstrap of movies,0.218
+DMSO,22,5,1.5,steps KS,0.948
+DMSO,22,5,1.5,tracks Welch,0.8825
+DMSO,22,5,1.5,tracks Mann-Whitney,0.8875
+DMSO,22,5,1.5,means Welch,0.228
+DMSO,22,5,1.5,means Student,0.241
+DMSO,22,5,1.5,means permutation,0.229
+DMSO,22,5,1.5,weighted,0.245
+DMSO,22,5,1.5,moderated,0.3795
+DMSO,22,5,1.5,bootstrap of movies,0.415
+DMSO,22,5,2.0,steps KS,0.996
+DMSO,22,5,2.0,tracks Welch,0.979
+DMSO,22,5,2.0,tracks Mann-Whitney,0.9735
+DMSO,22,5,2.0,means Welch,0.5765
+DMSO,22,5,2.0,means Student,0.6025
+DMSO,22,5,2.0,means permutation,0.59
+DMSO,22,5,2.0,weighted,0.6055
+DMSO,22,5,2.0,moderated,0.763
+DMSO,22,5,2.0,bootstrap of movies,0.796
+Halo-RPB1,24,3,1.0,steps KS,0.781
+Halo-RPB1,24,3,1.0,tracks Welch,0.5575
+Halo-RPB1,24,3,1.0,tracks Mann-Whitney,0.5605
+Halo-RPB1,24,3,1.0,means Welch,0.024
+Halo-RPB1,24,3,1.0,means Student,0.0455
+Halo-RPB1,24,3,1.0,means permutation,0.0
+Halo-RPB1,24,3,1.0,weighted,0.043
+Halo-RPB1,24,3,1.0,moderated,0.015
+Halo-RPB1,24,3,1.0,bootstrap of movies,0.2
+Halo-RPB1,24,3,1.25,steps KS,0.9395
+Halo-RPB1,24,3,1.25,tracks Welch,0.8745
+Halo-RPB1,24,3,1.25,tracks Mann-Whitney,0.9
+Halo-RPB1,24,3,1.25,means Welch,0.1575
+Halo-RPB1,24,3,1.25,means Student,0.221
+Halo-RPB1,24,3,1.25,means permutation,0.0
+Halo-RPB1,24,3,1.25,weighted,0.229
+Halo-RPB1,24,3,1.25,moderated,0.18
+Halo-RPB1,24,3,1.25,bootstrap of movies,0.5565
+Halo-RPB1,24,3,1.5,steps KS,0.999
+Halo-RPB1,24,3,1.5,tracks Welch,0.9925
+Halo-RPB1,24,3,1.5,tracks Mann-Whitney,0.997
+Halo-RPB1,24,3,1.5,means Welch,0.4685
+Halo-RPB1,24,3,1.5,means Student,0.5725
+Halo-RPB1,24,3,1.5,means permutation,0.0
+Halo-RPB1,24,3,1.5,weighted,0.581
+Halo-RPB1,24,3,1.5,moderated,0.608
+Halo-RPB1,24,3,1.5,bootstrap of movies,0.837
+Halo-RPB1,24,3,2.0,steps KS,1.0
+Halo-RPB1,24,3,2.0,tracks Welch,1.0
+Halo-RPB1,24,3,2.0,tracks Mann-Whitney,1.0
+Halo-RPB1,24,3,2.0,means Welch,0.8
+Halo-RPB1,24,3,2.0,means Student,0.908
+Halo-RPB1,24,3,2.0,means permutation,0.0
+Halo-RPB1,24,3,2.0,weighted,0.908
+Halo-RPB1,24,3,2.0,moderated,0.9795
+Halo-RPB1,24,3,2.0,bootstrap of movies,1.0
+Halo-RPB1,24,4,1.0,steps KS,0.7875
+Halo-RPB1,24,4,1.0,tracks Welch,0.558
+Halo-RPB1,24,4,1.0,tracks Mann-Whitney,0.5675
+Halo-RPB1,24,4,1.0,means Welch,0.037
+Halo-RPB1,24,4,1.0,means Student,0.05
+Halo-RPB1,24,4,1.0,means permutation,0.032
+Halo-RPB1,24,4,1.0,weighted,0.0435
+Halo-RPB1,24,4,1.0,moderated,0.016
+Halo-RPB1,24,4,1.0,bootstrap of movies,0.1535
+Halo-RPB1,24,4,1.25,steps KS,0.982
+Halo-RPB1,24,4,1.25,tracks Welch,0.9405
+Halo-RPB1,24,4,1.25,tracks Mann-Whitney,0.962
+Halo-RPB1,24,4,1.25,means Welch,0.2775
+Halo-RPB1,24,4,1.25,means Student,0.3255
+Halo-RPB1,24,4,1.25,means permutation,0.236
+Halo-RPB1,24,4,1.25,weighted,0.329
+Halo-RPB1,24,4,1.25,moderated,0.277
+Halo-RPB1,24,4,1.25,bootstrap of movies,0.572
+Halo-RPB1,24,4,1.5,steps KS,1.0
+Halo-RPB1,24,4,1.5,tracks Welch,0.999
+Halo-RPB1,24,4,1.5,tracks Mann-Whitney,1.0
+Halo-RPB1,24,4,1.5,means Welch,0.663
+Halo-RPB1,24,4,1.5,means Student,0.717
+Halo-RPB1,24,4,1.5,means permutation,0.595
+Halo-RPB1,24,4,1.5,weighted,0.716
+Halo-RPB1,24,4,1.5,moderated,0.7495
+Halo-RPB1,24,4,1.5,bootstrap of movies,0.8795
+Halo-RPB1,24,4,2.0,steps KS,1.0
+Halo-RPB1,24,4,2.0,tracks Welch,1.0
+Halo-RPB1,24,4,2.0,tracks Mann-Whitney,1.0
+Halo-RPB1,24,4,2.0,means Welch,0.996
+Halo-RPB1,24,4,2.0,means Student,0.999
+Halo-RPB1,24,4,2.0,means permutation,0.9705
+Halo-RPB1,24,4,2.0,weighted,0.9995
+Halo-RPB1,24,4,2.0,moderated,0.9995
+Halo-RPB1,24,4,2.0,bootstrap of movies,1.0
+Halo-RPB1,24,5,1.0,steps KS,0.8105
+Halo-RPB1,24,5,1.0,tracks Welch,0.5695
+Halo-RPB1,24,5,1.0,tracks Mann-Whitney,0.584
+Halo-RPB1,24,5,1.0,means Welch,0.032
+Halo-RPB1,24,5,1.0,means Student,0.04
+Halo-RPB1,24,5,1.0,means permutation,0.0425
+Halo-RPB1,24,5,1.0,weighted,0.0355
+Halo-RPB1,24,5,1.0,moderated,0.014
+Halo-RPB1,24,5,1.0,bootstrap of movies,0.133
+Halo-RPB1,24,5,1.25,steps KS,0.9865
+Halo-RPB1,24,5,1.25,tracks Welch,0.958
+Halo-RPB1,24,5,1.25,tracks Mann-Whitney,0.974
+Halo-RPB1,24,5,1.25,means Welch,0.367
+Halo-RPB1,24,5,1.25,means Student,0.4075
+Halo-RPB1,24,5,1.25,means permutation,0.4075
+Halo-RPB1,24,5,1.25,weighted,0.417
+Halo-RPB1,24,5,1.25,moderated,0.3635
+Halo-RPB1,24,5,1.25,bootstrap of movies,0.593
+Halo-RPB1,24,5,1.5,steps KS,1.0
+Halo-RPB1,24,5,1.5,tracks Welch,0.9995
+Halo-RPB1,24,5,1.5,tracks Mann-Whitney,1.0
+Halo-RPB1,24,5,1.5,means Welch,0.8175
+Halo-RPB1,24,5,1.5,means Student,0.8495
+Halo-RPB1,24,5,1.5,means permutation,0.83
+Halo-RPB1,24,5,1.5,weighted,0.852
+Halo-RPB1,24,5,1.5,moderated,0.8535
+Halo-RPB1,24,5,1.5,bootstrap of movies,0.941
+Halo-RPB1,24,5,2.0,steps KS,1.0
+Halo-RPB1,24,5,2.0,tracks Welch,1.0
+Halo-RPB1,24,5,2.0,tracks Mann-Whitney,1.0
+Halo-RPB1,24,5,2.0,means Welch,1.0
+Halo-RPB1,24,5,2.0,means Student,1.0
+Halo-RPB1,24,5,2.0,means permutation,1.0
+Halo-RPB1,24,5,2.0,weighted,1.0
+Halo-RPB1,24,5,2.0,moderated,1.0
+Halo-RPB1,24,5,2.0,bootstrap of movies,1.0
+LacY-24xMS2,14,3,1.0,steps KS,0.392
+LacY-24xMS2,14,3,1.0,tracks Welch,0.378
+LacY-24xMS2,14,3,1.0,tracks Mann-Whitney,0.386
+LacY-24xMS2,14,3,1.0,means Welch,0.033
+LacY-24xMS2,14,3,1.0,means Student,0.048
+LacY-24xMS2,14,3,1.0,means permutation,0.0
+LacY-24xMS2,14,3,1.0,weighted,0.0615
+LacY-24xMS2,14,3,1.0,moderated,0.1595
+LacY-24xMS2,14,3,1.0,bootstrap of movies,0.188
+LacY-24xMS2,14,3,1.25,steps KS,0.4165
+LacY-24xMS2,14,3,1.25,tracks Welch,0.423
+LacY-24xMS2,14,3,1.25,tracks Mann-Whitney,0.431
+LacY-24xMS2,14,3,1.25,means Welch,0.0535
+LacY-24xMS2,14,3,1.25,means Student,0.0685
+LacY-24xMS2,14,3,1.25,means permutation,0.0
+LacY-24xMS2,14,3,1.25,weighted,0.081
+LacY-24xMS2,14,3,1.25,moderated,0.1965
+LacY-24xMS2,14,3,1.25,bootstrap of movies,0.2315
+LacY-24xMS2,14,3,1.5,steps KS,0.455
+LacY-24xMS2,14,3,1.5,tracks Welch,0.5055
+LacY-24xMS2,14,3,1.5,tracks Mann-Whitney,0.501
+LacY-24xMS2,14,3,1.5,means Welch,0.0615
+LacY-24xMS2,14,3,1.5,means Student,0.0815
+LacY-24xMS2,14,3,1.5,means permutation,0.0
+LacY-24xMS2,14,3,1.5,weighted,0.09
+LacY-24xMS2,14,3,1.5,moderated,0.2585
+LacY-24xMS2,14,3,1.5,bootstrap of movies,0.2885
+LacY-24xMS2,14,3,2.0,steps KS,0.5915
+LacY-24xMS2,14,3,2.0,tracks Welch,0.6985
+LacY-24xMS2,14,3,2.0,tracks Mann-Whitney,0.6685
+LacY-24xMS2,14,3,2.0,means Welch,0.1435
+LacY-24xMS2,14,3,2.0,means Student,0.1795
+LacY-24xMS2,14,3,2.0,means permutation,0.0
+LacY-24xMS2,14,3,2.0,weighted,0.186
+LacY-24xMS2,14,3,2.0,moderated,0.4415
+LacY-24xMS2,14,3,2.0,bootstrap of movies,0.471
+LacY-24xMS2,14,4,1.0,steps KS,0.416
+LacY-24xMS2,14,4,1.0,tracks Welch,0.3825
+LacY-24xMS2,14,4,1.0,tracks Mann-Whitney,0.396
+LacY-24xMS2,14,4,1.0,means Welch,0.0415
+LacY-24xMS2,14,4,1.0,means Student,0.0455
+LacY-24xMS2,14,4,1.0,means permutation,0.0235
+LacY-24xMS2,14,4,1.0,weighted,0.0595
+LacY-24xMS2,14,4,1.0,moderated,0.1295
+LacY-24xMS2,14,4,1.0,bootstrap of movies,0.144
+LacY-24xMS2,14,4,1.25,steps KS,0.457
+LacY-24xMS2,14,4,1.25,tracks Welch,0.4505
+LacY-24xMS2,14,4,1.25,tracks Mann-Whitney,0.462
+LacY-24xMS2,14,4,1.25,means Welch,0.069
+LacY-24xMS2,14,4,1.25,means Student,0.075
+LacY-24xMS2,14,4,1.25,means permutation,0.0415
+LacY-24xMS2,14,4,1.25,weighted,0.092
+LacY-24xMS2,14,4,1.25,moderated,0.18
+LacY-24xMS2,14,4,1.25,bootstrap of movies,0.2095
+LacY-24xMS2,14,4,1.5,steps KS,0.4775
+LacY-24xMS2,14,4,1.5,tracks Welch,0.5295
+LacY-24xMS2,14,4,1.5,tracks Mann-Whitney,0.5185
+LacY-24xMS2,14,4,1.5,means Welch,0.0975
+LacY-24xMS2,14,4,1.5,means Student,0.1085
+LacY-24xMS2,14,4,1.5,means permutation,0.0635
+LacY-24xMS2,14,4,1.5,weighted,0.1165
+LacY-24xMS2,14,4,1.5,moderated,0.24
+LacY-24xMS2,14,4,1.5,bootstrap of movies,0.264
+LacY-24xMS2,14,4,2.0,steps KS,0.6315
+LacY-24xMS2,14,4,2.0,tracks Welch,0.767
+LacY-24xMS2,14,4,2.0,tracks Mann-Whitney,0.738
+LacY-24xMS2,14,4,2.0,means Welch,0.223
+LacY-24xMS2,14,4,2.0,means Student,0.2585
+LacY-24xMS2,14,4,2.0,means permutation,0.184
+LacY-24xMS2,14,4,2.0,weighted,0.2595
+LacY-24xMS2,14,4,2.0,moderated,0.4795
+LacY-24xMS2,14,4,2.0,bootstrap of movies,0.494
+LacY-24xMS2,14,5,1.0,steps KS,0.4235
+LacY-24xMS2,14,5,1.0,tracks Welch,0.3605
+LacY-24xMS2,14,5,1.0,tracks Mann-Whitney,0.373
+LacY-24xMS2,14,5,1.0,means Welch,0.0365
+LacY-24xMS2,14,5,1.0,means Student,0.037
+LacY-24xMS2,14,5,1.0,means permutation,0.035
+LacY-24xMS2,14,5,1.0,weighted,0.0485
+LacY-24xMS2,14,5,1.0,moderated,0.0935
+LacY-24xMS2,14,5,1.0,bootstrap of movies,0.115
+LacY-24xMS2,14,5,1.25,steps KS,0.4695
+LacY-24xMS2,14,5,1.25,tracks Welch,0.4415
+LacY-24xMS2,14,5,1.25,tracks Mann-Whitney,0.446
+LacY-24xMS2,14,5,1.25,means Welch,0.0635
+LacY-24xMS2,14,5,1.25,means Student,0.069
+LacY-24xMS2,14,5,1.25,means permutation,0.0605
+LacY-24xMS2,14,5,1.25,weighted,0.0795
+LacY-24xMS2,14,5,1.25,moderated,0.149
+LacY-24xMS2,14,5,1.25,bootstrap of movies,0.1565
+LacY-24xMS2,14,5,1.5,steps KS,0.53
+LacY-24xMS2,14,5,1.5,tracks Welch,0.584
+LacY-24xMS2,14,5,1.5,tracks Mann-Whitney,0.5705
+LacY-24xMS2,14,5,1.5,means Welch,0.14
+LacY-24xMS2,14,5,1.5,means Student,0.1485
+LacY-24xMS2,14,5,1.5,means permutation,0.133
+LacY-24xMS2,14,5,1.5,weighted,0.1565
+LacY-24xMS2,14,5,1.5,moderated,0.2615
+LacY-24xMS2,14,5,1.5,bootstrap of movies,0.279
+LacY-24xMS2,14,5,2.0,steps KS,0.6815
+LacY-24xMS2,14,5,2.0,tracks Welch,0.8205
+LacY-24xMS2,14,5,2.0,tracks Mann-Whitney,0.788
+LacY-24xMS2,14,5,2.0,means Welch,0.315
+LacY-24xMS2,14,5,2.0,means Student,0.3445
+LacY-24xMS2,14,5,2.0,means permutation,0.335
+LacY-24xMS2,14,5,2.0,weighted,0.333
+LacY-24xMS2,14,5,2.0,moderated,0.5145
+LacY-24xMS2,14,5,2.0,bootstrap of movies,0.5355
+ML,20,3,1.0,steps KS,0.892
+ML,20,3,1.0,tracks Welch,0.8165
+ML,20,3,1.0,tracks Mann-Whitney,0.826
+ML,20,3,1.0,means Welch,0.0445
+ML,20,3,1.0,means Student,0.0605
+ML,20,3,1.0,means permutation,0.0
+ML,20,3,1.0,weighted,0.058
+ML,20,3,1.0,moderated,0.1555
+ML,20,3,1.0,bootstrap of movies,0.192
+ML,20,3,1.25,steps KS,0.914
+ML,20,3,1.25,tracks Welch,0.811
+ML,20,3,1.25,tracks Mann-Whitney,0.8165
+ML,20,3,1.25,means Welch,0.053
+ML,20,3,1.25,means Student,0.072
+ML,20,3,1.25,means permutation,0.0
+ML,20,3,1.25,weighted,0.0735
+ML,20,3,1.25,moderated,0.186
+ML,20,3,1.25,bootstrap of movies,0.2285
+ML,20,3,1.5,steps KS,0.9365
+ML,20,3,1.5,tracks Welch,0.855
+ML,20,3,1.5,tracks Mann-Whitney,0.861
+ML,20,3,1.5,means Welch,0.0775
+ML,20,3,1.5,means Student,0.101
+ML,20,3,1.5,means permutation,0.0
+ML,20,3,1.5,weighted,0.1025
+ML,20,3,1.5,moderated,0.258
+ML,20,3,1.5,bootstrap of movies,0.3085
+ML,20,3,2.0,steps KS,0.971
+ML,20,3,2.0,tracks Welch,0.8915
+ML,20,3,2.0,tracks Mann-Whitney,0.885
+ML,20,3,2.0,means Welch,0.1565
+ML,20,3,2.0,means Student,0.1985
+ML,20,3,2.0,means permutation,0.0
+ML,20,3,2.0,weighted,0.2
+ML,20,3,2.0,moderated,0.4805
+ML,20,3,2.0,bootstrap of movies,0.5245
+ML,20,4,1.0,steps KS,0.9165
+ML,20,4,1.0,tracks Welch,0.836
+ML,20,4,1.0,tracks Mann-Whitney,0.8425
+ML,20,4,1.0,means Welch,0.049
+ML,20,4,1.0,means Student,0.0545
+ML,20,4,1.0,means permutation,0.029
+ML,20,4,1.0,weighted,0.0555
+ML,20,4,1.0,moderated,0.1375
+ML,20,4,1.0,bootstrap of movies,0.16
+ML,20,4,1.25,steps KS,0.924
+ML,20,4,1.25,tracks Welch,0.86
+ML,20,4,1.25,tracks Mann-Whitney,0.8565
+ML,20,4,1.25,means Welch,0.0725
+ML,20,4,1.25,means Student,0.081
+ML,20,4,1.25,means permutation,0.0445
+ML,20,4,1.25,weighted,0.082
+ML,20,4,1.25,moderated,0.1665
+ML,20,4,1.25,bootstrap of movies,0.1945
+ML,20,4,1.5,steps KS,0.948
+ML,20,4,1.5,tracks Welch,0.8695
+ML,20,4,1.5,tracks Mann-Whitney,0.875
+ML,20,4,1.5,means Welch,0.116
+ML,20,4,1.5,means Student,0.129
+ML,20,4,1.5,means permutation,0.09
+ML,20,4,1.5,weighted,0.133
+ML,20,4,1.5,moderated,0.2665
+ML,20,4,1.5,bootstrap of movies,0.2915
+ML,20,4,2.0,steps KS,0.9865
+ML,20,4,2.0,tracks Welch,0.9165
+ML,20,4,2.0,tracks Mann-Whitney,0.906
+ML,20,4,2.0,means Welch,0.2705
+ML,20,4,2.0,means Student,0.3095
+ML,20,4,2.0,means permutation,0.173
+ML,20,4,2.0,weighted,0.309
+ML,20,4,2.0,moderated,0.5335
+ML,20,4,2.0,bootstrap of movies,0.569
+ML,20,5,1.0,steps KS,0.921
+ML,20,5,1.0,tracks Welch,0.8295
+ML,20,5,1.0,tracks Mann-Whitney,0.838
+ML,20,5,1.0,means Welch,0.05
+ML,20,5,1.0,means Student,0.0515
+ML,20,5,1.0,means permutation,0.0435
+ML,20,5,1.0,weighted,0.0525
+ML,20,5,1.0,moderated,0.1015
+ML,20,5,1.0,bootstrap of movies,0.1115
+ML,20,5,1.25,steps KS,0.93
+ML,20,5,1.25,tracks Welch,0.8575
+ML,20,5,1.25,tracks Mann-Whitney,0.8575
+ML,20,5,1.25,means Welch,0.0655
+ML,20,5,1.25,means Student,0.0705
+ML,20,5,1.25,means permutation,0.0655
+ML,20,5,1.25,weighted,0.074
+ML,20,5,1.25,moderated,0.1405
+ML,20,5,1.25,bootstrap of movies,0.1525
+ML,20,5,1.5,steps KS,0.961
+ML,20,5,1.5,tracks Welch,0.868
+ML,20,5,1.5,tracks Mann-Whitney,0.873
+ML,20,5,1.5,means Welch,0.162
+ML,20,5,1.5,means Student,0.1735
+ML,20,5,1.5,means permutation,0.1625
+ML,20,5,1.5,weighted,0.1715
+ML,20,5,1.5,moderated,0.2915
+ML,20,5,1.5,bootstrap of movies,0.303
+ML,20,5,2.0,steps KS,0.9955
+ML,20,5,2.0,tracks Welch,0.9375
+ML,20,5,2.0,tracks Mann-Whitney,0.929
+ML,20,5,2.0,means Welch,0.376
+ML,20,5,2.0,means Student,0.404
+ML,20,5,2.0,means permutation,0.3845
+ML,20,5,2.0,weighted,0.407
+ML,20,5,2.0,moderated,0.5975
+ML,20,5,2.0,bootstrap of movies,0.62
+QC,18,3,1.0,steps KS,0.8475
+QC,18,3,1.0,tracks Welch,0.6655
+QC,18,3,1.0,tracks Mann-Whitney,0.6785
+QC,18,3,1.0,means Welch,0.037
+QC,18,3,1.0,means Student,0.0515
+QC,18,3,1.0,means permutation,0.0
+QC,18,3,1.0,weighted,0.0515
+QC,18,3,1.0,moderated,0.161
+QC,18,3,1.0,bootstrap of movies,0.188
+QC,18,3,1.25,steps KS,0.852
+QC,18,3,1.25,tracks Welch,0.718
+QC,18,3,1.25,tracks Mann-Whitney,0.723
+QC,18,3,1.25,means Welch,0.0445
+QC,18,3,1.25,means Student,0.0695
+QC,18,3,1.25,means permutation,0.0
+QC,18,3,1.25,weighted,0.067
+QC,18,3,1.25,moderated,0.1995
+QC,18,3,1.25,bootstrap of movies,0.236
+QC,18,3,1.5,steps KS,0.9075
+QC,18,3,1.5,tracks Welch,0.781
+QC,18,3,1.5,tracks Mann-Whitney,0.776
+QC,18,3,1.5,means Welch,0.0695
+QC,18,3,1.5,means Student,0.0925
+QC,18,3,1.5,means permutation,0.0
+QC,18,3,1.5,weighted,0.09
+QC,18,3,1.5,moderated,0.25
+QC,18,3,1.5,bootstrap of movies,0.29
+QC,18,3,2.0,steps KS,0.967
+QC,18,3,2.0,tracks Welch,0.904
+QC,18,3,2.0,tracks Mann-Whitney,0.9015
+QC,18,3,2.0,means Welch,0.1445
+QC,18,3,2.0,means Student,0.181
+QC,18,3,2.0,means permutation,0.0
+QC,18,3,2.0,weighted,0.1785
+QC,18,3,2.0,moderated,0.4365
+QC,18,3,2.0,bootstrap of movies,0.4725
+QC,18,4,1.0,steps KS,0.8645
+QC,18,4,1.0,tracks Welch,0.6985
+QC,18,4,1.0,tracks Mann-Whitney,0.714
+QC,18,4,1.0,means Welch,0.044
+QC,18,4,1.0,means Student,0.049
+QC,18,4,1.0,means permutation,0.0325
+QC,18,4,1.0,weighted,0.05
+QC,18,4,1.0,moderated,0.125
+QC,18,4,1.0,bootstrap of movies,0.148
+QC,18,4,1.25,steps KS,0.883
+QC,18,4,1.25,tracks Welch,0.7435
+QC,18,4,1.25,tracks Mann-Whitney,0.757
+QC,18,4,1.25,means Welch,0.053
+QC,18,4,1.25,means Student,0.064
+QC,18,4,1.25,means permutation,0.033
+QC,18,4,1.25,weighted,0.062
+QC,18,4,1.25,moderated,0.18
+QC,18,4,1.25,bootstrap of movies,0.2015
+QC,18,4,1.5,steps KS,0.9165
+QC,18,4,1.5,tracks Welch,0.803
+QC,18,4,1.5,tracks Mann-Whitney,0.802
+QC,18,4,1.5,means Welch,0.098
+QC,18,4,1.5,means Student,0.117
+QC,18,4,1.5,means permutation,0.071
+QC,18,4,1.5,weighted,0.116
+QC,18,4,1.5,moderated,0.2485
+QC,18,4,1.5,bootstrap of movies,0.2705
+QC,18,4,2.0,steps KS,0.9855
+QC,18,4,2.0,tracks Welch,0.9465
+QC,18,4,2.0,tracks Mann-Whitney,0.9385
+QC,18,4,2.0,means Welch,0.228
+QC,18,4,2.0,means Student,0.26
+QC,18,4,2.0,means permutation,0.1725
+QC,18,4,2.0,weighted,0.2615
+QC,18,4,2.0,moderated,0.4595
+QC,18,4,2.0,bootstrap of movies,0.489
+QC,18,5,1.0,steps KS,0.859
+QC,18,5,1.0,tracks Welch,0.688
+QC,18,5,1.0,tracks Mann-Whitney,0.7015
+QC,18,5,1.0,means Welch,0.041
+QC,18,5,1.0,means Student,0.045
+QC,18,5,1.0,means permutation,0.044
+QC,18,5,1.0,weighted,0.0455
+QC,18,5,1.0,moderated,0.1045
+QC,18,5,1.0,bootstrap of movies,0.116
+QC,18,5,1.25,steps KS,0.8925
+QC,18,5,1.25,tracks Welch,0.7435
+QC,18,5,1.25,tracks Mann-Whitney,0.747
+QC,18,5,1.25,means Welch,0.077
+QC,18,5,1.25,means Student,0.084
+QC,18,5,1.25,means permutation,0.077
+QC,18,5,1.25,weighted,0.084
+QC,18,5,1.25,moderated,0.159
+QC,18,5,1.25,bootstrap of movies,0.1645
+QC,18,5,1.5,steps KS,0.9285
+QC,18,5,1.5,tracks Welch,0.823
+QC,18,5,1.5,tracks Mann-Whitney,0.8185
+QC,18,5,1.5,means Welch,0.136
+QC,18,5,1.5,means Student,0.147
+QC,18,5,1.5,means permutation,0.1345
+QC,18,5,1.5,weighted,0.149
+QC,18,5,1.5,moderated,0.251
+QC,18,5,1.5,bootstrap of movies,0.261
+QC,18,5,2.0,steps KS,0.9965
+QC,18,5,2.0,tracks Welch,0.9685
+QC,18,5,2.0,tracks Mann-Whitney,0.9635
+QC,18,5,2.0,means Welch,0.3075
+QC,18,5,2.0,means Student,0.3295
+QC,18,5,2.0,means permutation,0.328
+QC,18,5,2.0,weighted,0.3325
+QC,18,5,2.0,moderated,0.5125
+QC,18,5,2.0,bootstrap of movies,0.525
+Tsr-24xMS2,72,3,1.0,steps KS,0.2515
+Tsr-24xMS2,72,3,1.0,tracks Welch,0.274
+Tsr-24xMS2,72,3,1.0,tracks Mann-Whitney,0.2765
+Tsr-24xMS2,72,3,1.0,means Welch,0.0225
+Tsr-24xMS2,72,3,1.0,means Student,0.0375
+Tsr-24xMS2,72,3,1.0,means permutation,0.0
+Tsr-24xMS2,72,3,1.0,weighted,0.0445
+Tsr-24xMS2,72,3,1.0,moderated,0.078
+Tsr-24xMS2,72,3,1.0,bootstrap of movies,0.194
+Tsr-24xMS2,72,3,1.25,steps KS,0.4365
+Tsr-24xMS2,72,3,1.25,tracks Welch,0.424
+Tsr-24xMS2,72,3,1.25,tracks Mann-Whitney,0.4195
+Tsr-24xMS2,72,3,1.25,means Welch,0.0775
+Tsr-24xMS2,72,3,1.25,means Student,0.1045
+Tsr-24xMS2,72,3,1.25,means permutation,0.0
+Tsr-24xMS2,72,3,1.25,weighted,0.1135
+Tsr-24xMS2,72,3,1.25,moderated,0.1805
+Tsr-24xMS2,72,3,1.25,bootstrap of movies,0.3365
+Tsr-24xMS2,72,3,1.5,steps KS,0.682
+Tsr-24xMS2,72,3,1.5,tracks Welch,0.646
+Tsr-24xMS2,72,3,1.5,tracks Mann-Whitney,0.6465
+Tsr-24xMS2,72,3,1.5,means Welch,0.1785
+Tsr-24xMS2,72,3,1.5,means Student,0.2435
+Tsr-24xMS2,72,3,1.5,means permutation,0.0
+Tsr-24xMS2,72,3,1.5,weighted,0.2475
+Tsr-24xMS2,72,3,1.5,moderated,0.394
+Tsr-24xMS2,72,3,1.5,bootstrap of movies,0.536
+Tsr-24xMS2,72,3,2.0,steps KS,0.927
+Tsr-24xMS2,72,3,2.0,tracks Welch,0.93
+Tsr-24xMS2,72,3,2.0,tracks Mann-Whitney,0.9265
+Tsr-24xMS2,72,3,2.0,means Welch,0.4275
+Tsr-24xMS2,72,3,2.0,means Student,0.515
+Tsr-24xMS2,72,3,2.0,means permutation,0.0
+Tsr-24xMS2,72,3,2.0,weighted,0.52
+Tsr-24xMS2,72,3,2.0,moderated,0.753
+Tsr-24xMS2,72,3,2.0,bootstrap of movies,0.828
+Tsr-24xMS2,72,4,1.0,steps KS,0.289
+Tsr-24xMS2,72,4,1.0,tracks Welch,0.273
+Tsr-24xMS2,72,4,1.0,tracks Mann-Whitney,0.2755
+Tsr-24xMS2,72,4,1.0,means Welch,0.039
+Tsr-24xMS2,72,4,1.0,means Student,0.0475
+Tsr-24xMS2,72,4,1.0,means permutation,0.0255
+Tsr-24xMS2,72,4,1.0,weighted,0.051
+Tsr-24xMS2,72,4,1.0,moderated,0.0755
+Tsr-24xMS2,72,4,1.0,bootstrap of movies,0.149
+Tsr-24xMS2,72,4,1.25,steps KS,0.4925
+Tsr-24xMS2,72,4,1.25,tracks Welch,0.4725
+Tsr-24xMS2,72,4,1.25,tracks Mann-Whitney,0.467
+Tsr-24xMS2,72,4,1.25,means Welch,0.107
+Tsr-24xMS2,72,4,1.25,means Student,0.13
+Tsr-24xMS2,72,4,1.25,means permutation,0.0855
+Tsr-24xMS2,72,4,1.25,weighted,0.129
+Tsr-24xMS2,72,4,1.25,moderated,0.2025
+Tsr-24xMS2,72,4,1.25,bootstrap of movies,0.306
+Tsr-24xMS2,72,4,1.5,steps KS,0.7655
+Tsr-24xMS2,72,4,1.5,tracks Welch,0.7475
+Tsr-24xMS2,72,4,1.5,tracks Mann-Whitney,0.7555
+Tsr-24xMS2,72,4,1.5,means Welch,0.29
+Tsr-24xMS2,72,4,1.5,means Student,0.3285
+Tsr-24xMS2,72,4,1.5,means permutation,0.2515
+Tsr-24xMS2,72,4,1.5,weighted,0.321
+Tsr-24xMS2,72,4,1.5,moderated,0.4725
+Tsr-24xMS2,72,4,1.5,bootstrap of movies,0.571
+Tsr-24xMS2,72,4,2.0,steps KS,0.977
+Tsr-24xMS2,72,4,2.0,tracks Welch,0.9735
+Tsr-24xMS2,72,4,2.0,tracks Mann-Whitney,0.972
+Tsr-24xMS2,72,4,2.0,means Welch,0.643
+Tsr-24xMS2,72,4,2.0,means Student,0.6985
+Tsr-24xMS2,72,4,2.0,means permutation,0.543
+Tsr-24xMS2,72,4,2.0,weighted,0.7145
+Tsr-24xMS2,72,4,2.0,moderated,0.854
+Tsr-24xMS2,72,4,2.0,bootstrap of movies,0.893
+Tsr-24xMS2,72,5,1.0,steps KS,0.2695
+Tsr-24xMS2,72,5,1.0,tracks Welch,0.2685
+Tsr-24xMS2,72,5,1.0,tracks Mann-Whitney,0.266
+Tsr-24xMS2,72,5,1.0,means Welch,0.042
+Tsr-24xMS2,72,5,1.0,means Student,0.049
+Tsr-24xMS2,72,5,1.0,means permutation,0.0485
+Tsr-24xMS2,72,5,1.0,weighted,0.054
+Tsr-24xMS2,72,5,1.0,moderated,0.0675
+Tsr-24xMS2,72,5,1.0,bootstrap of movies,0.119
+Tsr-24xMS2,72,5,1.25,steps KS,0.5365
+Tsr-24xMS2,72,5,1.25,tracks Welch,0.5165
+Tsr-24xMS2,72,5,1.25,tracks Mann-Whitney,0.507
+Tsr-24xMS2,72,5,1.25,means Welch,0.1655
+Tsr-24xMS2,72,5,1.25,means Student,0.1825
+Tsr-24xMS2,72,5,1.25,means permutation,0.176
+Tsr-24xMS2,72,5,1.25,weighted,0.181
+Tsr-24xMS2,72,5,1.25,moderated,0.247
+Tsr-24xMS2,72,5,1.25,bootstrap of movies,0.316
+Tsr-24xMS2,72,5,1.5,steps KS,0.8285
+Tsr-24xMS2,72,5,1.5,tracks Welch,0.7965
+Tsr-24xMS2,72,5,1.5,tracks Mann-Whitney,0.803
+Tsr-24xMS2,72,5,1.5,means Welch,0.379
+Tsr-24xMS2,72,5,1.5,means Student,0.4105
+Tsr-24xMS2,72,5,1.5,means permutation,0.4015
+Tsr-24xMS2,72,5,1.5,weighted,0.4095
+Tsr-24xMS2,72,5,1.5,moderated,0.5245
+Tsr-24xMS2,72,5,1.5,bootstrap of movies,0.5925
+Tsr-24xMS2,72,5,2.0,steps KS,0.9915
+Tsr-24xMS2,72,5,2.0,tracks Welch,0.988
+Tsr-24xMS2,72,5,2.0,tracks Mann-Whitney,0.987
+Tsr-24xMS2,72,5,2.0,means Welch,0.8125
+Tsr-24xMS2,72,5,2.0,means Student,0.8355
+Tsr-24xMS2,72,5,2.0,means permutation,0.825
+Tsr-24xMS2,72,5,2.0,weighted,0.8505
+Tsr-24xMS2,72,5,2.0,moderated,0.921
+Tsr-24xMS2,72,5,2.0,bootstrap of movies,0.937
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,3,1.0,steps KS,0.3445
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,3,1.0,tracks Welch,0.345
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,3,1.0,tracks Mann-Whitney,0.3475
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,3,1.0,means Welch,0.0355
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,3,1.0,means Student,0.053
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,3,1.0,means permutation,0.0
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,3,1.0,weighted,0.057
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,3,1.0,moderated,0.116
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,3,1.0,bootstrap of movies,0.196
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,3,1.25,steps KS,0.4535
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,3,1.25,tracks Welch,0.4365
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,3,1.25,tracks Mann-Whitney,0.4365
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,3,1.25,means Welch,0.052
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,3,1.25,means Student,0.0735
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,3,1.25,means permutation,0.0
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,3,1.25,weighted,0.081
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,3,1.25,moderated,0.177
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,3,1.25,bootstrap of movies,0.2685
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,3,1.5,steps KS,0.629
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,3,1.5,tracks Welch,0.621
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,3,1.5,tracks Mann-Whitney,0.6055
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,3,1.5,means Welch,0.1285
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,3,1.5,means Student,0.167
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,3,1.5,means permutation,0.0
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,3,1.5,weighted,0.1615
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,3,1.5,moderated,0.34
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,3,1.5,bootstrap of movies,0.434
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,3,2.0,steps KS,0.8515
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,3,2.0,tracks Welch,0.8535
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,3,2.0,tracks Mann-Whitney,0.833
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,3,2.0,means Welch,0.2695
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,3,2.0,means Student,0.3565
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,3,2.0,means permutation,0.0
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,3,2.0,weighted,0.3575
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,3,2.0,moderated,0.637
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,3,2.0,bootstrap of movies,0.715
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,4,1.0,steps KS,0.373
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,4,1.0,tracks Welch,0.3545
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,4,1.0,tracks Mann-Whitney,0.36
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,4,1.0,means Welch,0.0375
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,4,1.0,means Student,0.0455
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,4,1.0,means permutation,0.027
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,4,1.0,weighted,0.051
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,4,1.0,moderated,0.0945
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,4,1.0,bootstrap of movies,0.1395
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,4,1.25,steps KS,0.5095
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,4,1.25,tracks Welch,0.4645
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,4,1.25,tracks Mann-Whitney,0.46
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,4,1.25,means Welch,0.0825
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,4,1.25,means Student,0.1015
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,4,1.25,means permutation,0.056
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,4,1.25,weighted,0.101
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,4,1.25,moderated,0.1915
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,4,1.25,bootstrap of movies,0.2385
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,4,1.5,steps KS,0.687
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,4,1.5,tracks Welch,0.654
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,4,1.5,tracks Mann-Whitney,0.639
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,4,1.5,means Welch,0.18
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,4,1.5,means Student,0.2095
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,4,1.5,means permutation,0.1185
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,4,1.5,weighted,0.202
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,4,1.5,moderated,0.3555
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,4,1.5,bootstrap of movies,0.427
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,4,2.0,steps KS,0.9215
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,4,2.0,tracks Welch,0.927
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,4,2.0,tracks Mann-Whitney,0.908
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,4,2.0,means Welch,0.4755
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,4,2.0,means Student,0.5315
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,4,2.0,means permutation,0.375
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,4,2.0,weighted,0.528
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,4,2.0,moderated,0.736
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,4,2.0,bootstrap of movies,0.773
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,5,1.0,steps KS,0.3865
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,5,1.0,tracks Welch,0.3635
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,5,1.0,tracks Mann-Whitney,0.366
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,5,1.0,means Welch,0.0435
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,5,1.0,means Student,0.05
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,5,1.0,means permutation,0.046
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,5,1.0,weighted,0.05
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,5,1.0,moderated,0.0845
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,5,1.0,bootstrap of movies,0.1165
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,5,1.25,steps KS,0.553
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,5,1.25,tracks Welch,0.503
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,5,1.25,tracks Mann-Whitney,0.4975
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,5,1.25,means Welch,0.114
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,5,1.25,means Student,0.124
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,5,1.25,means permutation,0.1195
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,5,1.25,weighted,0.123
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,5,1.25,moderated,0.201
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,5,1.25,bootstrap of movies,0.2305
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,5,1.5,steps KS,0.729
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,5,1.5,tracks Welch,0.711
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,5,1.5,tracks Mann-Whitney,0.6905
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,5,1.5,means Welch,0.2515
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,5,1.5,means Student,0.2685
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,5,1.5,means permutation,0.256
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,5,1.5,weighted,0.267
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,5,1.5,moderated,0.411
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,5,1.5,bootstrap of movies,0.454
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,5,2.0,steps KS,0.9535
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,5,2.0,tracks Welch,0.957
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,5,2.0,tracks Mann-Whitney,0.9435
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,5,2.0,means Welch,0.6625
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,5,2.0,means Student,0.6905
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,5,2.0,means permutation,0.6725
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,5,2.0,weighted,0.699
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,5,2.0,moderated,0.8095
+Tsr-24xMS2 A22_cytoskeleton_inhibitor,61,5,2.0,bootstrap of movies,0.839
+Tsr-24xMS2_Rifampicin,30,3,1.0,steps KS,0.6615
+Tsr-24xMS2_Rifampicin,30,3,1.0,tracks Welch,0.475
+Tsr-24xMS2_Rifampicin,30,3,1.0,tracks Mann-Whitney,0.453
+Tsr-24xMS2_Rifampicin,30,3,1.0,means Welch,0.045
+Tsr-24xMS2_Rifampicin,30,3,1.0,means Student,0.064
+Tsr-24xMS2_Rifampicin,30,3,1.0,means permutation,0.0
+Tsr-24xMS2_Rifampicin,30,3,1.0,weighted,0.0645
+Tsr-24xMS2_Rifampicin,30,3,1.0,moderated,0.1685
+Tsr-24xMS2_Rifampicin,30,3,1.0,bootstrap of movies,0.1765
+Tsr-24xMS2_Rifampicin,30,3,1.25,steps KS,0.6685
+Tsr-24xMS2_Rifampicin,30,3,1.25,tracks Welch,0.501
+Tsr-24xMS2_Rifampicin,30,3,1.25,tracks Mann-Whitney,0.486
+Tsr-24xMS2_Rifampicin,30,3,1.25,means Welch,0.0545
+Tsr-24xMS2_Rifampicin,30,3,1.25,means Student,0.0745
+Tsr-24xMS2_Rifampicin,30,3,1.25,means permutation,0.0
+Tsr-24xMS2_Rifampicin,30,3,1.25,weighted,0.077
+Tsr-24xMS2_Rifampicin,30,3,1.25,moderated,0.1845
+Tsr-24xMS2_Rifampicin,30,3,1.25,bootstrap of movies,0.1915
+Tsr-24xMS2_Rifampicin,30,3,1.5,steps KS,0.683
+Tsr-24xMS2_Rifampicin,30,3,1.5,tracks Welch,0.5555
+Tsr-24xMS2_Rifampicin,30,3,1.5,tracks Mann-Whitney,0.554
+Tsr-24xMS2_Rifampicin,30,3,1.5,means Welch,0.0495
+Tsr-24xMS2_Rifampicin,30,3,1.5,means Student,0.0775
+Tsr-24xMS2_Rifampicin,30,3,1.5,means permutation,0.0
+Tsr-24xMS2_Rifampicin,30,3,1.5,weighted,0.0785
+Tsr-24xMS2_Rifampicin,30,3,1.5,moderated,0.235
+Tsr-24xMS2_Rifampicin,30,3,1.5,bootstrap of movies,0.253
+Tsr-24xMS2_Rifampicin,30,3,2.0,steps KS,0.703
+Tsr-24xMS2_Rifampicin,30,3,2.0,tracks Welch,0.641
+Tsr-24xMS2_Rifampicin,30,3,2.0,tracks Mann-Whitney,0.6525
+Tsr-24xMS2_Rifampicin,30,3,2.0,means Welch,0.078
+Tsr-24xMS2_Rifampicin,30,3,2.0,means Student,0.1105
+Tsr-24xMS2_Rifampicin,30,3,2.0,means permutation,0.0
+Tsr-24xMS2_Rifampicin,30,3,2.0,weighted,0.111
+Tsr-24xMS2_Rifampicin,30,3,2.0,moderated,0.321
+Tsr-24xMS2_Rifampicin,30,3,2.0,bootstrap of movies,0.329
+Tsr-24xMS2_Rifampicin,30,4,1.0,steps KS,0.657
+Tsr-24xMS2_Rifampicin,30,4,1.0,tracks Welch,0.4775
+Tsr-24xMS2_Rifampicin,30,4,1.0,tracks Mann-Whitney,0.455
+Tsr-24xMS2_Rifampicin,30,4,1.0,means Welch,0.0385
+Tsr-24xMS2_Rifampicin,30,4,1.0,means Student,0.053
+Tsr-24xMS2_Rifampicin,30,4,1.0,means permutation,0.03
+Tsr-24xMS2_Rifampicin,30,4,1.0,weighted,0.053
+Tsr-24xMS2_Rifampicin,30,4,1.0,moderated,0.142
+Tsr-24xMS2_Rifampicin,30,4,1.0,bootstrap of movies,0.1385
+Tsr-24xMS2_Rifampicin,30,4,1.25,steps KS,0.6615
+Tsr-24xMS2_Rifampicin,30,4,1.25,tracks Welch,0.4815
+Tsr-24xMS2_Rifampicin,30,4,1.25,tracks Mann-Whitney,0.48
+Tsr-24xMS2_Rifampicin,30,4,1.25,means Welch,0.0425
+Tsr-24xMS2_Rifampicin,30,4,1.25,means Student,0.058
+Tsr-24xMS2_Rifampicin,30,4,1.25,means permutation,0.029
+Tsr-24xMS2_Rifampicin,30,4,1.25,weighted,0.057
+Tsr-24xMS2_Rifampicin,30,4,1.25,moderated,0.1415
+Tsr-24xMS2_Rifampicin,30,4,1.25,bootstrap of movies,0.1355
+Tsr-24xMS2_Rifampicin,30,4,1.5,steps KS,0.7155
+Tsr-24xMS2_Rifampicin,30,4,1.5,tracks Welch,0.5625
+Tsr-24xMS2_Rifampicin,30,4,1.5,tracks Mann-Whitney,0.565
+Tsr-24xMS2_Rifampicin,30,4,1.5,means Welch,0.066
+Tsr-24xMS2_Rifampicin,30,4,1.5,means Student,0.085
+Tsr-24xMS2_Rifampicin,30,4,1.5,means permutation,0.043
+Tsr-24xMS2_Rifampicin,30,4,1.5,weighted,0.085
+Tsr-24xMS2_Rifampicin,30,4,1.5,moderated,0.2015
+Tsr-24xMS2_Rifampicin,30,4,1.5,bootstrap of movies,0.1975
+Tsr-24xMS2_Rifampicin,30,4,2.0,steps KS,0.733
+Tsr-24xMS2_Rifampicin,30,4,2.0,tracks Welch,0.7045
+Tsr-24xMS2_Rifampicin,30,4,2.0,tracks Mann-Whitney,0.728
+Tsr-24xMS2_Rifampicin,30,4,2.0,means Welch,0.1465
+Tsr-24xMS2_Rifampicin,30,4,2.0,means Student,0.1705
+Tsr-24xMS2_Rifampicin,30,4,2.0,means permutation,0.094
+Tsr-24xMS2_Rifampicin,30,4,2.0,weighted,0.1725
+Tsr-24xMS2_Rifampicin,30,4,2.0,moderated,0.3375
+Tsr-24xMS2_Rifampicin,30,4,2.0,bootstrap of movies,0.3355
+Tsr-24xMS2_Rifampicin,30,5,1.0,steps KS,0.656
+Tsr-24xMS2_Rifampicin,30,5,1.0,tracks Welch,0.4635
+Tsr-24xMS2_Rifampicin,30,5,1.0,tracks Mann-Whitney,0.449
+Tsr-24xMS2_Rifampicin,30,5,1.0,means Welch,0.046
+Tsr-24xMS2_Rifampicin,30,5,1.0,means Student,0.056
+Tsr-24xMS2_Rifampicin,30,5,1.0,means permutation,0.051
+Tsr-24xMS2_Rifampicin,30,5,1.0,weighted,0.055
+Tsr-24xMS2_Rifampicin,30,5,1.0,moderated,0.124
+Tsr-24xMS2_Rifampicin,30,5,1.0,bootstrap of movies,0.121
+Tsr-24xMS2_Rifampicin,30,5,1.25,steps KS,0.684
+Tsr-24xMS2_Rifampicin,30,5,1.25,tracks Welch,0.528
+Tsr-24xMS2_Rifampicin,30,5,1.25,tracks Mann-Whitney,0.521
+Tsr-24xMS2_Rifampicin,30,5,1.25,means Welch,0.0735
+Tsr-24xMS2_Rifampicin,30,5,1.25,means Student,0.085
+Tsr-24xMS2_Rifampicin,30,5,1.25,means permutation,0.0725
+Tsr-24xMS2_Rifampicin,30,5,1.25,weighted,0.085
+Tsr-24xMS2_Rifampicin,30,5,1.25,moderated,0.1655
+Tsr-24xMS2_Rifampicin,30,5,1.25,bootstrap of movies,0.1645
+Tsr-24xMS2_Rifampicin,30,5,1.5,steps KS,0.6905
+Tsr-24xMS2_Rifampicin,30,5,1.5,tracks Welch,0.568
+Tsr-24xMS2_Rifampicin,30,5,1.5,tracks Mann-Whitney,0.5865
+Tsr-24xMS2_Rifampicin,30,5,1.5,means Welch,0.074
+Tsr-24xMS2_Rifampicin,30,5,1.5,means Student,0.086
+Tsr-24xMS2_Rifampicin,30,5,1.5,means permutation,0.082
+Tsr-24xMS2_Rifampicin,30,5,1.5,weighted,0.0865
+Tsr-24xMS2_Rifampicin,30,5,1.5,moderated,0.1855
+Tsr-24xMS2_Rifampicin,30,5,1.5,bootstrap of movies,0.1895
+Tsr-24xMS2_Rifampicin,30,5,2.0,steps KS,0.7555
+Tsr-24xMS2_Rifampicin,30,5,2.0,tracks Welch,0.733
+Tsr-24xMS2_Rifampicin,30,5,2.0,tracks Mann-Whitney,0.759
+Tsr-24xMS2_Rifampicin,30,5,2.0,means Welch,0.1795
+Tsr-24xMS2_Rifampicin,30,5,2.0,means Student,0.1985
+Tsr-24xMS2_Rifampicin,30,5,2.0,means permutation,0.1785
+Tsr-24xMS2_Rifampicin,30,5,2.0,weighted,0.202
+Tsr-24xMS2_Rifampicin,30,5,2.0,moderated,0.3505
+Tsr-24xMS2_Rifampicin,30,5,2.0,bootstrap of movies,0.358
+Tsr-24xMS2_no_cardiolipin,25,3,1.0,steps KS,0.439
+Tsr-24xMS2_no_cardiolipin,25,3,1.0,tracks Welch,0.447
+Tsr-24xMS2_no_cardiolipin,25,3,1.0,tracks Mann-Whitney,0.442
+Tsr-24xMS2_no_cardiolipin,25,3,1.0,means Welch,0.0485
+Tsr-24xMS2_no_cardiolipin,25,3,1.0,means Student,0.0655
+Tsr-24xMS2_no_cardiolipin,25,3,1.0,means permutation,0.0
+Tsr-24xMS2_no_cardiolipin,25,3,1.0,weighted,0.07
+Tsr-24xMS2_no_cardiolipin,25,3,1.0,moderated,0.193
+Tsr-24xMS2_no_cardiolipin,25,3,1.0,bootstrap of movies,0.2025
+Tsr-24xMS2_no_cardiolipin,25,3,1.25,steps KS,0.513
+Tsr-24xMS2_no_cardiolipin,25,3,1.25,tracks Welch,0.4815
+Tsr-24xMS2_no_cardiolipin,25,3,1.25,tracks Mann-Whitney,0.4735
+Tsr-24xMS2_no_cardiolipin,25,3,1.25,means Welch,0.0505
+Tsr-24xMS2_no_cardiolipin,25,3,1.25,means Student,0.071
+Tsr-24xMS2_no_cardiolipin,25,3,1.25,means permutation,0.0
+Tsr-24xMS2_no_cardiolipin,25,3,1.25,weighted,0.0725
+Tsr-24xMS2_no_cardiolipin,25,3,1.25,moderated,0.2035
+Tsr-24xMS2_no_cardiolipin,25,3,1.25,bootstrap of movies,0.2235
+Tsr-24xMS2_no_cardiolipin,25,3,1.5,steps KS,0.5315
+Tsr-24xMS2_no_cardiolipin,25,3,1.5,tracks Welch,0.531
+Tsr-24xMS2_no_cardiolipin,25,3,1.5,tracks Mann-Whitney,0.515
+Tsr-24xMS2_no_cardiolipin,25,3,1.5,means Welch,0.063
+Tsr-24xMS2_no_cardiolipin,25,3,1.5,means Student,0.077
+Tsr-24xMS2_no_cardiolipin,25,3,1.5,means permutation,0.0
+Tsr-24xMS2_no_cardiolipin,25,3,1.5,weighted,0.083
+Tsr-24xMS2_no_cardiolipin,25,3,1.5,moderated,0.2385
+Tsr-24xMS2_no_cardiolipin,25,3,1.5,bootstrap of movies,0.2475
+Tsr-24xMS2_no_cardiolipin,25,3,2.0,steps KS,0.6605
+Tsr-24xMS2_no_cardiolipin,25,3,2.0,tracks Welch,0.646
+Tsr-24xMS2_no_cardiolipin,25,3,2.0,tracks Mann-Whitney,0.623
+Tsr-24xMS2_no_cardiolipin,25,3,2.0,means Welch,0.088
+Tsr-24xMS2_no_cardiolipin,25,3,2.0,means Student,0.1125
+Tsr-24xMS2_no_cardiolipin,25,3,2.0,means permutation,0.0
+Tsr-24xMS2_no_cardiolipin,25,3,2.0,weighted,0.1145
+Tsr-24xMS2_no_cardiolipin,25,3,2.0,moderated,0.3335
+Tsr-24xMS2_no_cardiolipin,25,3,2.0,bootstrap of movies,0.36
+Tsr-24xMS2_no_cardiolipin,25,4,1.0,steps KS,0.436
+Tsr-24xMS2_no_cardiolipin,25,4,1.0,tracks Welch,0.4215
+Tsr-24xMS2_no_cardiolipin,25,4,1.0,tracks Mann-Whitney,0.423
+Tsr-24xMS2_no_cardiolipin,25,4,1.0,means Welch,0.041
+Tsr-24xMS2_no_cardiolipin,25,4,1.0,means Student,0.047
+Tsr-24xMS2_no_cardiolipin,25,4,1.0,means permutation,0.03
+Tsr-24xMS2_no_cardiolipin,25,4,1.0,weighted,0.0535
+Tsr-24xMS2_no_cardiolipin,25,4,1.0,moderated,0.137
+Tsr-24xMS2_no_cardiolipin,25,4,1.0,bootstrap of movies,0.14
+Tsr-24xMS2_no_cardiolipin,25,4,1.25,steps KS,0.5175
+Tsr-24xMS2_no_cardiolipin,25,4,1.25,tracks Welch,0.479
+Tsr-24xMS2_no_cardiolipin,25,4,1.25,tracks Mann-Whitney,0.473
+Tsr-24xMS2_no_cardiolipin,25,4,1.25,means Welch,0.057
+Tsr-24xMS2_no_cardiolipin,25,4,1.25,means Student,0.0655
+Tsr-24xMS2_no_cardiolipin,25,4,1.25,means permutation,0.029
+Tsr-24xMS2_no_cardiolipin,25,4,1.25,weighted,0.0685
+Tsr-24xMS2_no_cardiolipin,25,4,1.25,moderated,0.164
+Tsr-24xMS2_no_cardiolipin,25,4,1.25,bootstrap of movies,0.1715
+Tsr-24xMS2_no_cardiolipin,25,4,1.5,steps KS,0.561
+Tsr-24xMS2_no_cardiolipin,25,4,1.5,tracks Welch,0.547
+Tsr-24xMS2_no_cardiolipin,25,4,1.5,tracks Mann-Whitney,0.526
+Tsr-24xMS2_no_cardiolipin,25,4,1.5,means Welch,0.0715
+Tsr-24xMS2_no_cardiolipin,25,4,1.5,means Student,0.0825
+Tsr-24xMS2_no_cardiolipin,25,4,1.5,means permutation,0.043
+Tsr-24xMS2_no_cardiolipin,25,4,1.5,weighted,0.0835
+Tsr-24xMS2_no_cardiolipin,25,4,1.5,moderated,0.1995
+Tsr-24xMS2_no_cardiolipin,25,4,1.5,bootstrap of movies,0.203
+Tsr-24xMS2_no_cardiolipin,25,4,2.0,steps KS,0.7165
+Tsr-24xMS2_no_cardiolipin,25,4,2.0,tracks Welch,0.7055
+Tsr-24xMS2_no_cardiolipin,25,4,2.0,tracks Mann-Whitney,0.68
+Tsr-24xMS2_no_cardiolipin,25,4,2.0,means Welch,0.15
+Tsr-24xMS2_no_cardiolipin,25,4,2.0,means Student,0.168
+Tsr-24xMS2_no_cardiolipin,25,4,2.0,means permutation,0.1055
+Tsr-24xMS2_no_cardiolipin,25,4,2.0,weighted,0.168
+Tsr-24xMS2_no_cardiolipin,25,4,2.0,moderated,0.3505
+Tsr-24xMS2_no_cardiolipin,25,4,2.0,bootstrap of movies,0.348
+Tsr-24xMS2_no_cardiolipin,25,5,1.0,steps KS,0.435
+Tsr-24xMS2_no_cardiolipin,25,5,1.0,tracks Welch,0.4345
+Tsr-24xMS2_no_cardiolipin,25,5,1.0,tracks Mann-Whitney,0.4325
+Tsr-24xMS2_no_cardiolipin,25,5,1.0,means Welch,0.0485
+Tsr-24xMS2_no_cardiolipin,25,5,1.0,means Student,0.0515
+Tsr-24xMS2_no_cardiolipin,25,5,1.0,means permutation,0.049
+Tsr-24xMS2_no_cardiolipin,25,5,1.0,weighted,0.055
+Tsr-24xMS2_no_cardiolipin,25,5,1.0,moderated,0.123
+Tsr-24xMS2_no_cardiolipin,25,5,1.0,bootstrap of movies,0.1275
+Tsr-24xMS2_no_cardiolipin,25,5,1.25,steps KS,0.485
+Tsr-24xMS2_no_cardiolipin,25,5,1.25,tracks Welch,0.4565
+Tsr-24xMS2_no_cardiolipin,25,5,1.25,tracks Mann-Whitney,0.4475
+Tsr-24xMS2_no_cardiolipin,25,5,1.25,means Welch,0.0595
+Tsr-24xMS2_no_cardiolipin,25,5,1.25,means Student,0.063
+Tsr-24xMS2_no_cardiolipin,25,5,1.25,means permutation,0.058
+Tsr-24xMS2_no_cardiolipin,25,5,1.25,weighted,0.0675
+Tsr-24xMS2_no_cardiolipin,25,5,1.25,moderated,0.142
+Tsr-24xMS2_no_cardiolipin,25,5,1.25,bootstrap of movies,0.1455
+Tsr-24xMS2_no_cardiolipin,25,5,1.5,steps KS,0.582
+Tsr-24xMS2_no_cardiolipin,25,5,1.5,tracks Welch,0.562
+Tsr-24xMS2_no_cardiolipin,25,5,1.5,tracks Mann-Whitney,0.545
+Tsr-24xMS2_no_cardiolipin,25,5,1.5,means Welch,0.0965
+Tsr-24xMS2_no_cardiolipin,25,5,1.5,means Student,0.106
+Tsr-24xMS2_no_cardiolipin,25,5,1.5,means permutation,0.0915
+Tsr-24xMS2_no_cardiolipin,25,5,1.5,weighted,0.1065
+Tsr-24xMS2_no_cardiolipin,25,5,1.5,moderated,0.2
+Tsr-24xMS2_no_cardiolipin,25,5,1.5,bootstrap of movies,0.2055
+Tsr-24xMS2_no_cardiolipin,25,5,2.0,steps KS,0.7775
+Tsr-24xMS2_no_cardiolipin,25,5,2.0,tracks Welch,0.7545
+Tsr-24xMS2_no_cardiolipin,25,5,2.0,tracks Mann-Whitney,0.7305
+Tsr-24xMS2_no_cardiolipin,25,5,2.0,means Welch,0.1875
+Tsr-24xMS2_no_cardiolipin,25,5,2.0,means Student,0.202
+Tsr-24xMS2_no_cardiolipin,25,5,2.0,means permutation,0.1875
+Tsr-24xMS2_no_cardiolipin,25,5,2.0,weighted,0.2
+Tsr-24xMS2_no_cardiolipin,25,5,2.0,moderated,0.361
+Tsr-24xMS2_no_cardiolipin,25,5,2.0,bootstrap of movies,0.37
+Tsr-6xMS2,11,3,1.0,steps KS,0.2685
+Tsr-6xMS2,11,3,1.0,tracks Welch,0.376
+Tsr-6xMS2,11,3,1.0,tracks Mann-Whitney,0.38
+Tsr-6xMS2,11,3,1.0,means Welch,0.0395
+Tsr-6xMS2,11,3,1.0,means Student,0.0615
+Tsr-6xMS2,11,3,1.0,means permutation,0.0
+Tsr-6xMS2,11,3,1.0,weighted,0.0575
+Tsr-6xMS2,11,3,1.0,moderated,0.1585
+Tsr-6xMS2,11,3,1.0,bootstrap of movies,0.203
+Tsr-6xMS2,11,3,1.25,steps KS,0.3205
+Tsr-6xMS2,11,3,1.25,tracks Welch,0.403
+Tsr-6xMS2,11,3,1.25,tracks Mann-Whitney,0.4
+Tsr-6xMS2,11,3,1.25,means Welch,0.0455
+Tsr-6xMS2,11,3,1.25,means Student,0.0675
+Tsr-6xMS2,11,3,1.25,means permutation,0.0
+Tsr-6xMS2,11,3,1.25,weighted,0.068
+Tsr-6xMS2,11,3,1.25,moderated,0.186
+Tsr-6xMS2,11,3,1.25,bootstrap of movies,0.2205
+Tsr-6xMS2,11,3,1.5,steps KS,0.421
+Tsr-6xMS2,11,3,1.5,tracks Welch,0.5165
+Tsr-6xMS2,11,3,1.5,tracks Mann-Whitney,0.504
+Tsr-6xMS2,11,3,1.5,means Welch,0.0715
+Tsr-6xMS2,11,3,1.5,means Student,0.1025
+Tsr-6xMS2,11,3,1.5,means permutation,0.0
+Tsr-6xMS2,11,3,1.5,weighted,0.1005
+Tsr-6xMS2,11,3,1.5,moderated,0.259
+Tsr-6xMS2,11,3,1.5,bootstrap of movies,0.294
+Tsr-6xMS2,11,3,2.0,steps KS,0.642
+Tsr-6xMS2,11,3,2.0,tracks Welch,0.7185
+Tsr-6xMS2,11,3,2.0,tracks Mann-Whitney,0.6995
+Tsr-6xMS2,11,3,2.0,means Welch,0.1525
+Tsr-6xMS2,11,3,2.0,means Student,0.192
+Tsr-6xMS2,11,3,2.0,means permutation,0.0
+Tsr-6xMS2,11,3,2.0,weighted,0.2145
+Tsr-6xMS2,11,3,2.0,moderated,0.483
+Tsr-6xMS2,11,3,2.0,bootstrap of movies,0.5195
+Tsr-6xMS2,11,4,1.0,steps KS,0.271
+Tsr-6xMS2,11,4,1.0,tracks Welch,0.357
+Tsr-6xMS2,11,4,1.0,tracks Mann-Whitney,0.3715
+Tsr-6xMS2,11,4,1.0,means Welch,0.0515
+Tsr-6xMS2,11,4,1.0,means Student,0.0565
+Tsr-6xMS2,11,4,1.0,means permutation,0.026
+Tsr-6xMS2,11,4,1.0,weighted,0.0565
+Tsr-6xMS2,11,4,1.0,moderated,0.1255
+Tsr-6xMS2,11,4,1.0,bootstrap of movies,0.1455
+Tsr-6xMS2,11,4,1.25,steps KS,0.3525
+Tsr-6xMS2,11,4,1.25,tracks Welch,0.438
+Tsr-6xMS2,11,4,1.25,tracks Mann-Whitney,0.434
+Tsr-6xMS2,11,4,1.25,means Welch,0.079
+Tsr-6xMS2,11,4,1.25,means Student,0.0865
+Tsr-6xMS2,11,4,1.25,means permutation,0.0455
+Tsr-6xMS2,11,4,1.25,weighted,0.088
+Tsr-6xMS2,11,4,1.25,moderated,0.174
+Tsr-6xMS2,11,4,1.25,bootstrap of movies,0.1925
+Tsr-6xMS2,11,4,1.5,steps KS,0.4685
+Tsr-6xMS2,11,4,1.5,tracks Welch,0.5645
+Tsr-6xMS2,11,4,1.5,tracks Mann-Whitney,0.538
+Tsr-6xMS2,11,4,1.5,means Welch,0.113
+Tsr-6xMS2,11,4,1.5,means Student,0.121
+Tsr-6xMS2,11,4,1.5,means permutation,0.081
+Tsr-6xMS2,11,4,1.5,weighted,0.1355
+Tsr-6xMS2,11,4,1.5,moderated,0.2785
+Tsr-6xMS2,11,4,1.5,bootstrap of movies,0.307
+Tsr-6xMS2,11,4,2.0,steps KS,0.729
+Tsr-6xMS2,11,4,2.0,tracks Welch,0.7955
+Tsr-6xMS2,11,4,2.0,tracks Mann-Whitney,0.776
+Tsr-6xMS2,11,4,2.0,means Welch,0.267
+Tsr-6xMS2,11,4,2.0,means Student,0.301
+Tsr-6xMS2,11,4,2.0,means permutation,0.13
+Tsr-6xMS2,11,4,2.0,weighted,0.303
+Tsr-6xMS2,11,4,2.0,moderated,0.542
+Tsr-6xMS2,11,4,2.0,bootstrap of movies,0.5685
+Tsr-6xMS2,11,5,1.0,steps KS,0.2885
+Tsr-6xMS2,11,5,1.0,tracks Welch,0.3675
+Tsr-6xMS2,11,5,1.0,tracks Mann-Whitney,0.3835
+Tsr-6xMS2,11,5,1.0,means Welch,0.0565
+Tsr-6xMS2,11,5,1.0,means Student,0.0575
+Tsr-6xMS2,11,5,1.0,means permutation,0.0505
+Tsr-6xMS2,11,5,1.0,weighted,0.0545
+Tsr-6xMS2,11,5,1.0,moderated,0.095
+Tsr-6xMS2,11,5,1.0,bootstrap of movies,0.1085
+Tsr-6xMS2,11,5,1.25,steps KS,0.383
+Tsr-6xMS2,11,5,1.25,tracks Welch,0.46
+Tsr-6xMS2,11,5,1.25,tracks Mann-Whitney,0.4575
+Tsr-6xMS2,11,5,1.25,means Welch,0.078
+Tsr-6xMS2,11,5,1.25,means Student,0.081
+Tsr-6xMS2,11,5,1.25,means permutation,0.0695
+Tsr-6xMS2,11,5,1.25,weighted,0.0955
+Tsr-6xMS2,11,5,1.25,moderated,0.19
+Tsr-6xMS2,11,5,1.25,bootstrap of movies,0.1985
+Tsr-6xMS2,11,5,1.5,steps KS,0.528
+Tsr-6xMS2,11,5,1.5,tracks Welch,0.6145
+Tsr-6xMS2,11,5,1.5,tracks Mann-Whitney,0.581
+Tsr-6xMS2,11,5,1.5,means Welch,0.164
+Tsr-6xMS2,11,5,1.5,means Student,0.1755
+Tsr-6xMS2,11,5,1.5,means permutation,0.175
+Tsr-6xMS2,11,5,1.5,weighted,0.164
+Tsr-6xMS2,11,5,1.5,moderated,0.2855
+Tsr-6xMS2,11,5,1.5,bootstrap of movies,0.304
+Tsr-6xMS2,11,5,2.0,steps KS,0.777
+Tsr-6xMS2,11,5,2.0,tracks Welch,0.8485
+Tsr-6xMS2,11,5,2.0,tracks Mann-Whitney,0.821
+Tsr-6xMS2,11,5,2.0,means Welch,0.354
+Tsr-6xMS2,11,5,2.0,means Student,0.3795
+Tsr-6xMS2,11,5,2.0,means permutation,0.317
+Tsr-6xMS2,11,5,2.0,weighted,0.376
+Tsr-6xMS2,11,5,2.0,moderated,0.569
+Tsr-6xMS2,11,5,2.0,bootstrap of movies,0.603
+Tsr_del1-24xMS2,30,3,1.0,steps KS,0.1725
+Tsr_del1-24xMS2,30,3,1.0,tracks Welch,0.177
+Tsr_del1-24xMS2,30,3,1.0,tracks Mann-Whitney,0.187
+Tsr_del1-24xMS2,30,3,1.0,means Welch,0.0385
+Tsr_del1-24xMS2,30,3,1.0,means Student,0.0505
+Tsr_del1-24xMS2,30,3,1.0,means permutation,0.0
+Tsr_del1-24xMS2,30,3,1.0,weighted,0.061
+Tsr_del1-24xMS2,30,3,1.0,moderated,0.0655
+Tsr_del1-24xMS2,30,3,1.0,bootstrap of movies,0.207
+Tsr_del1-24xMS2,30,3,1.25,steps KS,0.3085
+Tsr_del1-24xMS2,30,3,1.25,tracks Welch,0.312
+Tsr_del1-24xMS2,30,3,1.25,tracks Mann-Whitney,0.313
+Tsr_del1-24xMS2,30,3,1.25,means Welch,0.077
+Tsr_del1-24xMS2,30,3,1.25,means Student,0.106
+Tsr_del1-24xMS2,30,3,1.25,means permutation,0.0
+Tsr_del1-24xMS2,30,3,1.25,weighted,0.1115
+Tsr_del1-24xMS2,30,3,1.25,moderated,0.1845
+Tsr_del1-24xMS2,30,3,1.25,bootstrap of movies,0.355
+Tsr_del1-24xMS2,30,3,1.5,steps KS,0.5235
+Tsr_del1-24xMS2,30,3,1.5,tracks Welch,0.544
+Tsr_del1-24xMS2,30,3,1.5,tracks Mann-Whitney,0.547
+Tsr_del1-24xMS2,30,3,1.5,means Welch,0.178
+Tsr_del1-24xMS2,30,3,1.5,means Student,0.238
+Tsr_del1-24xMS2,30,3,1.5,means permutation,0.0
+Tsr_del1-24xMS2,30,3,1.5,weighted,0.25
+Tsr_del1-24xMS2,30,3,1.5,moderated,0.4045
+Tsr_del1-24xMS2,30,3,1.5,bootstrap of movies,0.6
+Tsr_del1-24xMS2,30,3,2.0,steps KS,0.8735
+Tsr_del1-24xMS2,30,3,2.0,tracks Welch,0.8885
+Tsr_del1-24xMS2,30,3,2.0,tracks Mann-Whitney,0.882
+Tsr_del1-24xMS2,30,3,2.0,means Welch,0.5045
+Tsr_del1-24xMS2,30,3,2.0,means Student,0.619
+Tsr_del1-24xMS2,30,3,2.0,means permutation,0.0
+Tsr_del1-24xMS2,30,3,2.0,weighted,0.6105
+Tsr_del1-24xMS2,30,3,2.0,moderated,0.825
+Tsr_del1-24xMS2,30,3,2.0,bootstrap of movies,0.8885
+Tsr_del1-24xMS2,30,4,1.0,steps KS,0.171
+Tsr_del1-24xMS2,30,4,1.0,tracks Welch,0.168
+Tsr_del1-24xMS2,30,4,1.0,tracks Mann-Whitney,0.1745
+Tsr_del1-24xMS2,30,4,1.0,means Welch,0.0335
+Tsr_del1-24xMS2,30,4,1.0,means Student,0.0395
+Tsr_del1-24xMS2,30,4,1.0,means permutation,0.0255
+Tsr_del1-24xMS2,30,4,1.0,weighted,0.0515
+Tsr_del1-24xMS2,30,4,1.0,moderated,0.056
+Tsr_del1-24xMS2,30,4,1.0,bootstrap of movies,0.152
+Tsr_del1-24xMS2,30,4,1.25,steps KS,0.3655
+Tsr_del1-24xMS2,30,4,1.25,tracks Welch,0.3385
+Tsr_del1-24xMS2,30,4,1.25,tracks Mann-Whitney,0.344
+Tsr_del1-24xMS2,30,4,1.25,means Welch,0.106
+Tsr_del1-24xMS2,30,4,1.25,means Student,0.126
+Tsr_del1-24xMS2,30,4,1.25,means permutation,0.083
+Tsr_del1-24xMS2,30,4,1.25,weighted,0.1465
+Tsr_del1-24xMS2,30,4,1.25,moderated,0.2
+Tsr_del1-24xMS2,30,4,1.25,bootstrap of movies,0.3255
+Tsr_del1-24xMS2,30,4,1.5,steps KS,0.637
+Tsr_del1-24xMS2,30,4,1.5,tracks Welch,0.6565
+Tsr_del1-24xMS2,30,4,1.5,tracks Mann-Whitney,0.6495
+Tsr_del1-24xMS2,30,4,1.5,means Welch,0.3265
+Tsr_del1-24xMS2,30,4,1.5,means Student,0.3785
+Tsr_del1-24xMS2,30,4,1.5,means permutation,0.2755
+Tsr_del1-24xMS2,30,4,1.5,weighted,0.3855
+Tsr_del1-24xMS2,30,4,1.5,moderated,0.5305
+Tsr_del1-24xMS2,30,4,1.5,bootstrap of movies,0.6595
+Tsr_del1-24xMS2,30,4,2.0,steps KS,0.939
+Tsr_del1-24xMS2,30,4,2.0,tracks Welch,0.9375
+Tsr_del1-24xMS2,30,4,2.0,tracks Mann-Whitney,0.932
+Tsr_del1-24xMS2,30,4,2.0,means Welch,0.69
+Tsr_del1-24xMS2,30,4,2.0,means Student,0.7445
+Tsr_del1-24xMS2,30,4,2.0,means permutation,0.658
+Tsr_del1-24xMS2,30,4,2.0,weighted,0.741
+Tsr_del1-24xMS2,30,4,2.0,moderated,0.8315
+Tsr_del1-24xMS2,30,4,2.0,bootstrap of movies,0.843
+Tsr_del1-24xMS2,30,5,1.0,steps KS,0.168
+Tsr_del1-24xMS2,30,5,1.0,tracks Welch,0.1695
+Tsr_del1-24xMS2,30,5,1.0,tracks Mann-Whitney,0.166
+Tsr_del1-24xMS2,30,5,1.0,means Welch,0.0315
+Tsr_del1-24xMS2,30,5,1.0,means Student,0.0365
+Tsr_del1-24xMS2,30,5,1.0,means permutation,0.0525
+Tsr_del1-24xMS2,30,5,1.0,weighted,0.047
+Tsr_del1-24xMS2,30,5,1.0,moderated,0.0625
+Tsr_del1-24xMS2,30,5,1.0,bootstrap of movies,0.132
+Tsr_del1-24xMS2,30,5,1.25,steps KS,0.4035
+Tsr_del1-24xMS2,30,5,1.25,tracks Welch,0.387
+Tsr_del1-24xMS2,30,5,1.25,tracks Mann-Whitney,0.3905
+Tsr_del1-24xMS2,30,5,1.25,means Welch,0.1555
+Tsr_del1-24xMS2,30,5,1.25,means Student,0.1745
+Tsr_del1-24xMS2,30,5,1.25,means permutation,0.189
+Tsr_del1-24xMS2,30,5,1.25,weighted,0.186
+Tsr_del1-24xMS2,30,5,1.25,moderated,0.236
+Tsr_del1-24xMS2,30,5,1.25,bootstrap of movies,0.3415
+Tsr_del1-24xMS2,30,5,1.5,steps KS,0.689
+Tsr_del1-24xMS2,30,5,1.5,tracks Welch,0.7105
+Tsr_del1-24xMS2,30,5,1.5,tracks Mann-Whitney,0.7105
+Tsr_del1-24xMS2,30,5,1.5,means Welch,0.4315
+Tsr_del1-24xMS2,30,5,1.5,means Student,0.4725
+Tsr_del1-24xMS2,30,5,1.5,means permutation,0.5
+Tsr_del1-24xMS2,30,5,1.5,weighted,0.4625
+Tsr_del1-24xMS2,30,5,1.5,moderated,0.578
+Tsr_del1-24xMS2,30,5,1.5,bootstrap of movies,0.6695
+Tsr_del1-24xMS2,30,5,2.0,steps KS,0.98
+Tsr_del1-24xMS2,30,5,2.0,tracks Welch,0.977
+Tsr_del1-24xMS2,30,5,2.0,tracks Mann-Whitney,0.977
+Tsr_del1-24xMS2,30,5,2.0,means Welch,0.7895
+Tsr_del1-24xMS2,30,5,2.0,means Student,0.8145
+Tsr_del1-24xMS2,30,5,2.0,means permutation,0.826
+Tsr_del1-24xMS2,30,5,2.0,weighted,0.814
+Tsr_del1-24xMS2,30,5,2.0,moderated,0.8625
+Tsr_del1-24xMS2,30,5,2.0,bootstrap of movies,0.856
+Tsr_del2-24xMS2,13,3,1.0,steps KS,0.1395
+Tsr_del2-24xMS2,13,3,1.0,tracks Welch,0.1765
+Tsr_del2-24xMS2,13,3,1.0,tracks Mann-Whitney,0.191
+Tsr_del2-24xMS2,13,3,1.0,means Welch,0.0435
+Tsr_del2-24xMS2,13,3,1.0,means Student,0.0665
+Tsr_del2-24xMS2,13,3,1.0,means permutation,0.0
+Tsr_del2-24xMS2,13,3,1.0,weighted,0.084
+Tsr_del2-24xMS2,13,3,1.0,moderated,0.0855
+Tsr_del2-24xMS2,13,3,1.0,bootstrap of movies,0.2055
+Tsr_del2-24xMS2,13,3,1.25,steps KS,0.253
+Tsr_del2-24xMS2,13,3,1.25,tracks Welch,0.3765
+Tsr_del2-24xMS2,13,3,1.25,tracks Mann-Whitney,0.3655
+Tsr_del2-24xMS2,13,3,1.25,means Welch,0.081
+Tsr_del2-24xMS2,13,3,1.25,means Student,0.1075
+Tsr_del2-24xMS2,13,3,1.25,means permutation,0.0
+Tsr_del2-24xMS2,13,3,1.25,weighted,0.113
+Tsr_del2-24xMS2,13,3,1.25,moderated,0.177
+Tsr_del2-24xMS2,13,3,1.25,bootstrap of movies,0.336
+Tsr_del2-24xMS2,13,3,1.5,steps KS,0.451
+Tsr_del2-24xMS2,13,3,1.5,tracks Welch,0.6595
+Tsr_del2-24xMS2,13,3,1.5,tracks Mann-Whitney,0.6455
+Tsr_del2-24xMS2,13,3,1.5,means Welch,0.1775
+Tsr_del2-24xMS2,13,3,1.5,means Student,0.219
+Tsr_del2-24xMS2,13,3,1.5,means permutation,0.0
+Tsr_del2-24xMS2,13,3,1.5,weighted,0.227
+Tsr_del2-24xMS2,13,3,1.5,moderated,0.3875
+Tsr_del2-24xMS2,13,3,1.5,bootstrap of movies,0.5765
+Tsr_del2-24xMS2,13,3,2.0,steps KS,0.793
+Tsr_del2-24xMS2,13,3,2.0,tracks Welch,0.9595
+Tsr_del2-24xMS2,13,3,2.0,tracks Mann-Whitney,0.9445
+Tsr_del2-24xMS2,13,3,2.0,means Welch,0.483
+Tsr_del2-24xMS2,13,3,2.0,means Student,0.5875
+Tsr_del2-24xMS2,13,3,2.0,means permutation,0.0
+Tsr_del2-24xMS2,13,3,2.0,weighted,0.5975
+Tsr_del2-24xMS2,13,3,2.0,moderated,0.8175
+Tsr_del2-24xMS2,13,3,2.0,bootstrap of movies,0.9215
+Tsr_del2-24xMS2,13,4,1.0,steps KS,0.138
+Tsr_del2-24xMS2,13,4,1.0,tracks Welch,0.175
+Tsr_del2-24xMS2,13,4,1.0,tracks Mann-Whitney,0.181
+Tsr_del2-24xMS2,13,4,1.0,means Welch,0.049
+Tsr_del2-24xMS2,13,4,1.0,means Student,0.0555
+Tsr_del2-24xMS2,13,4,1.0,means permutation,0.0345
+Tsr_del2-24xMS2,13,4,1.0,weighted,0.064
+Tsr_del2-24xMS2,13,4,1.0,moderated,0.0725
+Tsr_del2-24xMS2,13,4,1.0,bootstrap of movies,0.15
+Tsr_del2-24xMS2,13,4,1.25,steps KS,0.2855
+Tsr_del2-24xMS2,13,4,1.25,tracks Welch,0.437
+Tsr_del2-24xMS2,13,4,1.25,tracks Mann-Whitney,0.4355
+Tsr_del2-24xMS2,13,4,1.25,means Welch,0.1355
+Tsr_del2-24xMS2,13,4,1.25,means Student,0.152
+Tsr_del2-24xMS2,13,4,1.25,means permutation,0.0955
+Tsr_del2-24xMS2,13,4,1.25,weighted,0.153
+Tsr_del2-24xMS2,13,4,1.25,moderated,0.224
+Tsr_del2-24xMS2,13,4,1.25,bootstrap of movies,0.3245
+Tsr_del2-24xMS2,13,4,1.5,steps KS,0.55
+Tsr_del2-24xMS2,13,4,1.5,tracks Welch,0.759
+Tsr_del2-24xMS2,13,4,1.5,tracks Mann-Whitney,0.7415
+Tsr_del2-24xMS2,13,4,1.5,means Welch,0.31
+Tsr_del2-24xMS2,13,4,1.5,means Student,0.3495
+Tsr_del2-24xMS2,13,4,1.5,means permutation,0.244
+Tsr_del2-24xMS2,13,4,1.5,weighted,0.3475
+Tsr_del2-24xMS2,13,4,1.5,moderated,0.49
+Tsr_del2-24xMS2,13,4,1.5,bootstrap of movies,0.6065
+Tsr_del2-24xMS2,13,4,2.0,steps KS,0.8905
+Tsr_del2-24xMS2,13,4,2.0,tracks Welch,0.993
+Tsr_del2-24xMS2,13,4,2.0,tracks Mann-Whitney,0.9875
+Tsr_del2-24xMS2,13,4,2.0,means Welch,0.774
+Tsr_del2-24xMS2,13,4,2.0,means Student,0.8295
+Tsr_del2-24xMS2,13,4,2.0,means permutation,0.5775
+Tsr_del2-24xMS2,13,4,2.0,weighted,0.8325
+Tsr_del2-24xMS2,13,4,2.0,moderated,0.9395
+Tsr_del2-24xMS2,13,4,2.0,bootstrap of movies,0.975
+Tsr_del2-24xMS2,13,5,1.0,steps KS,0.137
+Tsr_del2-24xMS2,13,5,1.0,tracks Welch,0.175
+Tsr_del2-24xMS2,13,5,1.0,tracks Mann-Whitney,0.1775
+Tsr_del2-24xMS2,13,5,1.0,means Welch,0.05
+Tsr_del2-24xMS2,13,5,1.0,means Student,0.0545
+Tsr_del2-24xMS2,13,5,1.0,means permutation,0.05
+Tsr_del2-24xMS2,13,5,1.0,weighted,0.0635
+Tsr_del2-24xMS2,13,5,1.0,moderated,0.0715
+Tsr_del2-24xMS2,13,5,1.0,bootstrap of movies,0.126
+Tsr_del2-24xMS2,13,5,1.25,steps KS,0.3205
+Tsr_del2-24xMS2,13,5,1.25,tracks Welch,0.466
+Tsr_del2-24xMS2,13,5,1.25,tracks Mann-Whitney,0.464
+Tsr_del2-24xMS2,13,5,1.25,means Welch,0.1555
+Tsr_del2-24xMS2,13,5,1.25,means Student,0.1715
+Tsr_del2-24xMS2,13,5,1.25,means permutation,0.1635
+Tsr_del2-24xMS2,13,5,1.25,weighted,0.167
+Tsr_del2-24xMS2,13,5,1.25,moderated,0.2335
+Tsr_del2-24xMS2,13,5,1.25,bootstrap of movies,0.324
+Tsr_del2-24xMS2,13,5,1.5,steps KS,0.606
+Tsr_del2-24xMS2,13,5,1.5,tracks Welch,0.839
+Tsr_del2-24xMS2,13,5,1.5,tracks Mann-Whitney,0.8205
+Tsr_del2-24xMS2,13,5,1.5,means Welch,0.4425
+Tsr_del2-24xMS2,13,5,1.5,means Student,0.4715
+Tsr_del2-24xMS2,13,5,1.5,means permutation,0.4745
+Tsr_del2-24xMS2,13,5,1.5,weighted,0.478
+Tsr_del2-24xMS2,13,5,1.5,moderated,0.5915
+Tsr_del2-24xMS2,13,5,1.5,bootstrap of movies,0.6785
+Tsr_del2-24xMS2,13,5,2.0,steps KS,0.9525
+Tsr_del2-24xMS2,13,5,2.0,tracks Welch,0.998
+Tsr_del2-24xMS2,13,5,2.0,tracks Mann-Whitney,0.995
+Tsr_del2-24xMS2,13,5,2.0,means Welch,0.9365
+Tsr_del2-24xMS2,13,5,2.0,means Student,0.952
+Tsr_del2-24xMS2,13,5,2.0,means permutation,0.933
+Tsr_del2-24xMS2,13,5,2.0,weighted,0.958
+Tsr_del2-24xMS2,13,5,2.0,moderated,0.9855
+Tsr_del2-24xMS2,13,5,2.0,bootstrap of movies,0.997
+attHK022 Tsr-24xMS2,37,3,1.0,steps KS,0.4185
+attHK022 Tsr-24xMS2,37,3,1.0,tracks Welch,0.3635
+attHK022 Tsr-24xMS2,37,3,1.0,tracks Mann-Whitney,0.378
+attHK022 Tsr-24xMS2,37,3,1.0,means Welch,0.04
+attHK022 Tsr-24xMS2,37,3,1.0,means Student,0.049
+attHK022 Tsr-24xMS2,37,3,1.0,means permutation,0.0
+attHK022 Tsr-24xMS2,37,3,1.0,weighted,0.054
+attHK022 Tsr-24xMS2,37,3,1.0,moderated,0.164
+attHK022 Tsr-24xMS2,37,3,1.0,bootstrap of movies,0.1885
+attHK022 Tsr-24xMS2,37,3,1.25,steps KS,0.472
+attHK022 Tsr-24xMS2,37,3,1.25,tracks Welch,0.416
+attHK022 Tsr-24xMS2,37,3,1.25,tracks Mann-Whitney,0.428
+attHK022 Tsr-24xMS2,37,3,1.25,means Welch,0.052
+attHK022 Tsr-24xMS2,37,3,1.25,means Student,0.0725
+attHK022 Tsr-24xMS2,37,3,1.25,means permutation,0.0
+attHK022 Tsr-24xMS2,37,3,1.25,weighted,0.0805
+attHK022 Tsr-24xMS2,37,3,1.25,moderated,0.201
+attHK022 Tsr-24xMS2,37,3,1.25,bootstrap of movies,0.2305
+attHK022 Tsr-24xMS2,37,3,1.5,steps KS,0.548
+attHK022 Tsr-24xMS2,37,3,1.5,tracks Welch,0.509
+attHK022 Tsr-24xMS2,37,3,1.5,tracks Mann-Whitney,0.5045
+attHK022 Tsr-24xMS2,37,3,1.5,means Welch,0.0655
+attHK022 Tsr-24xMS2,37,3,1.5,means Student,0.091
+attHK022 Tsr-24xMS2,37,3,1.5,means permutation,0.0
+attHK022 Tsr-24xMS2,37,3,1.5,weighted,0.0975
+attHK022 Tsr-24xMS2,37,3,1.5,moderated,0.267
+attHK022 Tsr-24xMS2,37,3,1.5,bootstrap of movies,0.3
+attHK022 Tsr-24xMS2,37,3,2.0,steps KS,0.732
+attHK022 Tsr-24xMS2,37,3,2.0,tracks Welch,0.6935
+attHK022 Tsr-24xMS2,37,3,2.0,tracks Mann-Whitney,0.6765
+attHK022 Tsr-24xMS2,37,3,2.0,means Welch,0.12
+attHK022 Tsr-24xMS2,37,3,2.0,means Student,0.159
+attHK022 Tsr-24xMS2,37,3,2.0,means permutation,0.0
+attHK022 Tsr-24xMS2,37,3,2.0,weighted,0.161
+attHK022 Tsr-24xMS2,37,3,2.0,moderated,0.402
+attHK022 Tsr-24xMS2,37,3,2.0,bootstrap of movies,0.4315
+attHK022 Tsr-24xMS2,37,4,1.0,steps KS,0.3985
+attHK022 Tsr-24xMS2,37,4,1.0,tracks Welch,0.355
+attHK022 Tsr-24xMS2,37,4,1.0,tracks Mann-Whitney,0.364
+attHK022 Tsr-24xMS2,37,4,1.0,means Welch,0.043
+attHK022 Tsr-24xMS2,37,4,1.0,means Student,0.053
+attHK022 Tsr-24xMS2,37,4,1.0,means permutation,0.0265
+attHK022 Tsr-24xMS2,37,4,1.0,weighted,0.057
+attHK022 Tsr-24xMS2,37,4,1.0,moderated,0.1345
+attHK022 Tsr-24xMS2,37,4,1.0,bootstrap of movies,0.149
+attHK022 Tsr-24xMS2,37,4,1.25,steps KS,0.4795
+attHK022 Tsr-24xMS2,37,4,1.25,tracks Welch,0.428
+attHK022 Tsr-24xMS2,37,4,1.25,tracks Mann-Whitney,0.44
+attHK022 Tsr-24xMS2,37,4,1.25,means Welch,0.0735
+attHK022 Tsr-24xMS2,37,4,1.25,means Student,0.0825
+attHK022 Tsr-24xMS2,37,4,1.25,means permutation,0.0395
+attHK022 Tsr-24xMS2,37,4,1.25,weighted,0.085
+attHK022 Tsr-24xMS2,37,4,1.25,moderated,0.178
+attHK022 Tsr-24xMS2,37,4,1.25,bootstrap of movies,0.199
+attHK022 Tsr-24xMS2,37,4,1.5,steps KS,0.6045
+attHK022 Tsr-24xMS2,37,4,1.5,tracks Welch,0.551
+attHK022 Tsr-24xMS2,37,4,1.5,tracks Mann-Whitney,0.552
+attHK022 Tsr-24xMS2,37,4,1.5,means Welch,0.1055
+attHK022 Tsr-24xMS2,37,4,1.5,means Student,0.124
+attHK022 Tsr-24xMS2,37,4,1.5,means permutation,0.0655
+attHK022 Tsr-24xMS2,37,4,1.5,weighted,0.128
+attHK022 Tsr-24xMS2,37,4,1.5,moderated,0.2495
+attHK022 Tsr-24xMS2,37,4,1.5,bootstrap of movies,0.264
+attHK022 Tsr-24xMS2,37,4,2.0,steps KS,0.808
+attHK022 Tsr-24xMS2,37,4,2.0,tracks Welch,0.7765
+attHK022 Tsr-24xMS2,37,4,2.0,tracks Mann-Whitney,0.7575
+attHK022 Tsr-24xMS2,37,4,2.0,means Welch,0.2165
+attHK022 Tsr-24xMS2,37,4,2.0,means Student,0.2465
+attHK022 Tsr-24xMS2,37,4,2.0,means permutation,0.1585
+attHK022 Tsr-24xMS2,37,4,2.0,weighted,0.2475
+attHK022 Tsr-24xMS2,37,4,2.0,moderated,0.4455
+attHK022 Tsr-24xMS2,37,4,2.0,bootstrap of movies,0.4595
+attHK022 Tsr-24xMS2,37,5,1.0,steps KS,0.411
+attHK022 Tsr-24xMS2,37,5,1.0,tracks Welch,0.3575
+attHK022 Tsr-24xMS2,37,5,1.0,tracks Mann-Whitney,0.3755
+attHK022 Tsr-24xMS2,37,5,1.0,means Welch,0.0505
+attHK022 Tsr-24xMS2,37,5,1.0,means Student,0.059
+attHK022 Tsr-24xMS2,37,5,1.0,means permutation,0.0495
+attHK022 Tsr-24xMS2,37,5,1.0,weighted,0.0605
+attHK022 Tsr-24xMS2,37,5,1.0,moderated,0.123
+attHK022 Tsr-24xMS2,37,5,1.0,bootstrap of movies,0.1315
+attHK022 Tsr-24xMS2,37,5,1.25,steps KS,0.4965
+attHK022 Tsr-24xMS2,37,5,1.25,tracks Welch,0.4205
+attHK022 Tsr-24xMS2,37,5,1.25,tracks Mann-Whitney,0.4305
+attHK022 Tsr-24xMS2,37,5,1.25,means Welch,0.0605
+attHK022 Tsr-24xMS2,37,5,1.25,means Student,0.073
+attHK022 Tsr-24xMS2,37,5,1.25,means permutation,0.061
+attHK022 Tsr-24xMS2,37,5,1.25,weighted,0.072
+attHK022 Tsr-24xMS2,37,5,1.25,moderated,0.1455
+attHK022 Tsr-24xMS2,37,5,1.25,bootstrap of movies,0.157
+attHK022 Tsr-24xMS2,37,5,1.5,steps KS,0.6485
+attHK022 Tsr-24xMS2,37,5,1.5,tracks Welch,0.5915
+attHK022 Tsr-24xMS2,37,5,1.5,tracks Mann-Whitney,0.584
+attHK022 Tsr-24xMS2,37,5,1.5,means Welch,0.1395
+attHK022 Tsr-24xMS2,37,5,1.5,means Student,0.146
+attHK022 Tsr-24xMS2,37,5,1.5,means permutation,0.1375
+attHK022 Tsr-24xMS2,37,5,1.5,weighted,0.149
+attHK022 Tsr-24xMS2,37,5,1.5,moderated,0.2715
+attHK022 Tsr-24xMS2,37,5,1.5,bootstrap of movies,0.285
+attHK022 Tsr-24xMS2,37,5,2.0,steps KS,0.845
+attHK022 Tsr-24xMS2,37,5,2.0,tracks Welch,0.82
+attHK022 Tsr-24xMS2,37,5,2.0,tracks Mann-Whitney,0.799
+attHK022 Tsr-24xMS2,37,5,2.0,means Welch,0.278
+attHK022 Tsr-24xMS2,37,5,2.0,means Student,0.298
+attHK022 Tsr-24xMS2,37,5,2.0,means permutation,0.285
+attHK022 Tsr-24xMS2,37,5,2.0,weighted,0.3005
+attHK022 Tsr-24xMS2,37,5,2.0,moderated,0.477
+attHK022 Tsr-24xMS2,37,5,2.0,bootstrap of movies,0.497
