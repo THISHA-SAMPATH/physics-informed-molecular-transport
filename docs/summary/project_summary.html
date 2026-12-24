@@ -1,0 +1,40 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Is the difference real? Project summary</title><style>
+@page{size:A4;margin:13mm 17mm}
+body{font:10.6pt/1.45 "Segoe UI",Arial,sans-serif;color:#1a1a1a;margin:0}
+h1{font-size:17pt;line-height:1.2;margin:0 0 3pt}h2{font-size:12.5pt;color:#1c5cab;margin:13pt 0 3pt}
+p{margin:0 0 6pt}.by{color:#555;margin-bottom:9pt}ul{margin:0 0 6pt;padding-left:15pt}li{margin-bottom:3pt}
+table{border-collapse:collapse;width:100%;margin:5pt 0 8pt}th,td{border-bottom:.6pt solid #bbb;padding:4pt 6pt;text-align:left}th{font-weight:600}
+img{display:block;width:100%;max-height:103mm;object-fit:contain;margin:5pt 0}.cap{font-size:9pt;color:#555}
+.new{break-before:page}h2.new{margin-top:0}
+</style></head><body>
+<h1>Is the difference real? Comparing how molecules move in two groups of cells</h1>
+<p class="by">Thisha Sampath, B.Tech Computer Science, VIT Chennai, India. Summary, December 2026<br>
+github.com/THISHA-SAMPATH/physics-informed-molecular-transport</p>
+<h2>The question</h2>
+<p>Single-particle tracking follows individual molecules in living cells. A typical experiment asks whether a drug or a mutation changes how a protein moves. One film of one cell can give hundreds or thousands of tracks, so the data look very large.</p>
+<p>But tracks from one cell are not independent. They share that cell's state, its temperature and its imaging conditions. If every track is counted as separate evidence, a chance difference between a few cells can look like a real effect. This problem is known in statistics. I wanted to know how large it is in real tracking data.</p>
+<h2>The test</h2>
+<p>I took public data from cells of the same kind and split the films at random into two groups, many times. There is no true difference between such groups, so a sound test should report one in about 5% of cases. The method and the pass marks were fixed before the final data were analysed, and the final test was run once.</p>
+<h2>The result</h2>
+<table><tr><th>What is counted</th><th>Human cells, one laboratory<br>(11 conditions)</th><th>Other laboratories, human cells and bacteria<br>(15 conditions)</th></tr>
+<tr><td>Every track</td><td><b>75%</b> false differences</td><td><b>43%</b> false differences</td></tr>
+<tr><td>One average per film</td><td>4%</td><td>4%</td></tr></table>
+<img src="../figures/false_differences.png" alt="False differences in 26 conditions">
+<p class="cap">Each row is one condition. "Counting cells" means one average per film. All data are public (Zenodo); their authors are not involved.</p>
+<h2 class="new">What did not work</h2>
+<ul><li>I tried to predict how many cells a laboratory needs from other laboratories' data. This failed: the variation between cells differs too much. The tool therefore plans from the user's own first films.</li>
+<li>Earlier parts of the project tried to give honest error ranges for the motion of one short track, and to warn about unusual motion. The ranges fail under strong noise and for motion outside the models, and the warning was not reliable for a single track.</li></ul>
+<h2>The tool</h2>
+<p><b>sptcompare</b> is a small, free Python program. It reads track files (CSV or TrackMate XML), compares two groups with one value per film, and writes a report in plain words. It warns about problems such as pieces of one film counted as separate films, different frame times, or too few days. It does not find or track particles in images.</p>
+<h2>Does this happen in published work?</h2>
+<p>To get a first idea, 60 recent papers that test a difference in motion were scored by fixed rules. In 10 of them (17%, 95% interval 9% to 28%) tracks or molecules were counted. In 22 the main text did not make clear what was counted. <b>This is preliminary:</b> the papers were scored by an AI reader from the main text, and no person has checked the scores yet. The practice exists, but these data do not show that it is common.</p>
+<h2>Limits</h2>
+<ul><li>The data were split at random, so effects of different days are spread over both groups. If all control cells come from one day and all treated cells from another, one average per film can also mislead.</li>
+<li>One measure of motion was used, the mean squared step. Noise in the measured positions is part of it.</li>
+<li>Some conditions come from the same laboratory and are related.</li>
+<li>That tracks in a cell are not independent was known before. The contribution is the measurement over many public data sets, and the tool. It is not a new statistical method.</li></ul>
+<h2>Questions I would like to discuss</h2>
+<ul><li>When you compare two conditions, what do you treat as one independent sample: a cell, a dish, a day?</li>
+<li>How much do results differ between days in your experiments?</li>
+<li>Would a check like this fit into your analysis, and what would it need to read?</li></ul>
+</body></html>

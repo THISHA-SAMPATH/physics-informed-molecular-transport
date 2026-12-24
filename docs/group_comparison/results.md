@@ -45,6 +45,28 @@ Whole repeats against each other: 0 of 3 pairs (proteins) and 8 of 89 pairs (9%,
 
 The upper limit of a variance is textbook statistics; that it works for this kind of data was checked here. It costs more movies than needed. Not a confirmed result, and pilots were drawn from the same movies that define the truth.
 
+## Description: crops of one movie counted as movies
+
+`examples/group_vesicles.py`, Zenodo 7905013, promised in the specification, no pass mark. Movies of one marker were split at random into two groups, so there is no true difference.
+
+| Marker | Movies | Crops | Splits | Crops counted | Movies counted |
+|---|---|---|---|---|---|
+| Rab5 | 10 | 20 | 126 | 13.5% | 5.6% |
+| Rab11 | 6 | 17 | 10 | 20% | 0% |
+
+Only Rab5 has enough movies for a usable rate, and its splits overlap, so this is an illustration and not an estimate. Five more markers have 4 movies and 3 possible splits each; they are in `results/group_vesicles_v1/summary.csv` and support no conclusion.
+
+## Practice check: classifiers and tracks of the same cell
+
+`examples/leakage_pilot.py`, practice data only, not a result. A random forest had to tell two fake groups of one condition apart (true accuracy 50%; 5 against 5 cells, 5 repeats per condition).
+
+| Data | Tracks split at random | Whole cells held out |
+|---|---|---|
+| GEM particles (4 conditions) | 55.1% (HeLa 40 nm: 63.3%; largest single run 79.6%) | 50.3% |
+| Spot-On proteins (10 conditions) | 51.2% | 50.6% |
+
+The effect is clear in one condition and small elsewhere. Keeping cells together is also known practice: a 2026 eLife study of chromatin tracks (10.7554/eLife.108797) keeps all loci of a nucleus in one fold for this reason. Not strong enough to be the main contribution.
+
 ## Checks
 
 * Separate recomputation with plain SciPy calls, another seed and the summary code of `sptcompare`: tracks 0.74 and 0.44, movies 0.038 and 0.045.

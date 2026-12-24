@@ -1,0 +1,228 @@
+order,pmcid,doi,year,journal,last_author,title
+1,PMC12677680,10.1002/advs.202505955,2025,"Advanced science (Weinheim, Baden-Wurttemberg, Germany)",Cardoso MC,Super-Resolution Compatible DNA Labeling Technique Reveals Chromatin Mobility and Organization Changes During Differentiation.
+2,PMC9521714,10.3389/fnsyn.2022.1004154,2022,Frontiers in synaptic neuroscience,Dell'Acqua ML,"Palmitoylation of A-kinase anchoring protein 79/150 modulates its nanoscale organization, trafficking, and mobility in postsynaptic spines."
+3,PMC10550241,10.1126/sciadv.adh4819,2023,Science advances,Stasevich TJ,"Live-cell imaging uncovers the relationship between histone acetylation, transcription initiation, and nucleosome mobility."
+4,PMC9084894,10.7554/elife.75233,2022,eLife,Thoumine O,MDGAs are fast-diffusing molecules that delay excitatory synapse development by altering neuroligin behavior.
+5,PMC11701368,10.1002/anie.202413117,2025,Angewandte Chemie (International ed. in English),Heilemann M,Long-Term Single-Molecule Tracking in Living Cells using Weak-Affinity Protein Labeling.
+6,PMC13342938,10.1073/pnas.2535920123,2026,Proceedings of the National Academy of Sciences of the United States of America,Barron AE,Antimicrobial peptoids pass rapidly through bacterial membranes and flocculate ribosomes and DNA: A single-cell fluorescence study.
+7,PMC11723585,10.7554/elife.92979,2025,eLife,Darzacq X,Surprising features of nuclear receptor interaction networks revealed by live-cell single-molecule imaging.
+8,PMC9947010,10.1038/s42003-023-04558-y,2023,Communications biology,Frachet P,Nanoscale imaging of CD47 informs how plasma membrane modifications shape apoptotic cell recognition.
+9,PMC11082114,10.1186/s11671-024-04029-1,2024,Discover nano,Luin S,Impact of temporal resolution in single particle tracking analysis.
+10,PMC10933366,10.1038/s41467-024-46256-1,2024,Nature communications,Meunier FA,Synapsin 2a tetramerisation selectively controls the presynaptic nanoscale organisation of reserve synaptic vesicles.
+11,PMC10052325,10.3390/ijms24065794,2023,International journal of molecular sciences,Park HS,In Vitro Tracking of Human Umbilical Vein Endothelial Cells Using Ultra-Sensitive Quantum Dot-Embedded Silica Nanoparticles.
+12,PMC12771574,10.1073/pnas.2500226122,2025,Proceedings of the National Academy of Sciences of the United States of America,Specht CG,Competition between glycine and GABA&lt;sub&gt;A&lt;/sub&gt; receptors for gephyrin controls their equilibrium populations at inhibitory synapses.
+13,PMC11381360,10.1093/nar/gkae669,2024,Nucleic acids research,Chartrand P,"CoPixie, a novel algorithm for single-particle track colocalization, enables efficient quantification of telomerase dynamics at telomeres."
+14,PMC8967222,10.1126/sciadv.abj8360,2022,Science advances,Hager GL,The glucocorticoid receptor associates with the cohesin loader NIPBL to promote long-range gene regulation.
+15,PMC13841571,10.1111/acel.70878,2026,Aging cell,Gustavsson AK,Increased Telomere Mobility in Progeria Is Restored by Isoprenylcysteine Carboxyl Methyltransferase Inhibition.
+16,PMC9300729,10.1038/s42003-022-03683-4,2022,Communications biology,Peterman EJG,A local interplay between diffusion and intraflagellar transport distributes TRPV-channel OCR-2 along C. elegans chemosensory cilia.
+17,PMC10552229,10.1186/s12915-023-01684-1,2023,BMC biology,Graumann PL,Protein secretion zones during overexpression of amylase within the Gram-positive cell wall.
+18,PMC13043812,10.1038/s44318-026-00715-1,2026,The EMBO journal,Neyrolles O,Membrane-associated effluxosomes coordinate multi-metal resistance in Mycobacterium tuberculosis.
+19,PMC13134243,10.1186/s13059-026-04042-w,2026,Genome biology,Walter NG,ER tethering and active transport govern condensate diffusion during hyperosmotic stress.
+20,PMC13774878,10.1093/nar/gkag1152,2026,Nucleic acids research,Lingner J,Live-cell imaging reveals two modes of TERRA association with telomeres and the dynamics of TERRA R-loops.
+21,PMC11588051,10.1073/pnas.2413737121,2024,Proceedings of the National Academy of Sciences of the United States of America,Alvarez de la Rosa D,The glucocorticoid receptor potentiates aldosterone-induced transcription by the mineralocorticoid receptor.
+22,PMC11043347,10.1038/s41467-024-47807-2,2024,Nature communications,Peterman EJG,IFT cargo and motors associate sequentially with IFT trains to enter cilia of C. elegans.
+23,PMC10065798,10.7554/elife.78836,2023,eLife,Garcia-Parajo MF,Actin-regulated Siglec-1 nanoclustering influences HIV-1 capture and virus-containing compartment formation in dendritic cells.
+24,PMC12937800,10.3390/biom16020221,2026,Biomolecules,Ori-McKenney KM,Molecular Motors Orchestrate Pause-and-Run Dynamics to Facilitate Intracellular Transport.
+25,PMC9865058,10.3390/ijms24021048,2023,International journal of molecular sciences,Lee CW,Opioid-Modulated Receptor Localization and Erk1/2 Phosphorylation in Cells Coexpressing μ-Opioid and Nociceptin Receptors.
+26,PMC8778169,10.3390/v14010129,2022,Viruses,Jolly C,A Conserved Tryptophan in the Envelope Cytoplasmic Tail Regulates HIV-1 Assembly and Spread.
+27,PMC10942636,10.7554/elife.89826,2024,eLife,Ewers H,"An open-source, high-resolution, automated fluorescence microscope."
+28,PMC12873607,10.1093/nar/gkag089,2026,Nucleic acids research,Cech TR,Single-molecule tracking of DNMT1 in living cells reveals its cell cycle dynamics and its redistribution upon drug treatment.
+29,PMC8975806,10.1038/s41467-022-29369-3,2022,Nature communications,Huang TT,USP1-trapping lesions as a source of DNA replication stress and genomic instability.
+30,PMC9035719,10.1016/j.isci.2022.104210,2022,iScience,Li H,Spatiotemporal three-dimensional transport dynamics of endocytic cargos and their physical regulations in cells.
+31,PMC13329991,10.1021/acs.nanolett.6c00255,2026,Nano letters,Giannone G,Using DNA Origami to Study Nanoscale Organization of Plasma Membranes.
+32,PMC12647137,10.1038/s41467-025-65529-x,2025,Nature communications,Xu K,Direct microsecond wide-field single-molecule tracking and super-resolution mapping via CCD vertical shift.
+33,PMC11643642,10.7554/elife.93518,2024,eLife,Lauga E,Fluid mechanics of luminal transport in actively contracting endoplasmic reticulum.
+34,PMC9804286,10.1111/tra.12865,2022,"Traffic (Copenhagen, Denmark)",Park HY,Dynamics of axonal β-actin mRNA in live hippocampal neurons.
+35,PMC9650044,10.1016/j.jbc.2022.102570,2022,The Journal of biological chemistry,Wohland T,The ganglioside GM1a functions as a coreceptor/attachment factor for dengue virus during infection.
+36,PMC12366550,10.1093/femsmc/xtaf010,2025,FEMS microbes,Diepold A,&lt;i&gt;In situ&lt;/i&gt; analysis of type III secretion chaperone proteins indicates a cytosolic handover of virulence effectors.
+37,PMC9981587,10.1038/s41377-023-01085-7,2023,"Light, science & applications",Bilenca A,Three-dimensional single particle tracking using 4π self-interference of temporally phase-shifted fluorescence.
+38,PMC13126253,10.1002/cphc.202500916,2026,Chemphyschem : a European journal of chemical physics and physical chemistry,Biteen JS,Characterizing the Impact of Nucleoid-Associated Proteins on HU-DNA Interactions by Live-Cell Single-Molecule Tracking.
+39,PMC13524098,10.1093/bioinformatics/btag589,2026,"Bioinformatics (Oxford, England)",Gallego O,ExoFILT: transfer learning for robust and accelerated analysis of exocytosis single-particle tracking data.
+40,PMC9769622,10.1128/msphere.00412-22,2022,mSphere,Graumann PL,ATPase Activity of Bacillus subtilis RecA Affects the Dynamic Formation of RecA Filaments at DNA Double Strand Breaks.
+41,PMC13091547,10.1016/j.isci.2026.115503,2026,iScience,Chen B,Robust single-molecule tracking of RNA abundance and dynamics via TSSOT.
+42,PMC13507399,10.1016/j.bpj.2026.05.014,2026,Biophysical journal,Bally M,Multivalency influences virus dynamics at the glycocalyx: A study of glycosaminoglycan binding in HPV16 entry.
+43,PMC12279963,10.1038/s41467-025-62051-y,2025,Nature communications,Loparo JJ,The hit-and-run of cell wall synthesis: LpoB transiently binds and activates PBP1b through a conserved allosteric switch.
+44,PMC11109982,10.1093/nar/gkae112,2024,Nucleic acids research,Morsch M,RNA-binding properties orchestrate TDP-43 homeostasis through condensate formation in vivo.
+45,PMC10683668,10.1083/jcb.202211026,2024,The Journal of cell biology,Goley ED,Integration of cell wall synthesis and chromosome segregation during cell division in Caulobacter.
+46,PMC10807028,10.1083/jcb.202310138,2024,The Journal of cell biology,Ewers H,Sub-membrane actin rings compartmentalize the plasma membrane.
+47,PMC9205779,10.1038/s41380-022-01538-2,2022,Molecular psychiatry,Brandt R,Caspase-cleaved tau is senescence-associated and induces a toxic gain of function by putting a brake on axonal transport.
+48,PMC9973331,10.1128/mbio.03185-22,2023,mBio,Simmons LA,DNA Methylation and RNA-DNA Hybrids Regulate the Single-Molecule Localization of a DNA Methyltransferase on the Bacterial Nucleoid.
+49,PMC13862829,10.1016/j.bpj.2026.07.029,2026,Biophysical journal,Johansson M,Recovering membrane interaction kinetics of single molecules from 3D tracking data.
+50,PMC12004960,10.1128/jb.00444-24,2025,Journal of bacteriology,Hensel Z,&lt;i&gt;Mycobacterium tuberculosis&lt;/i&gt; FtsB and PerM interact via a C-terminal helix in FtsB to modulate cell division.
+51,PMC11789073,10.1073/pnas.2406340121,2025,Proceedings of the National Academy of Sciences of the United States of America,Zia RN,Macromolecular interactions and geometrical confinement determine the 3D diffusion of ribosome-sized particles in live &lt;i&gt;Escherichia coli&lt;/i&gt; cells.
+52,PMC11891077,10.52601/bpr.2024.240028,2025,Biophysics reports,Fan J,Single-molecule tracking in living microbial cells.
+53,PMC11940910,10.3390/cells14060429,2025,Cells,Graumann PL,Localization and Single Molecule Dynamics of &lt;i&gt;Bacillus subtilis&lt;/i&gt; Penicillin-Binding Proteins Depend on Substrate Availability and Are Affected by Stress Conditions.
+54,PMC10123485,10.1109/tcbb.2022.3166149,2023,IEEE/ACM transactions on computational biology and bioinformatics,Edwards JS,Spatial Stochastic Model of the Pre-B Cell Receptor.
+55,PMC10930709,10.3390/cells13050377,2024,Cells,Graumann PL,<i>B. subtilis</i> Sec and Srp Systems Show Dynamic Adaptations to Different Conditions of Protein Secretion.
+56,PMC9365391,10.7554/elife.77352,2022,eLife,Ha T,ATP binding facilitates target search of SWR1 chromatin remodeler by promoting one-dimensional diffusion on DNA.
+57,PMC13722703,10.1038/s41467-026-78993-w,2026,Nature communications,Bramkamp M,Equipositioning of chromosomes in the polyploid archaeon Haloferax volcanii by HpaAB.
+58,PMC9840623,10.1038/s42003-023-04423-y,2023,Communications biology,Poolman B,Super-resolving microscopy reveals the localizations and movement dynamics of stressosome proteins in Listeria monocytogenes.
+59,PMC13466504,10.3390/ijms27156762,2026,International journal of molecular sciences,Lidke DS,IgE Occupancy and Antigen Valency Cooperate to Control FcεRI Aggregation Geometry and Signaling Efficiency.
+60,PMC11109954,10.1093/nar/gkae283,2024,Nucleic acids research,Hohlbein J,Live-cell imaging reveals the trade-off between target search flexibility and efficiency for Cas9 and Cas12a.
+61,PMC8993113,10.1126/sciadv.abm2094,2022,Science advances,Marciniak SJ,Z-α&lt;sub&gt;1&lt;/sub&gt;-antitrypsin polymers impose molecular filtration in the endoplasmic reticulum after undergoing phase transition to a solid state.
+62,PMC11787368,10.1038/s41467-025-56515-4,2025,Nature communications,Gebhardt JCM,Effective in vivo binding energy landscape illustrates kinetic stability of RBPJ-DNA binding.
+63,PMC13778669,10.1073/pnas.2615997123,2026,Proceedings of the National Academy of Sciences of the United States of America,Liu Q,IFITM1-mediated restriction of henipavirus entry is associated with ephrinB2 reorganization and confinement in membrane nanodomains.
+64,PMC12903095,10.1016/j.stemcr.2025.102787,2026,Stem cell reports,Cattoglio C,Distinct SOX9 single-molecule dynamics characterize adult differentiation and fetal-like reprogrammed states in intestinal organoids.
+65,PMC12468929,10.3390/cells14181420,2025,Cells,Waidner B,Localization and Dynamics of the Cell Shape-Determining Csd2 Protein Complex in &lt;i&gt;H. pylori&lt;/i&gt;.
+66,PMC12752493,10.1242/jcs.264190,2025,Journal of cell science,Mohan N,Suppressing microtubule detyrosination augments adeno-associated virus 2 endosomal escape and gene delivery.
+67,PMC9090491,10.1098/rsob.210383,2022,Open biology,Knöll B,Single-molecule tracking (SMT) and localization of SRF and MRTF transcription factors during neuronal stimulation and differentiation.
+68,PMC13683415,10.1038/s41467-026-77894-2,2026,Nature communications,Devreotes PN,PIP5K-Ras bistability triggers plasma membrane symmetry breaking to define cellular polarity and regulate migration.
+69,PMC12808733,10.1038/s41467-025-67273-8,2025,Nature communications,Wang L,A bright and regenerative array tag with fluorogenic ligands for long-term live-cell nanoscopy and single-molecule tracking.
+70,PMC9617199,10.1016/j.xpro.2022.101790,2022,STAR protocols,Li H,Quantifying transport dynamics with three-dimensional single-particle tracking in adherent cells.
+71,PMC11053090,10.1038/s41467-024-47885-2,2024,Nature communications,Spruijt E,Probing the surface charge of condensates using microelectrophoresis.
+72,PMC12297416,10.1038/s41467-025-62207-w,2025,Nature communications,Johansson M,A complex between IF2 and NusA suggests early coupling of transcription-translation.
+73,PMC12618476,10.1038/s42003-025-09060-1,2025,Communications biology,Reina F,Parameter optimization for MINFLUX microscopy enabled single particle tracking.
+74,PMC10639085,10.1093/nar/gkad803,2023,Nucleic acids research,Houtsmuller AB,Compartmentalization of androgen receptors at endogenous genes in living cells.
+75,PMC12452917,10.1073/pnas.2500686122,2025,Proceedings of the National Academy of Sciences of the United States of America,Meijer EW,Reciprocity in dynamics of supramolecular biosystems for the clustering of ligands and receptors.
+76,PMC10998588,10.1073/pnas.2317492121,2024,Proceedings of the National Academy of Sciences of the United States of America,Liu B,DNA nanomachines reveal an adaptive energy mode in confinement-induced amoeboid migration powered by polarized mitochondrial distribution.
+77,PMC12008175,10.26508/lsa.202503290,2025,Life science alliance,Mehta G,Single-molecule tracking reveals the dynamic turnover of Ipl1 at the kinetochores in &lt;i&gt;Saccharomyces cerevisiae&lt;/i&gt;.
+78,PMC10933604,10.1002/advs.202306272,2024,"Advanced science (Weinheim, Baden-Wurttemberg, Germany)",Brutscher B,Structural Heterogeneity in a Phototransformable Fluorescent Protein Impacts its Photochemical Properties.
+79,PMC11326776,10.7554/elife.80622,2024,eLife,O'Shea EK,Plasticity-induced actin polymerization in the dendritic shaft regulates intracellular AMPA receptor trafficking.
+80,PMC10604098,10.1021/acsnano.3c05285,2023,ACS nano,Knowles HS,Simultaneous Nanorheometry and Nanothermometry Using Intracellular Diamond Quantum Sensors.
+81,PMC11111833,10.1016/j.isci.2024.109927,2024,iScience,Cai D,YAP condensates are highly organized hubs.
+82,PMC12781625,10.1002/smll.202506260,2026,"Small (Weinheim an der Bergstrasse, Germany)",Ye Y,Stress-Induced Reorganization of Proteasomes Through Diffusion and Cytoskeleton-Dependent Mechanisms.
+83,PMC9463655,10.1016/j.bpj.2022.07.008,2022,Biophysical journal,Hsieh CL,Heterogeneous nanoscopic lipid diffusion in the live cell membrane and its dependency on cholesterol.
+84,PMC10356854,10.1038/s41467-023-40065-8,2023,Nature communications,Ganzinger KA,Dual-color DNA-PAINT single-particle tracking enables extended studies of membrane protein interactions.
+85,PMC12956890,10.1073/pnas.2514438123,2026,Proceedings of the National Academy of Sciences of the United States of America,Fan C,Reactive oxygen species-resistant ultrastable super-resolution DNA framework dots.
+86,PMC8833937,10.3390/cells11030351,2022,Cells,Posse de Chaves E,In-Cell Labeling Coupled to Direct Analysis of Extracellular Vesicles in the Conditioned Medium to Study Extracellular Vesicles Secretion with Minimum Sample Processing and Particle Loss.
+87,PMC10867268,10.3389/fcell.2024.1334861,2024,Frontiers in cell and developmental biology,Tamkun MM,GLT-1a glutamate transporter nanocluster localization is associated with astrocytic actin and neuronal Kv2 clusters at sites of neuron-astrocyte contact.
+88,PMC13004893,10.1038/s41467-026-69067-y,2026,Nature communications,Avezov E,FidlTrack: high-fidelity structure-aware single particle tracking resolves intracellular molecular motion in organelles sensing APP processing.
+89,PMC10170156,10.1038/s41467-023-38390-z,2023,Nature communications,Antonescu CN,Confinement of unliganded EGFR by tetraspanin nanodomains gates EGFR ligand binding and signaling.
+90,PMC12279969,10.1038/s41467-025-61953-1,2025,Nature communications,Habuchi S,Long axial range 3D single-particle tracking using birefringent substrates.
+91,PMC10587482,10.26508/lsa.202302406,2024,Life science alliance,Royle SJ,Passive diffusion accounts for the majority of intracellular nanovesicle transport.
+92,PMC10652783,10.3389/fmicb.2023.1256711,2023,Frontiers in microbiology,Fan J,Single-molecule tracking of PprI in <i>D. radiodurans</i> without interference of autoblinking.
+93,PMC10450203,10.1093/nar/gkad511,2023,Nucleic acids research,Kapanidis AN,RNA polymerase redistribution supports growth in E. coli strains with a minimal number of rRNA operons.
+94,PMC10603817,10.1021/jacs.3c05273,2023,Journal of the American Chemical Society,Lavis LD,Optimized Red-Absorbing Dyes for Imaging and Sensing.
+95,PMC10359612,10.1093/nar/gkad471,2023,Nucleic acids research,Takahashi H,Single-molecule characterization of target search dynamics of DNA-binding proteins in DNA-condensed droplets.
+96,PMC12714785,10.1038/s42003-025-09145-x,2025,Communications biology,Fei J,Structural dependence of ProQ-mRNA interactions in live bacterial cells.
+97,PMC9217129,10.7554/elife.74342,2022,eLife,Walter P,Endoplasmic reticulum stress activates human IRE1α through reversible assembly of inactive dimers into small oligomers.
+98,PMC12103576,10.1038/s41467-025-60096-7,2025,Nature communications,Schulte G,WNT-induced association of Frizzled and LRP6 is not sufficient for the initiation of WNT/β-catenin signaling.
+99,PMC11903300,10.1038/s41592-025-02594-6,2025,Nature methods,Anderson DJ,"Oblique line scan illumination enables expansive, accurate and sensitive single-protein measurements in solution and in living cells."
+100,PMC7618293,10.1016/j.molcel.2024.01.025,2024,Molecular cell,Kapanidis AN,"Single-molecule tracking reveals the functional allocation, in vivo interactions, and spatial organization of universal transcription factor NusG."
+101,PMC11066300,10.3389/fpls.2024.1358935,2024,Frontiers in plant science,Zur Oven-Krockhaus S,OneFlowTraX: a user-friendly software for super-resolution analysis of single-molecule dynamics and nanoscale organization.
+102,PMC9569377,10.1038/s41467-022-33704-z,2022,Nature communications,Gebhardt JCM,Single-molecule tracking of Nodal and Lefty in live zebrafish embryos supports hindered diffusion model.
+103,PMC13224169,10.1021/acs.jmedchem.5c03692,2026,Journal of medicinal chemistry,Beck HP,Rapid Optimization Enabled by Single-Molecule Tracking: Discovery of a Potent RUVBL1/2 Inhibitor to Evaluate the Targeting of MYC-Driven Cancers.
+104,PMC13571939,10.1016/j.isci.2026.117435,2026,iScience,Lagache T,Characterizing cellular receptor dynamics in live fluorescence imaging using stochastic modeling and machine learning.
+105,PMC10529229,10.1016/j.celrep.2023.112748,2023,Cell reports,Zaret KS,Different chromatin-scanning modes lead to targeting of compacted chromatin by pioneer factors FOXA1 and SOX2.
+106,PMC13181292,10.1016/j.bvth.2026.100160,2026,"Blood vessels, thrombosis & hemostasis",Watson SP,Receptor homodimerization significantly prolongs the lifetime of ligand-induced cross-linking of CLEC-2 but not GPVI.
+107,PMC9485239,10.1038/s41467-022-32939-0,2022,Nature communications,Danzer KM,Stress induced TDP-43 mobility loss independent of stress granules.
+108,PMC8841788,10.3389/fmolb.2021.785160,2021,Frontiers in molecular biosciences,Zhang H,CRISPR Cas13-Based Tools to Track and Manipulate Endogenous Telomeric Repeat-Containing RNAs in Live Cells.
+109,PMC12267110,10.1002/pro.70234,2025,Protein science : a publication of the Protein Society,Adam V,Decoding mEos4b day-long maturation and engineering fast-maturing variants.
+110,PMC11789069,10.1073/pnas.2420428122,2025,Proceedings of the National Academy of Sciences of the United States of America,Harel E,Nanoscopic acoustic vibrational dynamics of a single virus captured by ultrafast spectroscopy.
+111,PMC13664308,10.3390/cells15191773,2026,Cells,Zhang Z,Localization and Trafficking Behavior of SPPL2A During Mouse Spermiogenesis.
+112,PMC9429925,10.1128/msphere.00235-22,2022,mSphere,Unden G,Tight Complex Formation of the Fumarate Sensing DcuS-DcuR Two-Component System at the Membrane and Target Promoter Search by Free DcuR Diffusion.
+113,PMC13557059,10.1126/sciadv.aef4578,2026,Science advances,Li P,Mechanistic trade-offs between local and long-range signaling activity in natural and synthetic morphogens.
+114,PMC12824565,10.1002/smll.202507115,2026,"Small (Weinheim an der Bergstrasse, Germany)",Heilemann M,Single-Molecule FRET-Tracking of InlB-Activated MET Receptors in Living Cells.
+115,PMC10933773,10.1016/j.celrep.2023.112721,2023,Cell reports,Cohn MA,Phosphorylation by ATR triggers FANCD2 chromatin loading and activates the Fanconi anemia pathway.
+116,PMC13147458,10.1093/femsml/uqag014,2026,microLife,Endesfelder U,A novel expression system for imaging single-molecule fluorescence in &lt;i&gt;Haloferax volcanii&lt;/i&gt; WR806 enables visualization of altered Cas1 dynamics during UV-induced DNA damage response.
+117,PMC12511625,10.1038/s41467-025-64044-3,2025,Nature communications,Jakimowicz D,SMC modulates ParB engagement in segregation complexes in streptomyces.
+118,PMC13517206,10.3390/v18080819,2026,Viruses,Melikyan GB,Real-Time Imaging of HIV-1 Protease Activation and Substrate Cleavage in Single Virions Assembling on the Plasma Membrane.
+119,PMC11414132,10.1186/s13567-024-01374-y,2024,Veterinary research,Nauwynck H,Porcine ex-vivo intestinal mucus has age-dependent blocking activity against transmissible gastroenteritis virus.
+120,PMC9499511,10.1073/pnas.2204038119,2022,Proceedings of the National Academy of Sciences of the United States of America,Johansson M,Spatiotemporal kinetics of the SRP pathway in live <i>E. coli</i> cells.
+121,PMC12457985,10.1111/tra.70019,2025,"Traffic (Copenhagen, Denmark)",Cardarelli F,Spatiotemporal Analysis of Glucagon Secretory Granule Dynamics.
+122,PMC10602879,10.1093/nar/gkad742,2023,Nucleic acids research,Cusanelli E,TERRA expression is regulated by the telomere-binding proteins POT-1 and POT-2 in Caenorhabditis elegans.
+123,PMC12508699,10.1002/smll.202502496,2025,"Small (Weinheim an der Bergstrasse, Germany)",Patiño Padial T,Real-Time Monitoring of DNA Origami-Cell Interactions via Single Particle Tracking.
+124,PMC11472046,10.1093/nar/gkae692,2024,Nucleic acids research,Ragunathan K,Tracking live-cell single-molecule dynamics enables measurements of heterochromatin-associated protein-protein interactions.
+125,PMC11266502,10.1038/s41467-024-50512-9,2024,Nature communications,Vicidomini G,4D Single-particle tracking with asynchronous read-out single-photon avalanche diode array detector.
+126,PMC11526431,10.1021/acsnano.4c07186,2024,ACS nano,Dimova R,Extracellular Vesicle Mobility in Collagen I Hydrogels Is Influenced by Matrix-Binding Integrins.
+127,PMC11178856,10.1038/s41598-024-64180-8,2024,Scientific reports,Wüstner D,Ratiometric fluorescence nanoscopy and lifetime imaging of novel Nile Red analogs for analysis of membrane packing in living cells.
+128,PMC13246001,10.7554/elife.101517,2026,eLife,Bramkamp M,Membrane binding controls the ATPase cycle and localization of MinD in &lt;i&gt;Bacillus subtilis&lt;/i&gt;.
+129,PMC12631817,10.1002/advs.202510624,2025,"Advanced science (Weinheim, Baden-Wurttemberg, Germany)",Liu Q,Enhanced Single-Particle Upconversion Imaging via Energy Migration Boosting.
+130,PMC11666246,10.7554/elife.97465,2024,eLife,Jacobs-Wagner C,Genome concentration limits cell growth and modulates proteome composition in &lt;i&gt;Escherichia coli&lt;/i&gt;.
+131,PMC9676207,10.1016/j.xpro.2022.101857,2022,STAR protocols,Dickinson DJ,Non-invasive chimeric HaloTag labeling to study clustering and diffusion of membrane proteins.
+132,PMC11192074,10.1126/sciadv.ado4722,2024,Science advances,MacKinnon R,Freestanding bilayer microscope for single-molecule imaging of membrane proteins.
+133,PMC11301680,10.1021/acs.jpcb.4c01454,2024,The journal of physical chemistry. B,Uphoff S,Robust Quantification of Live-Cell Single-Molecule Tracking Data for Fluorophores with Different Photophysical Properties.
+134,PMC12644816,10.1038/s42003-025-09054-z,2025,Communications biology,Bezard E,Alzheimer's Tau seeds-induced pathology enhances hippocampal extracellular diffusion.
+135,PMC12895227,10.1002/smll.202509162,2026,"Small (Weinheim an der Bergstrasse, Germany)",Lee SF,Volumetric Single-Molecule Tracking Inside Subcellular Structures.
+136,PMC10204057,10.1021/acschembio.2c00203,2023,ACS chemical biology,Fierz B,Multivalent Peptide Ligands To Probe the Chromocenter Microenvironment in Living Cells.
+137,PMC11166301,10.1371/journal.pone.0304172,2024,PloS one,Stefania M,Alternative method to visualize receptor dynamics in cell membranes.
+138,PMC11369179,10.1038/s41467-024-52040-y,2024,Nature communications,Zhao ZW,Single-molecule imaging of SWI/SNF chromatin remodelers reveals bromodomain-mediated and cancer-mutants-specific landscape of multi-modal DNA-binding dynamics.
+139,PMC12241495,10.1038/s41467-025-61489-4,2025,Nature communications,Barrantes FJ,Concurrent diffusion of nicotinic acetylcholine receptors and fluorescent cholesterol disclosed by two-colour sub-millisecond MINFLUX-based single-molecule tracking.
+140,PMC13874429,10.1038/s41467-026-78828-8,2026,Nature communications,Bryant Z,Engineering filamentous myosins for optical control of contractility.
+141,PMC9451534,10.7554/elife.70169,2022,eLife,Darzacq X,Recovering mixtures of fast-diffusing states from short single-particle trajectories.
+142,PMC11657042,10.1002/smll.202405524,2024,"Small (Weinheim an der Bergstrasse, Germany)",Kost J,Elucidating siRNA Cellular Delivery Mechanism Mediated by Quaternized Starch Nanoparticles.
+143,PMC8942980,10.26508/lsa.202101045,2022,Life science alliance,Saitoh N,Ribosomal protein L5 facilitates rDNA-bundled condensate and nucleolar assembly.
+144,PMC10008558,10.1038/s41467-023-36879-1,2023,Nature communications,Elf J,Real-time single-molecule 3D tracking in E. coli based on cross-entropy minimization.
+145,PMC8813935,10.1038/s41467-022-28219-6,2022,Nature communications,Gaus K,Direct-laser writing for subnanometer focusing and single-molecule imaging.
+146,PMC9630388,10.1038/s41467-022-34052-8,2022,Nature communications,Singer RH,Cap-dependent translation initiation monitored in living cells.
+147,PMC10165553,10.1093/function/zqad018,2023,"Function (Oxford, England)",Lykotrafitis G,Differential Control of Small-conductance Calcium-activated Potassium Channel Diffusion by Actin in Different Neuronal Subcompartments.
+148,PMC9173760,10.1073/pnas.2119483119,2022,Proceedings of the National Academy of Sciences of the United States of America,Mellado M,Altered CXCR4 dynamics at the cell membrane impairs directed cell migration in WHIM syndrome patients.
+149,PMC11618457,10.1038/s41467-024-55017-z,2024,Nature communications,Chen P,A 'through-DNA' mechanism for co-regulation of metal uptake and efflux.
+150,PMC11725819,10.1073/pnas.2409536121,2025,Proceedings of the National Academy of Sciences of the United States of America,Johansson M,Dynamic binding of the bacterial chaperone Trigger factor to translating ribosomes in &lt;i&gt;Escherichia coli&lt;/i&gt;.
+151,PMC10995426,10.1016/j.bpj.2024.02.030,2024,Biophysical journal,Arita M,TRPV4-dependent Ca&lt;sup&gt;2+&lt;/sup&gt; influx determines cholesterol dynamics at the plasma membrane.
+152,PMC11462474,10.1039/d4na00576g,2024,Nanoscale advances,Matsuda Y,Diffusion of individual nanoparticles in cylindrical diatom frustule.
+153,PMC10575952,10.1038/s41467-023-42133-5,2023,Nature communications,Mazza D,Chromatin organization drives the search mechanism of nuclear factors.
+154,PMC11090110,10.1021/acs.jpcb.4c01035,2024,The journal of physical chemistry. B,Gradinaru CC,Diffusion and Oligomerization States of the Muscarinic M&lt;sub&gt;1&lt;/sub&gt; Receptor in Live Cells─The Impact of Ligands and Membrane Disruptors.
+155,PMC13061604,10.1038/s41586-025-10073-3,2026,Nature,Hartl FU,Single-molecule dynamics of the TRiC chaperonin system in vivo.
+156,PMC9006885,10.1128/jvi.01846-21,2022,Journal of virology,Zhang XE,Tracking the Replication-Competent Zika Virus with Tetracysteine-Tagged Capsid Protein in Living Cells.
+157,PMC9171617,10.1073/pnas.2119964119,2022,Proceedings of the National Academy of Sciences of the United States of America,El-Naggar MY,Single molecule tracking of bacterial cell surface cytochromes reveals dynamics that impact long-distance electron transport.
+158,PMC8807474,10.3389/fchem.2021.779940,2021,Frontiers in chemistry,Fang X,Single-Molecule Fluorescence Imaging Reveals GABAB Receptor Aggregation State Changes.
+159,PMC9525312,10.1038/s41467-022-33404-8,2022,Nature communications,Xiao J,FtsN maintains active septal cell wall synthesis by forming a processive complex with the septum-specific peptidoglycan synthases in E. coli.
+160,PMC9997658,10.1083/jcb.202208059,2023,The Journal of cell biology,van Teeffelen S,ExTrack characterizes transition kinetics and diffusion in noisy single-particle tracks.
+161,PMC12552444,10.1038/s41467-025-64180-w,2025,Nature communications,Liu Q,Sub-10 nm upconversion nanocrystals for long-term single-particle tracking.
+162,PMC9265154,10.1091/mbc.e21-10-0496,2022,Molecular biology of the cell,Lötsch J,Receptor tyrosine kinase MET ligand-interaction classified via machine learning from single-particle tracking data.
+163,PMC10643137,10.1038/s41594-023-01095-4,2023,Nature structural & molecular biology,Laue ED,Live-cell three-dimensional single-molecule tracking reveals modulation of enhancer dynamics by NuRD.
+164,PMC10148118,10.1016/j.isci.2023.106611,2023,iScience,Calamai M,APP and Bace1: Differential effect of cholesterol enrichment on processing and plasma membrane mobility.
+165,PMC11264270,10.1021/acs.jpcb.4c01816,2024,The journal of physical chemistry. B,Lee NK,Analysis of Fluorescent Proteins for Observing Single Gene Locus in a Live and Fixed &lt;i&gt;Escherichia coli&lt;/i&gt; Cell.
+166,PMC9315926,10.3389/fimmu.2022.925559,2022,Frontiers in immunology,Mellado M,Sphingomyelin Depletion Inhibits CXCR4 Dynamics and CXCL12-Mediated Directed Cell Migration in Human T Cells.
+167,PMC10891538,10.3390/polym16040524,2024,Polymers,Meng X,A Novel Fractional Brownian Dynamics Method for Simulating the Dynamics of Confined Bottle-Brush Polymers in Viscoelastic Solution.
+168,PMC10330213,10.1038/s41598-023-37997-y,2023,Scientific reports,Reichner J,Mechanosensitive traction force generation is regulated by the neutrophil activation state.
+169,PMC9680808,10.1016/j.bpr.2022.100064,2022,Biophysical reports,Cairo CW,NEU1 and NEU3 enzymes alter CD22 organization on B cells.
+170,PMC13159131,10.1002/advs.202517876,2026,"Advanced science (Weinheim, Baden-Wurttemberg, Germany)",Tan W,Spatiotemporal Organization of PTK7 Diffusion on Cell Surface Facilitates Tumor Invasion and Migration.
+171,PMC11258360,10.1038/s41467-024-50178-3,2024,Nature communications,Basham S,WRN inhibition leads to its chromatin-associated degradation via the PIAS4-RNF4-p97/VCP axis.
+172,PMC11347133,10.1093/nar/gkae588,2024,Nucleic acids research,Okabe K,Nanoscale dynamics and localization of single endogenous mRNAs in stress granules.
+173,PMC11352351,10.3390/cells13161381,2024,Cells,Graumann PL,Visual Evidence for the Recruitment of Four Enzymes with RNase Activity to the &lt;i&gt;Bacillus subtilis&lt;/i&gt; Replication Forks.
+174,PMC11469961,10.1038/s41556-024-01493-w,2024,Nature cell biology,Klose RJ,The Polycomb system sustains promoters in a deep OFF state by limiting pre-initiation complex formation to counteract transcription.
+175,PMC12979246,10.1016/j.celrep.2024.114971,2024,Cell reports,Cohn MA,PP2A licenses the FANCD2/FANCI complex for chromosome loading.
+176,PMC9302598,10.3389/fcell.2022.822026,2022,Frontiers in cell and developmental biology,Jeong C,Effects of Transcription-Dependent Physical Perturbations on the Chromosome Dynamics in Living Cells.
+177,PMC12532918,10.1186/s12964-025-02392-9,2025,Cell communication and signaling : CCS,Mellado M,Cholesterol oxidase treatment impairs CXCR4-mediated T cell migration.
+178,PMC10570291,10.1038/s42003-023-05380-2,2023,Communications biology,Chung I,MAxSIM: multi-angle-crossing structured illumination microscopy with height-controlled mirror for 3D topological mapping of live cells.
+179,PMC10831896,10.1016/j.isci.2024.108811,2024,iScience,Okabe K,Direct observation of cytoskeleton-dependent trafficking of miRNA visualized by the introduction of pre-miRNA.
+180,PMC12996632,10.1038/s41467-026-69232-3,2026,Nature communications,Baranello L,MYC modulates TOP2A diffusion to promote substrate detection and activity.
+181,PMC9412521,10.3390/v14081836,2022,Viruses,Bally M,Cellular Chondroitin Sulfate and the Mucin-like Domain of Viral Glycoprotein C Promote Diffusion of Herpes Simplex Virus 1 While Heparan Sulfate Restricts Mobility.
+182,PMC11366074,10.1515/nanoph-2024-0152,2024,"Nanophotonics (Berlin, Germany)",Han KY,Highly sensitive volumetric single-molecule imaging.
+183,PMC13507343,10.1038/s41467-026-75876-y,2026,Nature communications,Fang N,In situ mapping of late-stage biomechanical coordination during clathrin-mediated endocytosis.
+184,PMC9582627,10.1091/mbc.e21-12-0603,2022,Molecular biology of the cell,Lidke DS,Docking of Syk to FcεRI is enhanced by Lyn but limited in duration by SHIP1.
+185,PMC12820997,10.1016/j.bpj.2025.01.010,2025,Biophysical journal,Pathak MM,Single-particle tracking reveals heterogeneous PIEZO1 diffusion.
+186,PMC12603982,10.1002/anie.202515180,2025,Angewandte Chemie (International ed. in English),Muttenthaler M,Fluorescent Peptide Tracers for Simultaneous Oxytocin Receptor Activation and Visualization.
+187,PMC10954219,10.1126/sciadv.ade1122,2023,Science advances,Hager GL,Dynamic switching of transcriptional regulators between two distinct low-mobility chromatin states.
+188,PMC12006300,10.1038/s41467-025-58538-3,2025,Nature communications,Hirabayashi Y,Mitochondrial complexity is regulated at ER-mitochondria contact sites via PDZD8-FKBP8 tethering.
+189,PMC12042775,10.1083/jcb.202404064,2025,The Journal of cell biology,Suzuki KGN,Extracellular vesicles adhere to cells primarily by interactions of integrins and GM1 with laminin.
+190,PMC12788797,10.7554/elife.105776,2026,eLife,Staller MV,Short activation domains control chromatin association of transcription factors.
+191,PMC9320997,10.3390/membranes12070650,2022,Membranes,MacGillavry HD,Precise Detection and Visualization of Nanoscale Temporal Confinement in Single-Molecule Tracking Analysis.
+192,PMC11486946,10.1038/s41467-024-53432-w,2024,Nature communications,Ueda M,Single molecule tracking based drug screening.
+193,PMC13625701,10.1021/cbmi.5c00261,2026,Chemical & biomedical imaging,Solís-Fernandez G,Quantitative Analysis of Cytoplasmic Viscosity in Colorectal Cancer Cells by Differential Dynamic Microscopy of Genetically Encoded Nanoparticles.
+194,PMC8986856,10.1038/s41467-022-29515-x,2022,Nature communications,Johansson M,Direct measurements of mRNA translation kinetics in living cells.
+195,PMC13528178,10.1002/advs.77533,2026,"Advanced science (Weinheim, Baden-Wurttemberg, Germany)",Zhang H,Single-Molecule Imaging of Endogenous RNA Using a Miniaturized and Circularly Permuted CRISPR-Cas13 Degron-Masking System CDegSR.
+196,PMC11717362,10.7554/elife.93183,2025,eLife,Beck HP,A high-throughput platform for single-molecule tracking identifies drug interaction and cellular mechanisms.
+197,PMC11194512,10.1073/pnas.2312415121,2024,Proceedings of the National Academy of Sciences of the United States of America,Li J,Myosin XI-mediated BIK1 recruitment to nanodomains facilitates FLS2-BIK1 complex formation during innate immunity in &lt;i&gt;Arabidopsis&lt;/i&gt;.
+198,PMC11268362,10.1146/annurev-biophys-111622-091212,2023,Annual review of biophysics,Lakadamyali M,Quantitative Single-Molecule Localization Microscopy.
+199,PMC13167113,10.7554/elife.110354,2026,eLife,Mellado M,HIV-1 envelope glycoprotein modulates CXCR4 clustering and dynamics on the T cell membrane.
+200,PMC9635276,10.1091/mbc.e21-10-0484,2022,Molecular biology of the cell,MacGillavry HD,Subsynaptic mobility of presynaptic mGluR types is differentially regulated by intra- and extracellular interactions.
+201,PMC10864186,10.1038/s41592-023-02138-w,2024,Nature methods,Laine RF,Content-aware frame interpolation (CAFI): deep learning-based temporal super-resolution for fast bioimaging.
+202,PMC9083120,10.3389/fnsyn.2022.835427,2022,Frontiers in synaptic neuroscience,Thoumine O,High-Resolution Fluorescence Imaging Combined With Computer Simulations to Quantitate Surface Dynamics and Nanoscale Organization of Neuroligin-1 at Synapses.
+203,PMC9048828,10.3389/fmicb.2022.856820,2022,Frontiers in microbiology,Graumann PL,The Acetyltransferase RibT From <i>Bacillus subtilis</i> Affects <i>in vivo</i> Dynamics of the Multimeric Heavy Riboflavin Synthase Complex.
+204,PMC12373839,10.1038/s41467-025-62751-5,2025,Nature communications,Lu Y,Episodic transport of protein aggregates achieves a positive size selectivity in aggresome formation.
+205,PMC9732415,10.1016/j.xpro.2022.101900,2022,STAR protocols,Mehta G,Single-molecule tracking for studying protein dynamics and target-search mechanism in live cells of S. cerevisiae.
+206,PMC9546905,10.1038/s41467-022-33660-8,2022,Nature communications,Liu Q,Enhancement of single upconversion nanoparticle imaging by topologically segregated core-shell structure with inward energy migration.
+207,PMC13625699,10.1021/cbmi.5c00293,2026,Chemical & biomedical imaging,Welsher KD,Mapping Nanoscale Forces and Potentials in Live Cells with Microsecond 3D Single-Particle Tracking.
+208,PMC11785820,10.1038/s41589-024-01694-2,2025,Nature chemical biology,Chu S,Nanometer-resolution tracking of single cargo reveals dynein motor mechanisms.
+209,PMC10433129,10.1016/j.isci.2023.107445,2023,iScience,Yang W,Dynamics of nuclear export of pre-ribosomal subunits revealed by high-speed single-molecule microscopy in live cells.
+210,PMC11474097,10.1073/pnas.2407647121,2024,Proceedings of the National Academy of Sciences of the United States of America,Chen P,Memory effects of transcription regulator-DNA interactions in bacteria.
+211,PMC11097139,10.1039/d4nr00330f,2024,Nanoscale,Varela JA,Single-molecule imaging of aquaporin-4 array dynamics in astrocytes.
+212,PMC8945944,10.3390/cells11060933,2022,Cells,Graumann PL,Y-Complex Proteins Show RNA-Dependent Binding Events at the Cell Membrane and Distinct Single-Molecule Dynamics.
+213,PMC9982592,10.1002/advs.202205566,2023,"Advanced science (Weinheim, Baden-Wurttemberg, Germany)",Chen G,Real-Time Dissection of the Transportation and miRNA-Release Dynamics of Small Extracellular Vesicles.
+214,PMC9640593,10.1038/s41467-022-34305-6,2022,Nature communications,Metzler R,Bayesian deep learning for error estimation in the analysis of anomalous diffusion.
+215,PMC9139458,10.3390/cells11101615,2022,Cells,Greinacher A,Cytoskeleton Dependent Mobility Dynamics of FcγRIIA Facilitates Platelet Haptotaxis and Capture of Opsonized Bacteria.
+216,PMC12757076,10.1126/sciadv.aeb0821,2026,Science advances,Sgourakis NG,HLA-Shuttle: A system for enhancing antigen presentation in immunologically cold tumors.
+217,PMC11441509,10.1073/pnas.2406680121,2024,Proceedings of the National Academy of Sciences of the United States of America,Groves JT,Differential roles of kinetic on- and off-rates in T-cell receptor signal integration revealed with a modified Fab'-DNA ligand.
+218,PMC10235983,10.1073/pnas.2220033120,2023,Proceedings of the National Academy of Sciences of the United States of America,Shepherd DP,Decoding the hydrodynamic properties of microscale helical propellers from Brownian fluctuations.
+219,PMC8872289,10.3390/genes13020278,2022,Genes,Bramkamp M,Subcellular Dynamics of a Conserved Bacterial Polar Scaffold Protein.
+220,PMC9810740,10.1038/s41467-022-35708-1,2023,Nature communications,Calebiro D,Filamin A organizes γ‑aminobutyric acid type B receptors at the plasma membrane.
+221,PMC10480184,10.1038/s41598-023-38668-8,2023,Scientific reports,Héliot L,Combined SPT and FCS methods reveal a mechanism of RNAP II oversampling in cell nuclei.
+222,PMC9769973,10.1128/spectrum.01744-22,2022,Microbiology spectrum,Gahlmann A,Distinct Cytosolic Complexes Containing the Type III Secretion System ATPase Resolved by Three-Dimensional Single-Molecule Tracking in Live Yersinia enterocolitica.
+223,PMC13086865,10.1038/s41467-026-72034-2,2026,Nature communications,Wiesmüller L,Discovery of an Endonuclease G-inhibitory Ku80-peptide protecting against leukemogenic rearrangements at the MLL breakpoint cluster.
+224,PMC9681212,10.7554/elife.75064,2022,eLife,Darzacq X,Mechanisms governing target search and binding dynamics of hypoxia-inducible factors.
+225,PMC12402101,10.1038/s41467-025-63108-8,2025,Nature communications,Leake MC,SlimVar for rapid in vivo single-molecule tracking of chromatin regulators in plants.
+226,PMC10593750,10.1038/s41467-023-42372-6,2023,Nature communications,Milovanovic D,Synapsin condensation controls synaptic vesicle sequestering and dynamics.
+227,PMC12032283,10.1038/s41467-025-58834-y,2025,Nature communications,Reuther P,The bat influenza A virus subtype H18N11 induces nanoscale MHCII clustering upon host cell attachment.

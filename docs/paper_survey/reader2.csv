@@ -1,0 +1,139 @@
+pmcid,use,why,cat,tracks,cells,repeats,test,where,note
+PMC12677680,yes,,N,not found,stated,stated,,MSD figures,only SD given
+PMC9521714,yes,,N,stated,stated,not found,,tracking figure,no test shown
+PMC10550241,no,groups are within the same cells,,,,,,,
+PMC9084894,yes,,B,stated,stated,stated,Kruskal-Wallis,Fig. 3H,median D averaged per cell; numbers: >10 neurons
+PMC11701368,yes,,E,not found,stated,not found,not named; P<0.001,Fig. 3B,"test drawn on the distribution of molecules, only cells given as N; numbers: 120 cells; tracks not seen"
+PMC13342938,yes,,N,stated,stated,stated,,D_app figure,only SD given
+PMC11723585,yes,,D,stated,stated,stated,bootstrap,Fig. 2C,bootstrap over cells
+PMC9947010,yes,,B,stated,stated,stated,see figure,Fig. 3c,each dot is one cell; numbers: 45 cells in one group
+PMC11082114,no,method or simulation only,,,,,,,
+PMC10933366,yes,,B,stated,stated,stated,see figure,Fig. 3,value per presynapse or axon region
+PMC10052325,no,no comparison of motion between groups,,,,,,,
+PMC12771574,yes,,B,not found,stated,stated,Mann-Whitney,Fig. 3,"numbers: 34 movies, 3 experiments"
+PMC11381360,yes,,E,stated,stated,stated,not named,Fig. 3D,"called not significant; supplement not read; a later figure tests pooled tracks (log-rank); numbers: 58-65 cells, 3-4 replicates"
+PMC8967222,yes,,A,not found,stated,stated,Kolmogorov-Smirnov,Fig. 7E,test on the dwell time distribution
+PMC13841571,yes,,B,stated,stated,stated,see figure,Fig. 2f,"mean per cell; numbers: 12 and 15 cells, 3 replicates"
+PMC9300729,no,no comparison of motion between groups,,,,,,,
+PMC10552229,yes,,N,not found,stated,stated,,SMTracker figure,percentages only
+PMC13043812,no,no comparison of motion between groups,,,,,,,
+PMC13134243,yes,,E,not found,stated,not found,"Welch, Bonferroni",Fig. 2b,unit of the fractions not named
+PMC13774878,yes,,C,stated,stated,stated,t-test,Fig. 3C,"test on means of experiments; numbers: >2000 tracks, 3 experiments"
+PMC11588051,yes,,N,stated,not found,stated,,tracking table,no test
+PMC11043347,yes,,A,stated,not found,not found,"bootstrap error, called significant",velocity figure and methods,single measurements of tracks are resampled
+PMC10065798,yes,,C,stated,stated,stated,paired t-test,Fig. 1G,numbers: 3 donors
+PMC12937800,yes,,E,not found,stated,stated,p<0.0001,Fig. 2D,tested unit not named; numbers: 361318/196137/96875 tracks; 33/29/27 cells; 3 experiments
+PMC9865058,yes,,N,stated,stated,stated,,tracking figure,only SD given
+PMC8778169,yes,,E,not found,stated,not found,called significant,"Fig. 3, S2",supplement not read
+PMC10942636,no,method or simulation only,,,,,,,
+PMC12873607,yes,,B,stated,stated,stated,t-test,Fig. 3,"numbers: 62-152 cells, 2-5 replicates"
+PMC8975806,yes,,N,stated,stated,stated,,Fig. 4g,error of a fit; no difference claimed from it
+PMC9035719,yes,,E,stated,stated,stated,p<0.001,"Fig. 3B,C",tested unit not named; numbers: 128/96/123/85 tracks; 7/15/9/14 cells
+PMC13329991,yes,,B,not found,not found,not found,2-way ANOVA,Fig. 1e,a second panel tests 132543 and more tracks; numbers: 5-7 cells
+PMC12647137,no,method or simulation only,,,,,,,
+PMC11643642,no,method or simulation only,,,,,,,
+PMC9804286,no,groups are within the same cells,,,,,,,
+PMC9650044,yes,,A,stated,stated,stated,p value with SEM,results text,SEM and n are tracks; numbers: 417 and 86 tracks
+PMC12366550,yes,,N,not found,stated,not found,,Fig. 5,the test in Fig. 4 was judged not to come from tracks; check first
+PMC9981587,no,method or simulation only,,,,,,,
+PMC13126253,yes,,A,not found,stated,stated,called significant,"Fig. S1D, results",fit to pooled steps; low confidence
+PMC13524098,no,method or simulation only,,,,,,,
+PMC9769622,no,group already scored,,,,,,,
+PMC13091547,no,groups are within the same cells,,,,,,,
+PMC13507399,no,not in living cells,,,,,,,
+PMC12279963,yes,,E,stated,stated,stated,p<0.05,Fig. 5a,"statistics in the supplement, not read"
+PMC11109982,yes,,A,stated,stated,stated,Mann-Whitney,Fig. 2D,n is condensates; numbers: 18 and 16 condensates; 6 and 6 neurons
+PMC10683668,yes,,N,not found,stated,stated,,Fig. 2B,"mean with error, no significance claimed"
+PMC10807028,no,no comparison of motion between groups,,,,,,,
+PMC9205779,yes,,B,stated,stated,not found,"SEM, called significant",Fig. 2C,"compared with an earlier value; low confidence; numbers: 8 cells, 2413 molecules"
+PMC9973331,yes,,N,stated,stated,stated,,Fig. S2G,fractions only
+PMC13862829,no,method or simulation only,,,,,,,
+PMC12004960,yes,,N,stated,stated,stated,,tracking figure,no test
+PMC11789073,yes,,E,not found,stated,not found,called significant,MSD figure,"no sample named; stars in the figure are for position, not motion"
+PMC11891077,no,method or simulation only,,,,,,,
+PMC11940910,no,group already scored,,,,,,,
+PMC10123485,no,method or simulation only,,,,,,,
+PMC10930709,no,group already scored,,,,,,,
+PMC9365391,no,not in living cells,,,,,,,
+PMC13722703,yes,,N,stated,stated,stated,,"Fig. 3c,d",only SD given
+PMC9840623,yes,,B,stated,stated,stated,ANOVA,Fig. 3,each dot is a cell or field
+PMC13466504,yes,,N,stated,stated,not found,,"Fig. 5F,G","D per cell plotted, no test found"
+PMC11109954,yes,,E,stated,stated,not found,t-test,Fig. 2D,unit not named; supplement not read
+PMC8993113,yes,,B,stated,stated,stated,t-test,Fig. 2,D_eff in each cell
+PMC11787368,yes,,N,not found,stated,stated,,"Fig. 2e,f","SD of resampling, no significance claimed"
+PMC13778669,yes,,B,stated,not found,stated,Games-Howell after ANOVA,"Fig. 6E,F",each dot is one cell mean; numbers: 600-3000 tracks
+PMC12903095,yes,,E,stated,stated,stated,"bootstrap, 95% CI",Fig. 1F,"what is resampled is in the supplement, not read; may be D; numbers: 10/44/42/56 and 43/23/1/34/34 cells"
+PMC12468929,yes,,N,stated,stated,stated,,diffusion figure,no test between strains
+PMC12752493,yes,,E,stated,stated,stated,t-test,Fig. 3,"tested unit not named; numbers: about 500 tracks, 4 cells, 3 replicates"
+PMC9090491,yes,,A,stated,stated,stated,binomial test,Fig. 2m-o,legend says molecule-wise analysis; numbers: 1747/2465/1771/4827 molecules
+PMC13683415,yes,,E,stated,stated,stated,called significant,Fig. 6D-I,sample not named
+PMC12808733,no,method or simulation only,,,,,,,
+PMC9617199,no,group already scored,,,,,,,
+PMC11053090,no,not in living cells,,,,,,,
+PMC12297416,yes,,C,stated,stated,stated,called significant; SD of experiments,Fig. 2,averages of experiments; low confidence; numbers: 1592 and 1622 cells; 4 and 5 experiments
+PMC12618476,no,not in living cells,,,,,,,
+PMC10639085,no,groups are within the same cells,,,,,,,
+PMC12452917,no,not in living cells,,,,,,,
+PMC10998588,no,no comparison of motion between groups,,,,,,,
+PMC12008175,yes,,A,stated,not found,not found,Z-test,"Fig. 2A, methods",errors of fits to pooled tracks
+PMC10933604,no,no comparison of motion between groups,,,,,,,
+PMC11326776,yes,,B,stated,stated,stated,Mann-Whitney,Fig. 1E,"a second panel tests tracks; numbers: 12-14 movies, 227-360 tracks"
+PMC10604098,no,method or simulation only,,,,,,,
+PMC11111833,no,groups are within the same cells,,,,,,,
+PMC12781625,yes,,B,stated,stated,stated,see figure,Fig. 4C,value per cell; numbers: 8 and 7 cells
+PMC9463655,yes,,E,stated,stated,not found,called significant,results text,sample not named
+PMC10356854,no,method or simulation only,,,,,,,
+PMC12956890,no,not in living cells,,,,,,,
+PMC8833937,no,other,,,,,,,
+PMC10867268,yes,,A,stated,stated,stated,p<0.0001,Fig. 4D,N is tracks; numbers: 3022 and 1677 tracks
+PMC13004893,yes,,A,stated,stated,stated,Kolmogorov-Smirnov,"displacement figure, panel g",test on pooled displacements; numbers: 7 and 6 recordings
+PMC10170156,yes,,E,not found,stated,stated,p<0.05,Fig. 1B-D,"test in the supplement, not read; may be C; numbers: 5 and 4 experiments, >500 objects each"
+PMC12279969,no,no comparison of motion between groups,,,,,,,
+PMC10587482,yes,,C,stated,stated,not found,Welch,Fig. 2D,dots are experiments; numbers: not seen
+PMC10652783,no,no comparison of motion between groups,,,,,,,
+PMC10450203,yes,,C,stated,stated,stated,P<0.05,"Fig. 1F,G",SEM of repeats; numbers: 3 measurements
+PMC10603817,no,method or simulation only,,,,,,,
+PMC10359612,no,not in living cells,,,,,,,
+PMC12714785,yes,,C,stated,stated,stated,t-test,Fig. 4,error bars are SD of replicates; numbers: 2-6 replicates
+PMC9217129,no,no comparison of motion between groups,,,,,,,
+PMC12103576,yes,,B,stated,stated,stated,Kruskal-Wallis,Fig. 4,"numbers: 18/25/22/17/27/25 cells, 6 experiments"
+PMC11903300,yes,,N,stated,stated,stated,,Fig. 2e-g,only SD shown
+PMC7618293,no,group already scored,,,,,,,
+PMC11066300,yes,,B,not found,stated,not found,Kruskal-Wallis,Fig. 5C,"n read as movies; low confidence; numbers: n at least 12, 5 plants, 3 days"
+PMC9569377,no,group already scored,,,,,,,
+PMC13224169,yes,,N,not found,stated,stated,,dose figure,no test
+PMC13571939,yes,,E,stated,stated,not found,called significant,CCR5 figure,sample not named; numbers: 848/868 tracks; 16/43 cells
+PMC10529229,no,text not available,,,,,,,
+PMC13181292,yes,,E,stated,not found,stated,2-way ANOVA,Fig. 2B,"tested unit not named; numbers: 27 cells in one group, 6 experiments"
+PMC9485239,yes,,B,stated,stated,stated,Welch,"Fig. 3b, methods",values per movie
+PMC8841788,no,groups are within the same cells,,,,,,,
+PMC12267110,no,other,,,,,,,
+PMC11789069,no,other,,,,,,,
+PMC13664308,no,no comparison of motion between groups,,,,,,,
+PMC9429925,yes,,N,stated,stated,stated,,Fig. 7,populations only
+PMC13557059,yes,,E,stated,stated,not found,called not significant,Fig. 3A,sample not named
+PMC12824565,no,group already scored,,,,,,,
+PMC10933773,yes,,E,stated,stated,stated,ANOVA,Fig. 7F,"tested unit not named; numbers: 4 cells, >5000 tracks each, 2 replicates"
+PMC13147458,yes,,A,stated,stated,stated,Mann-Whitney,Fig. 5E,"jump distances of single tracks, subsampled; numbers: 2 replicates"
+PMC12511625,yes,,E,not found,not found,stated,called significant,Fig. 3B,sample not named; numbers: 2 experiments
+PMC13517206,no,no comparison of motion between groups,,,,,,,
+PMC11414132,no,not in living cells,,,,,,,
+PMC9499511,no,group already scored,,,,,,,
+PMC12457985,yes,,B,stated,stated,not found,"t-tests, Holm-Sidak",Fig. 3,each dot is one acquisition; numbers: 24 and 35 cells
+PMC10602879,yes,,N,not found,stated,stated,,Fig. 6B,no test for motion
+PMC12508699,yes,,C,not found,stated,stated,p<0.05,Fig. 3c,movies combined per replicate; numbers: 3 biological replicates
+PMC11472046,yes,,E,stated,not found,not found,called not significant,Fig. S2A,supplement not read
+PMC11266502,no,method or simulation only,,,,,,,
+PMC11526431,no,not in living cells,,,,,,,
+PMC11178856,no,method or simulation only,,,,,,,
+PMC13246001,no,group already scored,,,,,,,
+PMC12631817,yes,,E,not found,not found,stated,called significant,"Fig. 5h,i","methods define n as particles or tracks, but no test named; numbers: 2 experiments, >20 tracks each"
+PMC11666246,yes,,E,stated,stated,stated,called significant,Fig. 2,"sample not named; numbers: 771/2478 cells, 32410/848367 tracks"
+PMC9676207,no,method or simulation only,,,,,,,
+PMC11192074,no,not in living cells,,,,,,,
+PMC11301680,yes,,C,stated,stated,stated,"SEM, called significant",HMM and MSD figures,two dyes compared; low confidence; numbers: 3 and 6 experiments
+PMC12644816,yes,,B,not found,not found,not found,Welch,Fig. 2C-F,"SEM across recordings; brain slices; low confidence; numbers: 25 and 37 videos, 917 and 6595 tracks"
+PMC12895227,no,groups are within the same cells,,,,,,,
+PMC10204057,no,groups are within the same cells,,,,,,,
+PMC11166301,no,no comparison of motion between groups,,,,,,,
+PMC11369179,yes,,B,not found,stated,not found,t-test,Fig. 1,each dot is one cell; numbers: 41/38/39 cells

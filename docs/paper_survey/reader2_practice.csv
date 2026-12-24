@@ -1,0 +1,13 @@
+pmcid,use,why,cat,tracks,cells,repeats,test,where,note
+PMC12963976,yes,,A,not given,3; 9,not given,Kolmogorov-Smirnov,Fig. 2 legend; Statistics,KS on cumulative distributions of tracks; cell means are plotted but not named as tested
+PMC11984983,yes,,A,given as n in the figure,not given,not given,none; errors of fitted residence times,"Results, Fig. 2G",difference called significant in the discussion
+PMC12727127,yes,,A,380; 382,3; 3,not given for this figure,t-test,Fig. 2E legend,a later figure tests 3 repeats
+PMC12595501,no,no comparison of motion between groups,,,,,,,crystals in vacuoles against crystals in solution; light intensity test only in the supplement
+PMC12939413,yes,,A,163297; 364197; 284288 events,18; 22; 21,not given,not named; errors from resampled events,Fig. 2B; Methods,
+PMC13746270,no,review,,,,,,,
+PMC10198881,yes,,B,per cell averages,160 in total,not given,Mann-Whitney U,Statistical analysis; Fig. 1,means of individual cells
+PMC12260545,no,not in living cells,,,,,,,artificial membranes
+PMC11109639,yes,,B,over 5000,26,more than 3,t-test,Fig. 1G; Results,
+PMC12684252,yes,,N,not given,not given,not given,none,Fig. 8,two proteins compared by description
+PMC12327448,yes,,N,not given,not given,2 or 3,none,Fig. 1D legend,standard deviations of repeats only
+PMC11647921,no,review,,,,,,,

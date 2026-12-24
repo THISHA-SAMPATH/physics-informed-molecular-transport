@@ -2,7 +2,7 @@
 
 [![tests](https://github.com/THISHA-SAMPATH/physics-informed-molecular-transport/actions/workflows/tests.yml/badge.svg)](https://github.com/THISHA-SAMPATH/physics-informed-molecular-transport/actions/workflows/tests.yml)
 
-**In one sentence:** when scientists compare how molecules move in two groups of cells, a common way of counting finds differences that do not exist. This project measures how often that happens and offers a tool that avoids it.
+**In one sentence:** when scientists compare how molecules move in two groups of cells, one way of counting often finds differences that do not exist. This project measures how often that happens and offers a tool that avoids it.
 
 ![Rotating 3D view of real molecule tracks: free proteins wander, DNA-bound proteins stay in place](https://raw.githubusercontent.com/THISHA-SAMPATH/physics-informed-molecular-transport/main/docs/figures/real_tracks_3d.gif)
 

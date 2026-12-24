@@ -1,0 +1,10 @@
+{
+  "frozen": "2026-12-24",
+  "survey_papers_scored": 0,
+  "sha256_lf": {
+    "docs/paper_survey/specification.md": "35a5b25e39ce6468ef1e69090d4d2d2b6a461a1d83ce75c348ee6ba575f3dd92",
+    "docs/paper_survey/papers.csv": "94021f52fc43dca0b538a7a410443a66f453aa691d2e80c9d33d8c743616defb",
+    "docs/paper_survey/list_lock.json": "c0abff1466493c96ddd75122ea275c163ea7db2a9de47fea77b7da3bb9306cfe",
+    "examples/survey_list.py": "7c7a35d7e6ef0ac4dabd345f66434d7f35cd482ed5925d4101f1e81bc41c7324"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "searched_utc": "2026-12-23T18:45:48+00:00",
+  "query": "TITLE_ABS:(\"single particle tracking\" OR \"single-particle tracking\" OR \"single molecule tracking\" OR \"single-molecule tracking\") AND TITLE_ABS:(cell OR cells OR cellular OR bacteria OR bacterial OR neuron OR neurons OR yeast) AND OPEN_ACCESS:y AND IN_EPMC:y AND PUB_TYPE:\"research-article\" AND FIRST_PDATE:[2022-01-01 TO 2026-12-01]",
+  "found": 239,
+  "practice_removed": 12,
+  "papers": 227,
+  "seed": 99990018,
+  "sha256_lf": "94021f52fc43dca0b538a7a410443a66f453aa691d2e80c9d33d8c743616defb"
+}

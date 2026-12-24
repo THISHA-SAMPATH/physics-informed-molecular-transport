@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>Paper scoring</title>
+<style>
+:root{color-scheme:light}
+body{font:16px/1.5 system-ui,sans-serif;max-width:46rem;margin:auto;padding:16px;color:#1f2328;background:#fff}
+h1{font-size:1.4rem;margin:.2rem 0}h2{font-size:1.15rem;margin:.3rem 0}
+.muted{color:#59636e;font-size:.9rem}
+nav{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}
+button{font:inherit;padding:8px 12px;border:1px solid #c5ccd3;border-radius:6px;background:#f6f8fa;color:inherit;cursor:pointer}
+nav button{min-width:44px}nav .done{background:#dcf3e8;border-color:#1baf7a}nav .now{outline:3px solid #2a78d6}
+.main{background:#1f5fae;border-color:#1f5fae;color:#fff}
+fieldset{border:1px solid #d7dde3;border-radius:8px;margin:14px 0;padding:8px 14px}legend{font-weight:600;padding:0 4px}
+label{display:block;padding:5px 0}input[type=text],select,textarea{font:inherit;width:100%;box-sizing:border-box;padding:7px;border:1px solid #c5ccd3;border-radius:6px}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}a{color:#1f5fae}#warn{color:#a12b0c;font-weight:600}[hidden]{display:none!important}
+</style></head><body>
+<h1>Paper scoring: <span id="name"></span></h1>
+<p class="muted">Your answers stay in this browser. Download the file when you are finished. Do not look at the other reader's answers first.</p>
+<nav id="nav" aria-label="Papers"></nav>
+<h2 id="title"></h2><p class="muted" id="meta"></p><p><a id="link" target="_blank" rel="noopener">Open the paper</a></p>
+<details><summary>How to find the answer</summary><ol>
+<li>Is it a real experiment in living cells, and is motion compared between groups of <b>different</b> cells? If not, exclude it.</li>
+<li>Take the <b>first</b> such comparison in the results that has a p value, stars, "significant" or an error used to claim a difference.</li>
+<li>Read the figure legend, then the methods, main text and supplement. What was one data point in the test?</li>
+<li>If tracks and cells are both given but the tested one is not named, choose E. Do not guess.</li></ol></details>
+<form id="form">
+<fieldset><legend>1. Does the paper belong in the survey?</legend>
+<label><input type="radio" name="use" value="yes"> Yes</label><label><input type="radio" name="use" value="no"> No</label>
+<label id="whybox" hidden>Reason<select name="why"><option value="">Choose</option><option>review</option><option>method or simulation only</option><option>not in living cells</option><option>no comparison of motion between groups</option><option>groups are within the same cells</option><option>tracks whole cells or animals</option><option>text not available</option><option>other</option></select></label></fieldset>
+<div id="rest" hidden>
+<fieldset><legend>2. What was counted in the test?</legend>
+<label><input type="radio" name="cat" value="A"> A: tracks, molecules, steps or binding events</label>
+<label><input type="radio" name="cat" value="B"> B: cells, movies or fields of view</label>
+<label><input type="radio" name="cat" value="C"> C: repeats (days, cultures, animals)</label>
+<label><input type="radio" name="cat" value="D"> D: a model that includes the grouping</label>
+<label><input type="radio" name="cat" value="E"> E: not clear</label>
+<label><input type="radio" name="cat" value="N"> N: no statistical result</label></fieldset>
+<fieldset><legend>3. Details ("not given" is a good answer)</legend>
+<div class="three"><label>Tracks per group<input type="text" name="tracks"></label><label>Cells per group<input type="text" name="cells"></label><label>Repeats<input type="text" name="repeats"></label></div>
+<label>Test used<input type="text" name="test"></label><label>Where (for example: Fig. 2C legend)<input type="text" name="where"></label></fieldset></div>
+<label>Note<textarea name="note" rows="2"></textarea></label></form>
+<p id="warn" role="status"></p>
+<p><button id="next" class="main" type="button">Next paper</button> <button id="save" type="button">Download my answers</button></p>
+<script>
+const D=__DATA__,$=i=>document.getElementById(i),F=$("form"),K="survey-"+D.name,NAMES=["use","why","cat","tracks","cells","repeats","test","where","note"];
+let S={},at=0,stored=true;try{S=JSON.parse(localStorage.getItem(K))||{}}catch(e){stored=false}
+const done=a=>a&&(a.use==="no"&&a.why||a.use==="yes"&&a.cat&&(a.cat==="N"||a.where));
+function keep(){const a={};for(const n of NAMES)a[n]=F.elements[n].value.trim();S[D.papers[at].pmcid]=a;try{localStorage.setItem(K,JSON.stringify(S))}catch(e){stored=false}look()}
+function look(){const u=F.elements.use.value;$("whybox").hidden=u!=="no";$("rest").hidden=u!=="yes";
+ [...$("nav").children].forEach((b,i)=>{const d=done(S[D.papers[i].pmcid]);b.className=(d?"done ":"")+(i===at?"now":"");b.setAttribute("aria-label","Paper "+(i+1)+(d?", finished":""))});
+ $("warn").textContent=stored?"":"This browser cannot save. Download your answers before you close the page."}
+function show(i){at=i;const p=D.papers[i],a=S[p.pmcid]||{};F.reset();for(const n of NAMES)if(a[n])F.elements[n].value=a[n];
+ $("title").textContent=(i+1)+". "+p.title.replace(/<[^>]+>/g,"");$("meta").textContent=p.journal+", "+p.year;$("link").href="https://europepmc.org/article/PMC/"+p.pmcid;look();scrollTo(0,0)}
+D.papers.forEach((p,i)=>{const b=document.createElement("button");b.type="button";b.textContent=i+1;b.onclick=()=>show(i);$("nav").append(b)});
+F.oninput=keep;F.onsubmit=e=>e.preventDefault();$("name").textContent=D.name;
+$("next").onclick=()=>show((at+1)%D.papers.length);
+$("save").onclick=()=>{const q=v=>'"'+String(v||"").replace(/"/g,'""').replace(/\s+/g," ")+'"',rows=[["pmcid",...NAMES].join(",")];
+ for(const p of D.papers){const a=S[p.pmcid]||{};if(a.use==="no")for(const n of NAMES.slice(2,8))a[n]="";if(a.use==="yes")a.why="";rows.push([p.pmcid,...NAMES.map(n=>q(a[n]))].join(","))}
+ const l=document.createElement("a");l.href=URL.createObjectURL(new Blob(["\ufeff"+rows.join("\n")+"\n"],{type:"text/csv"}));l.download="reader1_"+D.name+".csv";l.click();
+ const m=D.papers.filter(p=>!done(S[p.pmcid])).length;$("warn").textContent=m?"Downloaded, but "+m+" papers are not finished.":"Downloaded. All papers are finished."};
+show(0);
+</script></body></html>

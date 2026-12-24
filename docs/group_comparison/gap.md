@@ -68,3 +68,16 @@ Read eLife 93183, the documentation of TrackIt, SMTracker, TrackAnalyzer and cel
 ## Decision (2026-12-23)
 
 **Go, provisionally.** The effect is large and repeats in two independent datasets. Open: a Scopus search (file not yet received), and a contribution beyond known statistics and beyond TrackMateR, which already reports one value per movie.
+
+## Journal direction checked on 2026-12-24
+
+**Candidate:** a survey of published tracking papers (what was counted in the main group comparison: tracks, cells, repeats, or not stated), combined with the measured false-difference rates.
+
+* Surveys of this kind exist for other fields: Hurlbert 1984 (ecology), Lazic 2010 (neuroscience, 10.1186/1471-2202-11-5), Lazic et al. 2018 (cell culture and animal experiments, 10.1371/journal.pbio.2005282). None was found for particle tracking. The searches were web and Europe PMC only, so this is not proof that none exists.
+* To read and cite: "Determining how many cells to average for statistical testing of microscopy experiments" (10.1083/jcb.202401074), close to the planning part.
+* Feasible: Europe PMC lists 166 open research articles from 2023 to 2026 with single-particle or single-molecule tracking and cells in the title or abstract. Twelve were drawn at random (seed 99990017) to see whether the text can be read; full text came for all. Many do not compare groups, so more than 50 must be screened. These 12 must be left out of the survey.
+* Draft rules: `docs/paper_survey/specification.md` (slightly wider search, 239 papers from 2022).
+* Result (24 December 2026, preliminary, one AI reader, not checked by a person): 10 of 60 papers counted tracks (17%, 95% interval 9% to 28%); 22 were unclear. See `docs/paper_survey/results.md`.
+* Rules (search, order, categories, second reader, handling of unclear papers) must be fixed before papers are scored. The survey describes the field; it must not accuse single papers.
+
+**Not chosen:** leakage between training and test tracks of one cell. Effect small in practice data, and the safeguard is already used (10.7554/eLife.108797).
