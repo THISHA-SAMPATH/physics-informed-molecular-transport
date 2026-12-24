@@ -38,6 +38,10 @@ Cells of the **same** kind were split at random into two groups, thousands of ti
 
 The rules and pass marks were fixed before these data were analysed, and the test was run once. **Not everything worked:** the number of cells a laboratory needs could not be predicted from other laboratories' data. [Full results](docs/group_comparison/results.md) · [design and pass marks](docs/group_comparison/specification.md)
 
+## Does this happen in published papers?
+
+In a first survey of 60 recent papers, 10 (17%, 95% interval 9% to 28%) counted tracks or molecules in the first comparison they tested. In 22 more, the main text did not make clear what was counted. *Preliminary: scored by an AI reader, not yet checked by a person.* [Survey and limits](docs/paper_survey/results.md)
+
 ## The tool
 
 Needs Python 3.10 or newer.
@@ -58,6 +62,12 @@ The answer comes in plain words:
 The groups differ. The mean squared step in treated is 1.34 times that in control (95% range 1.01 to 1.77).
 p = 0.044, 8 and 8 movies
 ```
+
+The full report also shows every movie, lists what to check, and estimates how many movies are needed:
+
+![Example report of sptcompare: verdict, one dot per movie, points to check and a planning table](https://raw.githubusercontent.com/THISHA-SAMPATH/physics-informed-molecular-transport/main/docs/figures/example_report.png)
+
+*Made with the simulated example data of `sptcompare demo`, not with real cells.*
 
 **Input:** two folders with one file per movie, CSV (columns `track_id, frame, x, y`; common other names are recognised) or TrackMate XML. For days, pieces of one movie or frame times, use a table:
 
