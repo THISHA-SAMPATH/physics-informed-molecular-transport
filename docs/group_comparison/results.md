@@ -68,6 +68,23 @@ Only Rab5 has enough movies for a usable rate, and its splits overlap, so this i
 
 The effect is clear in one condition and small elsewhere. Keeping cells together is also known practice: a 2026 eLife study of chromatin tracks (10.7554/eLife.108797) keeps all loci of a nucleus in one fold for this reason. Not strong enough to be the main contribution.
 
+## Mixed model, simulation and recording sets (2026-12-25, exploratory)
+
+Plan written first: `mixed_model_plan.md`. Tables: `tables/mixed_model_rates.csv`, `simulation_rates.csv`, `recording_sets.csv`, `set_variance.csv`. Code: `examples/group_mixed_model.py`, `group_sets.py`, `group_mixed_figure.py`.
+
+Same splits as the confirmation run (its saved rates come out exactly). False-positive rate, mean over conditions (95% limits):
+
+| Test | First set | Second set | Worst condition |
+|---|---|---|---|
+| Welch on movie means | 4.0% (2.9 to 4.9) | 4.1% (3.4 to 4.6) | 6.2% |
+| Mixed model, Satterthwaite | 4.5% (3.5 to 5.4) | 4.5% (3.7 to 5.2) | 6.6% |
+| Mixed model, normal (Wald z) | 8.7% (7.4 to 9.6) | 7.9% (7.2 to 8.5) | 10.7% |
+
+* Power of the Satterthwaite version equals the Student test on movie means (1.5-fold, 5 movies: 58.6 against 58.4%, and 30.1% for both). Using all tracks brought nothing here.
+* Simulation (240 settings, 5,000 each): the design-effect formula is within 2.9 points for equal track numbers. **For unequal numbers it is too high, by up to 12 points with 3 movies per group.** Movie means and Satterthwaite stay at or below 6.1% everywhere; the normal version reaches 13%.
+* **What a "movie" is in the bacteria:** one file is one cell, and several cells probably come from one recording. 15% of the variance of cell means lies between folders (p = 0.001). In the drug set it is also 15% (p = 0.08), in the first set 3% (p = 0.26), and there is none between the dates of the polymerase set (p = 0.91). Cells of one folder are not fully independent.
+* **Correction:** the 8 of 89 pairs above are pairs of recording sets, not days. At least 23 pairs share a date and only 8 are known to be from different dates.
+
 ## Checks
 
 * Separate recomputation with plain SciPy calls, another seed and the summary code of `sptcompare`: tracks 0.74 and 0.44, movies 0.038 and 0.045.

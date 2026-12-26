@@ -1,0 +1,577 @@
+data,group,file,set,tracks,mean,date
+saspt,u2os_h2b-halotag_pajfx549,data\raw\saspt_7063294\v1\u2os_h2b-halotag_rep1_pajfx549_region_0_7ms_trajs.csv,1,1794,-0.7987524030541582,
+saspt,u2os_h2b-halotag_pajfx549,data\raw\saspt_7063294\v1\u2os_h2b-halotag_rep1_pajfx549_region_10_7ms_trajs.csv,1,2119,-1.0468492417359374,
+saspt,u2os_h2b-halotag_pajfx549,data\raw\saspt_7063294\v1\u2os_h2b-halotag_rep1_pajfx549_region_1_7ms_trajs.csv,1,712,-0.5145452554933162,
+saspt,u2os_h2b-halotag_pajfx549,data\raw\saspt_7063294\v1\u2os_h2b-halotag_rep1_pajfx549_region_2_7ms_trajs.csv,1,1239,-0.6713799037435015,
+saspt,u2os_h2b-halotag_pajfx549,data\raw\saspt_7063294\v1\u2os_h2b-halotag_rep1_pajfx549_region_3_7ms_trajs.csv,1,823,-1.0439750859618366,
+saspt,u2os_h2b-halotag_pajfx549,data\raw\saspt_7063294\v1\u2os_h2b-halotag_rep1_pajfx549_region_4_7ms_trajs.csv,1,655,-0.7976684401501157,
+saspt,u2os_h2b-halotag_pajfx549,data\raw\saspt_7063294\v1\u2os_h2b-halotag_rep1_pajfx549_region_5_7ms_trajs.csv,1,1823,-0.952452815480709,
+saspt,u2os_h2b-halotag_pajfx549,data\raw\saspt_7063294\v1\u2os_h2b-halotag_rep1_pajfx549_region_6_7ms_trajs.csv,1,783,-0.7947981090014151,
+saspt,u2os_h2b-halotag_pajfx549,data\raw\saspt_7063294\v1\u2os_h2b-halotag_rep1_pajfx549_region_7_7ms_trajs.csv,1,1273,-0.4795546001488135,
+saspt,u2os_h2b-halotag_pajfx549,data\raw\saspt_7063294\v1\u2os_h2b-halotag_rep1_pajfx549_region_8_7ms_trajs.csv,1,767,-0.996077034556192,
+saspt,u2os_h2b-halotag_pajfx549,data\raw\saspt_7063294\v1\u2os_h2b-halotag_rep1_pajfx549_region_9_7ms_trajs.csv,1,982,-0.8799053134790109,
+saspt,u2os_h2b-halotag_pajfx549,data\raw\saspt_7063294\v1\u2os_h2b-halotag_rep2_pajfx549_region_0_7ms_trajs.csv,2,2335,-0.24362184585138913,
+saspt,u2os_h2b-halotag_pajfx549,data\raw\saspt_7063294\v1\u2os_h2b-halotag_rep2_pajfx549_region_10_7ms_trajs.csv,2,2393,-0.7686124287919174,
+saspt,u2os_h2b-halotag_pajfx549,data\raw\saspt_7063294\v1\u2os_h2b-halotag_rep2_pajfx549_region_1_7ms_trajs.csv,2,1331,-0.9391095855172407,
+saspt,u2os_h2b-halotag_pajfx549,data\raw\saspt_7063294\v1\u2os_h2b-halotag_rep2_pajfx549_region_2_7ms_trajs.csv,2,653,-0.49016146025962276,
+saspt,u2os_h2b-halotag_pajfx549,data\raw\saspt_7063294\v1\u2os_h2b-halotag_rep2_pajfx549_region_3_7ms_trajs.csv,2,1771,-0.7245200573638714,
+saspt,u2os_h2b-halotag_pajfx549,data\raw\saspt_7063294\v1\u2os_h2b-halotag_rep2_pajfx549_region_4_7ms_trajs.csv,2,879,-0.8474658605165363,
+saspt,u2os_h2b-halotag_pajfx549,data\raw\saspt_7063294\v1\u2os_h2b-halotag_rep2_pajfx549_region_5_7ms_trajs.csv,2,809,-0.2490127851774093,
+saspt,u2os_h2b-halotag_pajfx549,data\raw\saspt_7063294\v1\u2os_h2b-halotag_rep2_pajfx549_region_6_7ms_trajs.csv,2,1290,-0.7169963081337407,
+saspt,u2os_h2b-halotag_pajfx549,data\raw\saspt_7063294\v1\u2os_h2b-halotag_rep2_pajfx549_region_7_7ms_trajs.csv,2,1332,-0.5588757030191953,
+saspt,u2os_h2b-halotag_pajfx549,data\raw\saspt_7063294\v1\u2os_h2b-halotag_rep2_pajfx549_region_8_7ms_trajs.csv,2,1451,-1.0466881728505677,
+saspt,u2os_h2b-halotag_pajfx549,data\raw\saspt_7063294\v1\u2os_h2b-halotag_rep2_pajfx549_region_9_7ms_trajs.csv,2,1250,-0.6063364686547618,
+saspt,u2os_halotag-nls_pajfx549,data\raw\saspt_7063294\v1\u2os_halotag-nls_rep1_pajfx549_region_0_7ms_trajs.csv,1,864,1.9491824049186202,
+saspt,u2os_halotag-nls_pajfx549,data\raw\saspt_7063294\v1\u2os_halotag-nls_rep1_pajfx549_region_10_7ms_trajs.csv,1,274,1.8645678780702384,
+saspt,u2os_halotag-nls_pajfx549,data\raw\saspt_7063294\v1\u2os_halotag-nls_rep1_pajfx549_region_1_7ms_trajs.csv,1,635,1.6883469826734374,
+saspt,u2os_halotag-nls_pajfx549,data\raw\saspt_7063294\v1\u2os_halotag-nls_rep1_pajfx549_region_2_7ms_trajs.csv,1,327,1.3683948992000363,
+saspt,u2os_halotag-nls_pajfx549,data\raw\saspt_7063294\v1\u2os_halotag-nls_rep1_pajfx549_region_3_7ms_trajs.csv,1,4158,1.6599555719552892,
+saspt,u2os_halotag-nls_pajfx549,data\raw\saspt_7063294\v1\u2os_halotag-nls_rep1_pajfx549_region_4_7ms_trajs.csv,1,234,1.685863733318249,
+saspt,u2os_halotag-nls_pajfx549,data\raw\saspt_7063294\v1\u2os_halotag-nls_rep1_pajfx549_region_5_7ms_trajs.csv,1,216,1.8783983275181553,
+saspt,u2os_halotag-nls_pajfx549,data\raw\saspt_7063294\v1\u2os_halotag-nls_rep1_pajfx549_region_6_7ms_trajs.csv,1,393,1.7152639382004842,
+saspt,u2os_halotag-nls_pajfx549,data\raw\saspt_7063294\v1\u2os_halotag-nls_rep1_pajfx549_region_7_7ms_trajs.csv,1,315,1.2657646148215016,
+saspt,u2os_halotag-nls_pajfx549,data\raw\saspt_7063294\v1\u2os_halotag-nls_rep1_pajfx549_region_8_7ms_trajs.csv,1,1048,1.8937164338744839,
+saspt,u2os_halotag-nls_pajfx549,data\raw\saspt_7063294\v1\u2os_halotag-nls_rep1_pajfx549_region_9_7ms_trajs.csv,1,228,1.8730807074476858,
+saspt,u2os_halotag-nls_pajfx549,data\raw\saspt_7063294\v1\u2os_halotag-nls_rep2_pajfx549_region_0_7ms_trajs.csv,2,99,1.3134796030411438,
+saspt,u2os_halotag-nls_pajfx549,data\raw\saspt_7063294\v1\u2os_halotag-nls_rep2_pajfx549_region_10_7ms_trajs.csv,2,433,1.6896189340249141,
+saspt,u2os_halotag-nls_pajfx549,data\raw\saspt_7063294\v1\u2os_halotag-nls_rep2_pajfx549_region_1_7ms_trajs.csv,2,206,1.4565521560350625,
+saspt,u2os_halotag-nls_pajfx549,data\raw\saspt_7063294\v1\u2os_halotag-nls_rep2_pajfx549_region_2_7ms_trajs.csv,2,474,1.9781766106099055,
+saspt,u2os_halotag-nls_pajfx549,data\raw\saspt_7063294\v1\u2os_halotag-nls_rep2_pajfx549_region_3_7ms_trajs.csv,2,400,1.5858788124534486,
+saspt,u2os_halotag-nls_pajfx549,data\raw\saspt_7063294\v1\u2os_halotag-nls_rep2_pajfx549_region_4_7ms_trajs.csv,2,177,1.8906345679742982,
+saspt,u2os_halotag-nls_pajfx549,data\raw\saspt_7063294\v1\u2os_halotag-nls_rep2_pajfx549_region_5_7ms_trajs.csv,2,285,1.7243549252366304,
+saspt,u2os_halotag-nls_pajfx549,data\raw\saspt_7063294\v1\u2os_halotag-nls_rep2_pajfx549_region_6_7ms_trajs.csv,2,266,1.5783571241050296,
+saspt,u2os_halotag-nls_pajfx549,data\raw\saspt_7063294\v1\u2os_halotag-nls_rep2_pajfx549_region_7_7ms_trajs.csv,2,535,1.437323406428859,
+saspt,u2os_halotag-nls_pajfx549,data\raw\saspt_7063294\v1\u2os_halotag-nls_rep2_pajfx549_region_8_7ms_trajs.csv,2,473,1.57919655682237,
+saspt,u2os_halotag-nls_pajfx549,data\raw\saspt_7063294\v1\u2os_halotag-nls_rep2_pajfx549_region_9_7ms_trajs.csv,2,253,1.5732912139312283,
+saspt,u2os_halotag_pajfx549,data\raw\saspt_7063294\v1\u2os_halotag_rep1_pajfx549_region_0_7ms_trajs.csv,1,235,2.553787120454465,
+saspt,u2os_halotag_pajfx549,data\raw\saspt_7063294\v1\u2os_halotag_rep1_pajfx549_region_10_7ms_trajs.csv,1,231,2.1174180885187157,
+saspt,u2os_halotag_pajfx549,data\raw\saspt_7063294\v1\u2os_halotag_rep1_pajfx549_region_1_7ms_trajs.csv,1,330,2.7083803357968548,
+saspt,u2os_halotag_pajfx549,data\raw\saspt_7063294\v1\u2os_halotag_rep1_pajfx549_region_2_7ms_trajs.csv,1,196,2.0982953976817607,
+saspt,u2os_halotag_pajfx549,data\raw\saspt_7063294\v1\u2os_halotag_rep1_pajfx549_region_3_7ms_trajs.csv,1,1095,2.4792506015185074,
+saspt,u2os_halotag_pajfx549,data\raw\saspt_7063294\v1\u2os_halotag_rep1_pajfx549_region_4_7ms_trajs.csv,1,138,2.692129037320181,
+saspt,u2os_halotag_pajfx549,data\raw\saspt_7063294\v1\u2os_halotag_rep1_pajfx549_region_5_7ms_trajs.csv,1,177,2.128945655784104,
+saspt,u2os_halotag_pajfx549,data\raw\saspt_7063294\v1\u2os_halotag_rep1_pajfx549_region_6_7ms_trajs.csv,1,499,2.4213605844112367,
+saspt,u2os_halotag_pajfx549,data\raw\saspt_7063294\v1\u2os_halotag_rep1_pajfx549_region_7_7ms_trajs.csv,1,247,2.100092786395378,
+saspt,u2os_halotag_pajfx549,data\raw\saspt_7063294\v1\u2os_halotag_rep1_pajfx549_region_8_7ms_trajs.csv,1,247,2.620975964480985,
+saspt,u2os_halotag_pajfx549,data\raw\saspt_7063294\v1\u2os_halotag_rep1_pajfx549_region_9_7ms_trajs.csv,1,159,2.172447382278591,
+saspt,u2os_halotag_pajfx549,data\raw\saspt_7063294\v1\u2os_halotag_rep2_pajfx549_region_0_7ms_trajs.csv,2,231,2.7265958881875845,
+saspt,u2os_halotag_pajfx549,data\raw\saspt_7063294\v1\u2os_halotag_rep2_pajfx549_region_10_7ms_trajs.csv,2,336,2.7637920671542084,
+saspt,u2os_halotag_pajfx549,data\raw\saspt_7063294\v1\u2os_halotag_rep2_pajfx549_region_1_7ms_trajs.csv,2,563,2.3050852453844812,
+saspt,u2os_halotag_pajfx549,data\raw\saspt_7063294\v1\u2os_halotag_rep2_pajfx549_region_2_7ms_trajs.csv,2,599,2.7005275748433895,
+saspt,u2os_halotag_pajfx549,data\raw\saspt_7063294\v1\u2os_halotag_rep2_pajfx549_region_3_7ms_trajs.csv,2,232,2.9227299151616584,
+saspt,u2os_halotag_pajfx549,data\raw\saspt_7063294\v1\u2os_halotag_rep2_pajfx549_region_4_7ms_trajs.csv,2,542,2.8480218368893992,
+saspt,u2os_halotag_pajfx549,data\raw\saspt_7063294\v1\u2os_halotag_rep2_pajfx549_region_5_7ms_trajs.csv,2,277,2.489603730993327,
+saspt,u2os_halotag_pajfx549,data\raw\saspt_7063294\v1\u2os_halotag_rep2_pajfx549_region_6_7ms_trajs.csv,2,246,2.6939807176010655,
+saspt,u2os_halotag_pajfx549,data\raw\saspt_7063294\v1\u2os_halotag_rep2_pajfx549_region_7_7ms_trajs.csv,2,196,2.0638974335824645,
+saspt,u2os_halotag_pajfx549,data\raw\saspt_7063294\v1\u2os_halotag_rep2_pajfx549_region_8_7ms_trajs.csv,2,325,2.66055719094629,
+saspt,u2os_halotag_pajfx549,data\raw\saspt_7063294\v1\u2os_halotag_rep2_pajfx549_region_9_7ms_trajs.csv,2,145,1.4580282613759243,
+saspt,u2os_npm1-ht_c53_pajfx549,data\raw\saspt_7063294\v1\u2os_npm1-ht_c53_pajfx549_region_10_tracks.csv,1,14427,0.35176035593535293,
+saspt,u2os_npm1-ht_c53_pajfx549,data\raw\saspt_7063294\v1\u2os_npm1-ht_c53_pajfx549_region_11_tracks.csv,1,13356,0.5508208192976713,
+saspt,u2os_npm1-ht_c53_pajfx549,data\raw\saspt_7063294\v1\u2os_npm1-ht_c53_pajfx549_region_12_tracks.csv,1,9739,0.29524180111091347,
+saspt,u2os_npm1-ht_c53_pajfx549,data\raw\saspt_7063294\v1\u2os_npm1-ht_c53_pajfx549_region_13_tracks.csv,1,8354,0.395677428077954,
+saspt,u2os_npm1-ht_c53_pajfx549,data\raw\saspt_7063294\v1\u2os_npm1-ht_c53_pajfx549_region_14_tracks.csv,1,13849,0.40449752717142307,
+saspt,u2os_npm1-ht_c53_pajfx549,data\raw\saspt_7063294\v1\u2os_npm1-ht_c53_pajfx549_region_15_tracks.csv,1,8366,0.27662669501563875,
+saspt,u2os_npm1-ht_c53_pajfx549,data\raw\saspt_7063294\v1\u2os_npm1-ht_c53_pajfx549_region_1_tracks.csv,1,13239,0.6351570798116646,
+saspt,u2os_npm1-ht_c53_pajfx549,data\raw\saspt_7063294\v1\u2os_npm1-ht_c53_pajfx549_region_2_tracks.csv,1,11042,0.8121258413115031,
+saspt,u2os_npm1-ht_c53_pajfx549,data\raw\saspt_7063294\v1\u2os_npm1-ht_c53_pajfx549_region_3_tracks.csv,1,14322,0.49791679463163735,
+saspt,u2os_npm1-ht_c53_pajfx549,data\raw\saspt_7063294\v1\u2os_npm1-ht_c53_pajfx549_region_4_tracks.csv,1,11849,0.5903615173810118,
+saspt,u2os_npm1-ht_c53_pajfx549,data\raw\saspt_7063294\v1\u2os_npm1-ht_c53_pajfx549_region_5_tracks.csv,1,11119,0.5251368018918202,
+saspt,u2os_npm1-ht_c53_pajfx549,data\raw\saspt_7063294\v1\u2os_npm1-ht_c53_pajfx549_region_6_tracks.csv,1,9026,0.5235318679218135,
+saspt,u2os_npm1-ht_c53_pajfx549,data\raw\saspt_7063294\v1\u2os_npm1-ht_c53_pajfx549_region_7_tracks.csv,1,14805,0.8773154326759296,
+saspt,u2os_npm1-ht_c53_pajfx549,data\raw\saspt_7063294\v1\u2os_npm1-ht_c53_pajfx549_region_8_tracks.csv,1,17112,0.4874640078406641,
+saspt,u2os_npm1-ht_c53_pajfx549,data\raw\saspt_7063294\v1\u2os_npm1-ht_c53_pajfx549_region_9_tracks.csv,1,15671,0.44921214998436515,
+saspt,u2os_rara-halotag_c156_pajfx549,data\raw\saspt_7063294\v1\u2os_rara-halotag_c156_pajfx549_region_0_7ms_trajs.csv,1,850,-0.4308002021905644,
+saspt,u2os_rara-halotag_c156_pajfx549,data\raw\saspt_7063294\v1\u2os_rara-halotag_c156_pajfx549_region_10_7ms_trajs.csv,1,884,0.08298569384894011,
+saspt,u2os_rara-halotag_c156_pajfx549,data\raw\saspt_7063294\v1\u2os_rara-halotag_c156_pajfx549_region_1_7ms_trajs.csv,1,1244,-0.053593959133152166,
+saspt,u2os_rara-halotag_c156_pajfx549,data\raw\saspt_7063294\v1\u2os_rara-halotag_c156_pajfx549_region_2_7ms_trajs.csv,1,744,-0.5199773478717781,
+saspt,u2os_rara-halotag_c156_pajfx549,data\raw\saspt_7063294\v1\u2os_rara-halotag_c156_pajfx549_region_3_7ms_trajs.csv,1,582,-0.5007833768125448,
+saspt,u2os_rara-halotag_c156_pajfx549,data\raw\saspt_7063294\v1\u2os_rara-halotag_c156_pajfx549_region_4_7ms_trajs.csv,1,659,-0.5016941278939581,
+saspt,u2os_rara-halotag_c156_pajfx549,data\raw\saspt_7063294\v1\u2os_rara-halotag_c156_pajfx549_region_5_7ms_trajs.csv,1,1303,-0.0009883919448139035,
+saspt,u2os_rara-halotag_c156_pajfx549,data\raw\saspt_7063294\v1\u2os_rara-halotag_c156_pajfx549_region_6_7ms_trajs.csv,1,1154,-0.2271018412803975,
+saspt,u2os_rara-halotag_c156_pajfx549,data\raw\saspt_7063294\v1\u2os_rara-halotag_c156_pajfx549_region_7_7ms_trajs.csv,1,459,-0.08483245028807818,
+saspt,u2os_rara-halotag_c156_pajfx549,data\raw\saspt_7063294\v1\u2os_rara-halotag_c156_pajfx549_region_8_7ms_trajs.csv,1,1209,-0.405541875222612,
+saspt,u2os_rara-halotag_c156_pajfx549,data\raw\saspt_7063294\v1\u2os_rara-halotag_c156_pajfx549_region_9_7ms_trajs.csv,1,1233,-0.1475838326745205,
+saspt,u2os_rara-halotag_c239_pajfx549,data\raw\saspt_7063294\v1\u2os_rara-halotag_c239_pajfx549_region_0_7ms_trajs.csv,1,534,0.4098077285579454,
+saspt,u2os_rara-halotag_c239_pajfx549,data\raw\saspt_7063294\v1\u2os_rara-halotag_c239_pajfx549_region_10_7ms_trajs.csv,1,586,-0.13555828982256798,
+saspt,u2os_rara-halotag_c239_pajfx549,data\raw\saspt_7063294\v1\u2os_rara-halotag_c239_pajfx549_region_1_7ms_trajs.csv,1,1514,0.47166235625964975,
+saspt,u2os_rara-halotag_c239_pajfx549,data\raw\saspt_7063294\v1\u2os_rara-halotag_c239_pajfx549_region_2_7ms_trajs.csv,1,937,-0.4383342500267243,
+saspt,u2os_rara-halotag_c239_pajfx549,data\raw\saspt_7063294\v1\u2os_rara-halotag_c239_pajfx549_region_3_7ms_trajs.csv,1,709,-0.23993697416780754,
+saspt,u2os_rara-halotag_c239_pajfx549,data\raw\saspt_7063294\v1\u2os_rara-halotag_c239_pajfx549_region_4_7ms_trajs.csv,1,579,-0.5359159823266817,
+saspt,u2os_rara-halotag_c239_pajfx549,data\raw\saspt_7063294\v1\u2os_rara-halotag_c239_pajfx549_region_5_7ms_trajs.csv,1,588,-0.30528210294742514,
+saspt,u2os_rara-halotag_c239_pajfx549,data\raw\saspt_7063294\v1\u2os_rara-halotag_c239_pajfx549_region_6_7ms_trajs.csv,1,798,-0.23243554312367365,
+saspt,u2os_rara-halotag_c239_pajfx549,data\raw\saspt_7063294\v1\u2os_rara-halotag_c239_pajfx549_region_7_7ms_trajs.csv,1,700,0.14234384967180902,
+saspt,u2os_rara-halotag_c239_pajfx549,data\raw\saspt_7063294\v1\u2os_rara-halotag_c239_pajfx549_region_8_7ms_trajs.csv,1,432,0.1265820373956401,
+saspt,u2os_rara-halotag_c239_pajfx549,data\raw\saspt_7063294\v1\u2os_rara-halotag_c239_pajfx549_region_9_7ms_trajs.csv,1,541,0.24387756216536188,
+saspt,u2os_rara-halotag_c258_pajfx549,data\raw\saspt_7063294\v1\u2os_rara-halotag_c258_pajfx549_region_0_7ms_trajs.csv,1,2615,-0.2972438833382078,
+saspt,u2os_rara-halotag_c258_pajfx549,data\raw\saspt_7063294\v1\u2os_rara-halotag_c258_pajfx549_region_10_7ms_trajs.csv,1,2004,-0.014766536471328896,
+saspt,u2os_rara-halotag_c258_pajfx549,data\raw\saspt_7063294\v1\u2os_rara-halotag_c258_pajfx549_region_1_7ms_trajs.csv,1,2009,-0.05028679333529891,
+saspt,u2os_rara-halotag_c258_pajfx549,data\raw\saspt_7063294\v1\u2os_rara-halotag_c258_pajfx549_region_2_7ms_trajs.csv,1,1309,-0.23083305108000926,
+saspt,u2os_rara-halotag_c258_pajfx549,data\raw\saspt_7063294\v1\u2os_rara-halotag_c258_pajfx549_region_3_7ms_trajs.csv,1,2689,-0.31655333695726784,
+saspt,u2os_rara-halotag_c258_pajfx549,data\raw\saspt_7063294\v1\u2os_rara-halotag_c258_pajfx549_region_4_7ms_trajs.csv,1,1245,-0.12870101778747786,
+saspt,u2os_rara-halotag_c258_pajfx549,data\raw\saspt_7063294\v1\u2os_rara-halotag_c258_pajfx549_region_5_7ms_trajs.csv,1,999,-0.16170546252334916,
+saspt,u2os_rara-halotag_c258_pajfx549,data\raw\saspt_7063294\v1\u2os_rara-halotag_c258_pajfx549_region_6_7ms_trajs.csv,1,1156,-0.36851827236647194,
+saspt,u2os_rara-halotag_c258_pajfx549,data\raw\saspt_7063294\v1\u2os_rara-halotag_c258_pajfx549_region_7_7ms_trajs.csv,1,953,-0.2303343483541671,
+saspt,u2os_rara-halotag_c258_pajfx549,data\raw\saspt_7063294\v1\u2os_rara-halotag_c258_pajfx549_region_8_7ms_trajs.csv,1,1826,0.06218307890462418,
+saspt,u2os_rara-halotag_c258_pajfx549,data\raw\saspt_7063294\v1\u2os_rara-halotag_c258_pajfx549_region_9_7ms_trajs.csv,1,1251,-0.566367319487031,
+saspt,u2os_tfct_rara-dCTD-halotag_pajf549,data\raw\saspt_7063294\v1\u2os_tfct_rara-dCTD-halotag_pajf549_region_0_trajs.csv,1,1114,1.4065753075014873,
+saspt,u2os_tfct_rara-dCTD-halotag_pajf549,data\raw\saspt_7063294\v1\u2os_tfct_rara-dCTD-halotag_pajf549_region_10_trajs.csv,1,425,0.4562204998314936,
+saspt,u2os_tfct_rara-dCTD-halotag_pajf549,data\raw\saspt_7063294\v1\u2os_tfct_rara-dCTD-halotag_pajf549_region_1_trajs.csv,1,450,-0.3016596838237356,
+saspt,u2os_tfct_rara-dCTD-halotag_pajf549,data\raw\saspt_7063294\v1\u2os_tfct_rara-dCTD-halotag_pajf549_region_2_trajs.csv,1,180,-0.16108915922500244,
+saspt,u2os_tfct_rara-dCTD-halotag_pajf549,data\raw\saspt_7063294\v1\u2os_tfct_rara-dCTD-halotag_pajf549_region_3_trajs.csv,1,233,0.06563165978823647,
+saspt,u2os_tfct_rara-dCTD-halotag_pajf549,data\raw\saspt_7063294\v1\u2os_tfct_rara-dCTD-halotag_pajf549_region_4_trajs.csv,1,213,0.10223466193063156,
+saspt,u2os_tfct_rara-dCTD-halotag_pajf549,data\raw\saspt_7063294\v1\u2os_tfct_rara-dCTD-halotag_pajf549_region_5_trajs.csv,1,1382,0.2721759060226689,
+saspt,u2os_tfct_rara-dCTD-halotag_pajf549,data\raw\saspt_7063294\v1\u2os_tfct_rara-dCTD-halotag_pajf549_region_6_trajs.csv,1,513,0.14604610317282576,
+saspt,u2os_tfct_rara-dCTD-halotag_pajf549,data\raw\saspt_7063294\v1\u2os_tfct_rara-dCTD-halotag_pajf549_region_7_trajs.csv,1,627,0.06720963566226777,
+saspt,u2os_tfct_rara-dCTD-halotag_pajf549,data\raw\saspt_7063294\v1\u2os_tfct_rara-dCTD-halotag_pajf549_region_8_trajs.csv,1,360,-0.08060203012547244,
+saspt,u2os_tfct_rara-dCTD-halotag_pajf549,data\raw\saspt_7063294\v1\u2os_tfct_rara-dCTD-halotag_pajf549_region_9_trajs.csv,1,420,-0.07973789350080313,
+saspt,u2os_tfct_rara-dLBD-halotag_pajf646,data\raw\saspt_7063294\v1\u2os_tfct_rara-dLBD-halotag_pajf646_region_0.csv,1,1302,0.6934662627663973,
+saspt,u2os_tfct_rara-dLBD-halotag_pajf646,data\raw\saspt_7063294\v1\u2os_tfct_rara-dLBD-halotag_pajf646_region_1.csv,1,923,0.7596002666288196,
+saspt,u2os_tfct_rara-dLBD-halotag_pajf646,data\raw\saspt_7063294\v1\u2os_tfct_rara-dLBD-halotag_pajf646_region_2.csv,1,1994,-0.010483498463339624,
+saspt,u2os_tfct_rara-dLBD-halotag_pajf646,data\raw\saspt_7063294\v1\u2os_tfct_rara-dLBD-halotag_pajf646_region_3.csv,1,1227,0.8180473595510959,
+saspt,u2os_tfct_rara-dLBD-halotag_pajf646,data\raw\saspt_7063294\v1\u2os_tfct_rara-dLBD-halotag_pajf646_region_4.csv,1,1441,0.47327882148688083,
+saspt,u2os_tfct_rara-dLBD-halotag_pajf646,data\raw\saspt_7063294\v1\u2os_tfct_rara-dLBD-halotag_pajf646_region_5.csv,1,629,0.978705183667778,
+saspt,u2os_tfct_rara-dLBD-halotag_pajf646,data\raw\saspt_7063294\v1\u2os_tfct_rara-dLBD-halotag_pajf646_region_6.csv,1,1098,0.5346363084687044,
+saspt,u2os_tfct_rara-dNTD-dCTD-halotag_pajf549,data\raw\saspt_7063294\v1\u2os_tfct_rara-dNTD-dCTD-halotag_pajf549_region_0_trajs.csv,1,601,0.08665355741382971,
+saspt,u2os_tfct_rara-dNTD-dCTD-halotag_pajf549,data\raw\saspt_7063294\v1\u2os_tfct_rara-dNTD-dCTD-halotag_pajf549_region_10_trajs.csv,1,409,0.3733722029544499,
+saspt,u2os_tfct_rara-dNTD-dCTD-halotag_pajf549,data\raw\saspt_7063294\v1\u2os_tfct_rara-dNTD-dCTD-halotag_pajf549_region_11_trajs.csv,1,273,0.4544692536319889,
+saspt,u2os_tfct_rara-dNTD-dCTD-halotag_pajf549,data\raw\saspt_7063294\v1\u2os_tfct_rara-dNTD-dCTD-halotag_pajf549_region_1_trajs.csv,1,492,-0.4116503600412375,
+saspt,u2os_tfct_rara-dNTD-dCTD-halotag_pajf549,data\raw\saspt_7063294\v1\u2os_tfct_rara-dNTD-dCTD-halotag_pajf549_region_2_trajs.csv,1,173,-0.09710610986014712,
+saspt,u2os_tfct_rara-dNTD-dCTD-halotag_pajf549,data\raw\saspt_7063294\v1\u2os_tfct_rara-dNTD-dCTD-halotag_pajf549_region_3_trajs.csv,1,255,-0.0457704087144453,
+saspt,u2os_tfct_rara-dNTD-dCTD-halotag_pajf549,data\raw\saspt_7063294\v1\u2os_tfct_rara-dNTD-dCTD-halotag_pajf549_region_4_trajs.csv,1,416,0.23808616431127044,
+saspt,u2os_tfct_rara-dNTD-dCTD-halotag_pajf549,data\raw\saspt_7063294\v1\u2os_tfct_rara-dNTD-dCTD-halotag_pajf549_region_5_trajs.csv,1,236,0.1329765020836631,
+saspt,u2os_tfct_rara-dNTD-dCTD-halotag_pajf549,data\raw\saspt_7063294\v1\u2os_tfct_rara-dNTD-dCTD-halotag_pajf549_region_6_trajs.csv,1,470,0.2764358338567336,
+saspt,u2os_tfct_rara-dNTD-dCTD-halotag_pajf549,data\raw\saspt_7063294\v1\u2os_tfct_rara-dNTD-dCTD-halotag_pajf549_region_7_trajs.csv,1,286,-0.18147680762437834,
+saspt,u2os_tfct_rara-dNTD-dCTD-halotag_pajf549,data\raw\saspt_7063294\v1\u2os_tfct_rara-dNTD-dCTD-halotag_pajf549_region_8_trajs.csv,1,623,0.051051182704929296,
+saspt,u2os_tfct_rara-dNTD-dCTD-halotag_pajf549,data\raw\saspt_7063294\v1\u2os_tfct_rara-dNTD-dCTD-halotag_pajf549_region_9_trajs.csv,1,450,0.10452984960499645,
+saspt,u2os_tfct_rara-dNTD-halotag_pajf549,data\raw\saspt_7063294\v1\u2os_tfct_rara-dNTD-halotag_pajf549_region_0_trajs.csv,1,207,-0.3389023590550345,
+saspt,u2os_tfct_rara-dNTD-halotag_pajf549,data\raw\saspt_7063294\v1\u2os_tfct_rara-dNTD-halotag_pajf549_region_10_trajs.csv,1,548,0.18643110915983066,
+saspt,u2os_tfct_rara-dNTD-halotag_pajf549,data\raw\saspt_7063294\v1\u2os_tfct_rara-dNTD-halotag_pajf549_region_11_trajs.csv,1,626,0.873368297575622,
+saspt,u2os_tfct_rara-dNTD-halotag_pajf549,data\raw\saspt_7063294\v1\u2os_tfct_rara-dNTD-halotag_pajf549_region_12_trajs.csv,1,331,-0.23263068058972808,
+saspt,u2os_tfct_rara-dNTD-halotag_pajf549,data\raw\saspt_7063294\v1\u2os_tfct_rara-dNTD-halotag_pajf549_region_1_trajs.csv,1,575,0.18483129719065594,
+saspt,u2os_tfct_rara-dNTD-halotag_pajf549,data\raw\saspt_7063294\v1\u2os_tfct_rara-dNTD-halotag_pajf549_region_2_trajs.csv,1,443,0.208020289056654,
+saspt,u2os_tfct_rara-dNTD-halotag_pajf549,data\raw\saspt_7063294\v1\u2os_tfct_rara-dNTD-halotag_pajf549_region_3_trajs.csv,1,444,0.03015072900736203,
+saspt,u2os_tfct_rara-dNTD-halotag_pajf549,data\raw\saspt_7063294\v1\u2os_tfct_rara-dNTD-halotag_pajf549_region_4_trajs.csv,1,652,-0.10422714584417132,
+saspt,u2os_tfct_rara-dNTD-halotag_pajf549,data\raw\saspt_7063294\v1\u2os_tfct_rara-dNTD-halotag_pajf549_region_5_trajs.csv,1,471,0.14827595020710346,
+saspt,u2os_tfct_rara-dNTD-halotag_pajf549,data\raw\saspt_7063294\v1\u2os_tfct_rara-dNTD-halotag_pajf549_region_6_trajs.csv,1,676,-0.2255834787958248,
+saspt,u2os_tfct_rara-dNTD-halotag_pajf549,data\raw\saspt_7063294\v1\u2os_tfct_rara-dNTD-halotag_pajf549_region_7_trajs.csv,1,700,-0.1802949308811685,
+saspt,u2os_tfct_rara-dNTD-halotag_pajf549,data\raw\saspt_7063294\v1\u2os_tfct_rara-dNTD-halotag_pajf549_region_8_trajs.csv,1,444,0.3173371045024162,
+saspt,u2os_tfct_rara-dNTD-halotag_pajf549,data\raw\saspt_7063294\v1\u2os_tfct_rara-dNTD-halotag_pajf549_region_9_trajs.csv,1,465,0.2536485714449765,
+mrna,CFP-24xMS2,Data/CFP-24xMS2/006/Spots in tracks statistics_cell1.csv,006,13,-4.075681211251009,
+mrna,CFP-24xMS2,Data/CFP-24xMS2/006/Spots in tracks statistics_cell2.csv,006,16,-4.169681729777148,
+mrna,CFP-24xMS2,Data/CFP-24xMS2/007/Spots in tracks statistics_cell10.csv,007,11,-3.26695804966072,
+mrna,CFP-24xMS2,Data/CFP-24xMS2/007/Spots in tracks statistics_cell8.csv,007,10,-4.612028651387601,
+mrna,CFP-24xMS2,Data/CFP-24xMS2/007/Spots in tracks statistics_cell9.csv,007,18,-4.068432134206052,
+mrna,CFP-24xMS2,Data/CFP-24xMS2/008/Spots in tracks statistics_cell1.csv,008,11,-4.377039608720568,
+mrna,CFP-24xMS2,Data/CFP-24xMS2/008/Spots in tracks statistics_cell3.csv,008,11,-4.40837323060997,
+mrna,CFP-24xMS2,Data/CFP-24xMS2/009/Spots in tracks statistics_cell1.csv,009,10,-3.927010764407865,
+mrna,CFP-24xMS2,Data/CFP-24xMS2/009/Spots in tracks statistics_cell4.csv,009,13,-4.145635434953996,
+mrna,LacY-24xMS2,Data/LacY-24xMS2/Exp284/exp284_cell3.csv,Exp284,11,-4.035738181675989,
+mrna,LacY-24xMS2,Data/LacY-24xMS2/Exp284/exp284_cell4.csv,Exp284,16,-3.8940564908614435,
+mrna,LacY-24xMS2,Data/LacY-24xMS2/Exp289/exp289_cell1.csv,Exp289,11,-4.493853011114233,
+mrna,LacY-24xMS2,Data/LacY-24xMS2/Exp289/exp289_cell5.csv,Exp289,13,-3.5336864891233355,
+mrna,LacY-24xMS2,Data/LacY-24xMS2/Exp290/exp290_cell2.csv,Exp290,18,-4.195081193457291,
+mrna,LacY-24xMS2,Data/LacY-24xMS2/Exp290/exp290_cell3.csv,Exp290,16,-3.411266401557901,
+mrna,LacY-24xMS2,Data/LacY-24xMS2/Exp290/exp290_cell4.csv,Exp290,12,-3.019674535315897,
+mrna,LacY-24xMS2,Data/LacY-24xMS2/Exp290/exp290_cell5.csv,Exp290,12,-3.5172695715747833,
+mrna,LacY-24xMS2,Data/LacY-24xMS2/Exp290/exp290_cell7.csv,Exp290,10,-3.9503009224451757,
+mrna,LacY-24xMS2,Data/LacY-24xMS2/exp305/exp305_cell2.csv,exp305,11,-4.5433421098482425,
+mrna,LacY-24xMS2,Data/LacY-24xMS2/exp308/exp308_cell1.csv,exp308,13,-4.760035848943569,
+mrna,LacY-24xMS2,Data/LacY-24xMS2/exp308/exp308_cell2.csv,exp308,10,-4.218440476192308,
+mrna,LacY-24xMS2,Data/LacY-24xMS2/exp309/exp309_cell2.csv,exp309,12,-5.27455358599527,
+mrna,LacY-24xMS2,Data/LacY-24xMS2/exp309/exp309_cell5.csv,exp309,12,-4.054560333111376,
+mrna,Tsr-24xMS2 A22_cytoskeleton_inhibitor,Data/Tsr-24xMS2 A22_cytoskeleton_inhibitor/CHR_007/cell2.csv,CHR_007,16,-3.8763091514656747,
+mrna,Tsr-24xMS2 A22_cytoskeleton_inhibitor,Data/Tsr-24xMS2 A22_cytoskeleton_inhibitor/CHR_007/cell3.csv,CHR_007,16,-4.632543339776388,
+mrna,Tsr-24xMS2 A22_cytoskeleton_inhibitor,Data/Tsr-24xMS2 A22_cytoskeleton_inhibitor/CHR_007/cell4.csv,CHR_007,22,-5.127301796653823,
+mrna,Tsr-24xMS2 A22_cytoskeleton_inhibitor,Data/Tsr-24xMS2 A22_cytoskeleton_inhibitor/CHR_007/cell5.csv,CHR_007,25,-4.400010600340763,
+mrna,Tsr-24xMS2 A22_cytoskeleton_inhibitor,Data/Tsr-24xMS2 A22_cytoskeleton_inhibitor/CHR_007/cell6.csv,CHR_007,26,-4.375268705240002,
+mrna,Tsr-24xMS2 A22_cytoskeleton_inhibitor,Data/Tsr-24xMS2 A22_cytoskeleton_inhibitor/CHR_007/cell7.csv,CHR_007,19,-4.774277858018283,
+mrna,Tsr-24xMS2 A22_cytoskeleton_inhibitor,Data/Tsr-24xMS2 A22_cytoskeleton_inhibitor/CHR_007/cell8.csv,CHR_007,31,-4.748169343389665,
+mrna,Tsr-24xMS2 A22_cytoskeleton_inhibitor,Data/Tsr-24xMS2 A22_cytoskeleton_inhibitor/Exp5/2017-Jan-005-cell1.csv,Exp5,38,-4.6654323532291,
+mrna,Tsr-24xMS2 A22_cytoskeleton_inhibitor,Data/Tsr-24xMS2 A22_cytoskeleton_inhibitor/Exp5/2017-Jan-005-cell10.csv,Exp5,33,-5.119925883194509,
+mrna,Tsr-24xMS2 A22_cytoskeleton_inhibitor,Data/Tsr-24xMS2 A22_cytoskeleton_inhibitor/Exp5/2017-Jan-005-cell11.csv,Exp5,23,-5.177038705655675,
+mrna,Tsr-24xMS2 A22_cytoskeleton_inhibitor,Data/Tsr-24xMS2 A22_cytoskeleton_inhibitor/Exp5/2017-Jan-005-cell2.csv,Exp5,39,-4.482183354874599,
+mrna,Tsr-24xMS2 A22_cytoskeleton_inhibitor,Data/Tsr-24xMS2 A22_cytoskeleton_inhibitor/Exp5/2017-Jan-005-cell3.csv,Exp5,16,-4.304752094021439,
+mrna,Tsr-24xMS2 A22_cytoskeleton_inhibitor,Data/Tsr-24xMS2 A22_cytoskeleton_inhibitor/Exp5/2017-Jan-005-cell4.csv,Exp5,14,-4.524752795900125,
+mrna,Tsr-24xMS2 A22_cytoskeleton_inhibitor,Data/Tsr-24xMS2 A22_cytoskeleton_inhibitor/Exp5/2017-Jan-005-cell5.csv,Exp5,27,-4.183572215386127,
+mrna,Tsr-24xMS2 A22_cytoskeleton_inhibitor,Data/Tsr-24xMS2 A22_cytoskeleton_inhibitor/Exp5/2017-Jan-005-cell6.csv,Exp5,16,-4.520705686024199,
+mrna,Tsr-24xMS2 A22_cytoskeleton_inhibitor,Data/Tsr-24xMS2 A22_cytoskeleton_inhibitor/Exp5/2017-Jan-005-cell7.csv,Exp5,22,-4.863836741383458,
+mrna,Tsr-24xMS2 A22_cytoskeleton_inhibitor,Data/Tsr-24xMS2 A22_cytoskeleton_inhibitor/Exp5/2017-Jan-005-cell8.csv,Exp5,37,-4.673245990993886,
+mrna,Tsr-24xMS2 A22_cytoskeleton_inhibitor,Data/Tsr-24xMS2 A22_cytoskeleton_inhibitor/Exp5/2017-Jan-005-cell9.csv,Exp5,22,-4.651850940022455,
+mrna,Tsr-24xMS2 A22_cytoskeleton_inhibitor,Data/Tsr-24xMS2 A22_cytoskeleton_inhibitor/Exp6/2017-Jan-006-cell1.csv,Exp6,18,-4.502823263981586,
+mrna,Tsr-24xMS2 A22_cytoskeleton_inhibitor,Data/Tsr-24xMS2 A22_cytoskeleton_inhibitor/Exp6/2017-Jan-006-cell10.csv,Exp6,16,-4.588483401244233,
+mrna,Tsr-24xMS2 A22_cytoskeleton_inhibitor,Data/Tsr-24xMS2 A22_cytoskeleton_inhibitor/Exp6/2017-Jan-006-cell11.csv,Exp6,13,-5.571462003701485,
+mrna,Tsr-24xMS2 A22_cytoskeleton_inhibitor,Data/Tsr-24xMS2 A22_cytoskeleton_inhibitor/Exp6/2017-Jan-006-cell12.csv,Exp6,12,-5.1856240497581085,
+mrna,Tsr-24xMS2 A22_cytoskeleton_inhibitor,Data/Tsr-24xMS2 A22_cytoskeleton_inhibitor/Exp6/2017-Jan-006-cell13.csv,Exp6,20,-5.00961814397898,
+mrna,Tsr-24xMS2 A22_cytoskeleton_inhibitor,Data/Tsr-24xMS2 A22_cytoskeleton_inhibitor/Exp6/2017-Jan-006-cell14.csv,Exp6,18,-5.040663303419851,
+mrna,Tsr-24xMS2 A22_cytoskeleton_inhibitor,Data/Tsr-24xMS2 A22_cytoskeleton_inhibitor/Exp6/2017-Jan-006-cell15.csv,Exp6,32,-5.051611381652007,
+mrna,Tsr-24xMS2 A22_cytoskeleton_inhibitor,Data/Tsr-24xMS2 A22_cytoskeleton_inhibitor/Exp6/2017-Jan-006-cell2.csv,Exp6,17,-4.464829628562364,
+mrna,Tsr-24xMS2 A22_cytoskeleton_inhibitor,Data/Tsr-24xMS2 A22_cytoskeleton_inhibitor/Exp6/2017-Jan-006-cell3.csv,Exp6,14,-4.5217775699473615,
+mrna,Tsr-24xMS2 A22_cytoskeleton_inhibitor,Data/Tsr-24xMS2 A22_cytoskeleton_inhibitor/Exp6/2017-Jan-006-cell4.csv,Exp6,14,-4.686666346620021,
+mrna,Tsr-24xMS2 A22_cytoskeleton_inhibitor,Data/Tsr-24xMS2 A22_cytoskeleton_inhibitor/Exp6/2017-Jan-006-cell5.csv,Exp6,22,-4.852640774156351,
+mrna,Tsr-24xMS2 A22_cytoskeleton_inhibitor,Data/Tsr-24xMS2 A22_cytoskeleton_inhibitor/Exp6/2017-Jan-006-cell6.csv,Exp6,19,-4.9923596818450235,
+mrna,Tsr-24xMS2 A22_cytoskeleton_inhibitor,Data/Tsr-24xMS2 A22_cytoskeleton_inhibitor/Exp6/2017-Jan-006-cell7.csv,Exp6,29,-4.18107642466088,
+mrna,Tsr-24xMS2 A22_cytoskeleton_inhibitor,Data/Tsr-24xMS2 A22_cytoskeleton_inhibitor/Exp6/2017-Jan-006-cell8.csv,Exp6,27,-4.129142105147955,
+mrna,Tsr-24xMS2 A22_cytoskeleton_inhibitor,Data/Tsr-24xMS2 A22_cytoskeleton_inhibitor/Exp6/2017-Jan-006-cell9.csv,Exp6,23,-4.495225774315623,
+mrna,Tsr-24xMS2 A22_cytoskeleton_inhibitor,Data/Tsr-24xMS2 A22_cytoskeleton_inhibitor/Exp7/2017-Jan-007-cell1.csv,Exp7,25,-5.4806339554958905,
+mrna,Tsr-24xMS2 A22_cytoskeleton_inhibitor,Data/Tsr-24xMS2 A22_cytoskeleton_inhibitor/Exp7/2017-Jan-007-cell10.csv,Exp7,24,-5.072254219710076,
+mrna,Tsr-24xMS2 A22_cytoskeleton_inhibitor,Data/Tsr-24xMS2 A22_cytoskeleton_inhibitor/Exp7/2017-Jan-007-cell11.csv,Exp7,32,-4.882795234489349,
+mrna,Tsr-24xMS2 A22_cytoskeleton_inhibitor,Data/Tsr-24xMS2 A22_cytoskeleton_inhibitor/Exp7/2017-Jan-007-cell12.csv,Exp7,24,-3.9855659200383697,
+mrna,Tsr-24xMS2 A22_cytoskeleton_inhibitor,Data/Tsr-24xMS2 A22_cytoskeleton_inhibitor/Exp7/2017-Jan-007-cell2.csv,Exp7,13,-4.471647311023497,
+mrna,Tsr-24xMS2 A22_cytoskeleton_inhibitor,Data/Tsr-24xMS2 A22_cytoskeleton_inhibitor/Exp7/2017-Jan-007-cell3.csv,Exp7,18,-4.677187075103843,
+mrna,Tsr-24xMS2 A22_cytoskeleton_inhibitor,Data/Tsr-24xMS2 A22_cytoskeleton_inhibitor/Exp7/2017-Jan-007-cell4.csv,Exp7,14,-4.605782187519816,
+mrna,Tsr-24xMS2 A22_cytoskeleton_inhibitor,Data/Tsr-24xMS2 A22_cytoskeleton_inhibitor/Exp7/2017-Jan-007-cell5.csv,Exp7,43,-4.978772921970648,
+mrna,Tsr-24xMS2 A22_cytoskeleton_inhibitor,Data/Tsr-24xMS2 A22_cytoskeleton_inhibitor/Exp7/2017-Jan-007-cell6.csv,Exp7,26,-4.540968771397352,
+mrna,Tsr-24xMS2 A22_cytoskeleton_inhibitor,Data/Tsr-24xMS2 A22_cytoskeleton_inhibitor/Exp7/2017-Jan-007-cell7.csv,Exp7,26,-5.363415296163597,
+mrna,Tsr-24xMS2 A22_cytoskeleton_inhibitor,Data/Tsr-24xMS2 A22_cytoskeleton_inhibitor/Exp7/2017-Jan-007-cell8.csv,Exp7,18,-5.095801508591126,
+mrna,Tsr-24xMS2 A22_cytoskeleton_inhibitor,Data/Tsr-24xMS2 A22_cytoskeleton_inhibitor/Exp7/2017-Jan-007-cell9.csv,Exp7,44,-4.093153156463762,
+mrna,Tsr-24xMS2 A22_cytoskeleton_inhibitor,Data/Tsr-24xMS2 A22_cytoskeleton_inhibitor/Exp8/2017-Jan-008-cell1.csv,Exp8,24,-5.13440630570225,
+mrna,Tsr-24xMS2 A22_cytoskeleton_inhibitor,Data/Tsr-24xMS2 A22_cytoskeleton_inhibitor/Exp8/2017-Jan-008-cell10.csv,Exp8,34,-4.314986699812274,
+mrna,Tsr-24xMS2 A22_cytoskeleton_inhibitor,Data/Tsr-24xMS2 A22_cytoskeleton_inhibitor/Exp8/2017-Jan-008-cell11.csv,Exp8,20,-4.7973220253972775,
+mrna,Tsr-24xMS2 A22_cytoskeleton_inhibitor,Data/Tsr-24xMS2 A22_cytoskeleton_inhibitor/Exp8/2017-Jan-008-cell12.csv,Exp8,23,-5.420064016081237,
+mrna,Tsr-24xMS2 A22_cytoskeleton_inhibitor,Data/Tsr-24xMS2 A22_cytoskeleton_inhibitor/Exp8/2017-Jan-008-cell13.csv,Exp8,16,-4.693711470530134,
+mrna,Tsr-24xMS2 A22_cytoskeleton_inhibitor,Data/Tsr-24xMS2 A22_cytoskeleton_inhibitor/Exp8/2017-Jan-008-cell14.csv,Exp8,26,-5.055022689650517,
+mrna,Tsr-24xMS2 A22_cytoskeleton_inhibitor,Data/Tsr-24xMS2 A22_cytoskeleton_inhibitor/Exp8/2017-Jan-008-cell15.csv,Exp8,30,-4.465824197024004,
+mrna,Tsr-24xMS2 A22_cytoskeleton_inhibitor,Data/Tsr-24xMS2 A22_cytoskeleton_inhibitor/Exp8/2017-Jan-008-cell16.csv,Exp8,16,-3.763869493480458,
+mrna,Tsr-24xMS2 A22_cytoskeleton_inhibitor,Data/Tsr-24xMS2 A22_cytoskeleton_inhibitor/Exp8/2017-Jan-008-cell2.csv,Exp8,23,-5.055599803310106,
+mrna,Tsr-24xMS2 A22_cytoskeleton_inhibitor,Data/Tsr-24xMS2 A22_cytoskeleton_inhibitor/Exp8/2017-Jan-008-cell3.csv,Exp8,23,-4.508065764055174,
+mrna,Tsr-24xMS2 A22_cytoskeleton_inhibitor,Data/Tsr-24xMS2 A22_cytoskeleton_inhibitor/Exp8/2017-Jan-008-cell4.csv,Exp8,23,-4.392222005766244,
+mrna,Tsr-24xMS2 A22_cytoskeleton_inhibitor,Data/Tsr-24xMS2 A22_cytoskeleton_inhibitor/Exp8/2017-Jan-008-cell5.csv,Exp8,32,-5.352079661148881,
+mrna,Tsr-24xMS2 A22_cytoskeleton_inhibitor,Data/Tsr-24xMS2 A22_cytoskeleton_inhibitor/Exp8/2017-Jan-008-cell6.csv,Exp8,27,-5.132151720230552,
+mrna,Tsr-24xMS2 A22_cytoskeleton_inhibitor,Data/Tsr-24xMS2 A22_cytoskeleton_inhibitor/Exp8/2017-Jan-008-cell7.csv,Exp8,15,-4.912571689411048,
+mrna,Tsr-24xMS2 A22_cytoskeleton_inhibitor,Data/Tsr-24xMS2 A22_cytoskeleton_inhibitor/Exp8/2017-Jan-008-cell8.csv,Exp8,35,-4.653129433795386,
+mrna,Tsr-24xMS2 A22_cytoskeleton_inhibitor,Data/Tsr-24xMS2 A22_cytoskeleton_inhibitor/Exp8/2017-Jan-008-cell9.csv,Exp8,18,-4.893981311676046,
+mrna,Tsr-24xMS2,Data/Tsr-24xMS2/2015_april_10/april 10 cell 1 Spots in tracks statistics.csv,2015_april_10,46,-4.960346836361907,
+mrna,Tsr-24xMS2,Data/Tsr-24xMS2/2015_april_10/april 10 cell 10 Spots in tracks statistics.csv,2015_april_10,19,-4.560935596078314,
+mrna,Tsr-24xMS2,Data/Tsr-24xMS2/2015_april_10/april 10 cell 11 Spots in tracks statistics.csv,2015_april_10,16,-4.899564340749082,
+mrna,Tsr-24xMS2,Data/Tsr-24xMS2/2015_april_10/april 10 cell 2 Spots in tracks statistics.csv,2015_april_10,26,-4.870912322350781,
+mrna,Tsr-24xMS2,Data/Tsr-24xMS2/2015_april_10/april 10 cell 3 Spots in tracks statistics.csv,2015_april_10,33,-4.870685347091134,
+mrna,Tsr-24xMS2,Data/Tsr-24xMS2/2015_april_10/april 10 cell 4 Spots in tracks statistics.csv,2015_april_10,14,-4.4558757450417374,
+mrna,Tsr-24xMS2,Data/Tsr-24xMS2/2015_april_10/april 10 cell 5 Spots in tracks statistics.csv,2015_april_10,31,-4.696418076931385,
+mrna,Tsr-24xMS2,Data/Tsr-24xMS2/2015_april_10/april 10 cell 6 Spots in tracks statistics.csv,2015_april_10,12,-4.140912736345656,
+mrna,Tsr-24xMS2,Data/Tsr-24xMS2/2015_april_10/april 10 cell 7 Spots in tracks statistics.csv,2015_april_10,46,-4.465034145807636,
+mrna,Tsr-24xMS2,Data/Tsr-24xMS2/2015_april_10/april 10 cell 8 Spots in tracks statistics.csv,2015_april_10,19,-5.40943624444765,
+mrna,Tsr-24xMS2,Data/Tsr-24xMS2/2015_april_10/april 10 cell 9 Spots in tracks statistics.csv,2015_april_10,18,-4.939264030471417,
+mrna,Tsr-24xMS2,Data/Tsr-24xMS2/2015_april_11/april 11 cell 1 Spots in tracks statistics.csv,2015_april_11,51,-5.020300651285732,
+mrna,Tsr-24xMS2,Data/Tsr-24xMS2/2015_april_11/april 11 cell 2 Spots in tracks statistics.csv,2015_april_11,46,-4.567963416572881,
+mrna,Tsr-24xMS2,Data/Tsr-24xMS2/2015_april_11/april 11 cell 3 Spots in tracks statistics.csv,2015_april_11,38,-5.108491759658648,
+mrna,Tsr-24xMS2,Data/Tsr-24xMS2/2015_april_11/april 11 cell 4 Spots in tracks statistics.csv,2015_april_11,34,-5.219836303491149,
+mrna,Tsr-24xMS2,Data/Tsr-24xMS2/2015_april_11/april 11 cell 5 Spots in tracks statistics.csv,2015_april_11,13,-4.873990883288447,
+mrna,Tsr-24xMS2,Data/Tsr-24xMS2/2015_april_11/april 11 cell 6 Spots in tracks statistics.csv,2015_april_11,25,-4.851411811203844,
+mrna,Tsr-24xMS2,Data/Tsr-24xMS2/2015_april_11/april 11 cell 7 Spots in tracks statistics.csv,2015_april_11,16,-4.86317586661616,
+mrna,Tsr-24xMS2,Data/Tsr-24xMS2/2015_april_11/april 11 cell 8 Spots in tracks statistics.csv,2015_april_11,16,-4.895071959104418,
+mrna,Tsr-24xMS2,Data/Tsr-24xMS2/2015_april_5/april 5 cell 1 Spots in tracks statistics.csv,2015_april_5,72,-4.672534570600862,
+mrna,Tsr-24xMS2,Data/Tsr-24xMS2/2015_april_5/april 5 cell 2 Spots in tracks statistics.csv,2015_april_5,41,-4.3511099093200345,
+mrna,Tsr-24xMS2,Data/Tsr-24xMS2/2015_april_5/april 5 cell 3 Spots in tracks statistics.csv,2015_april_5,29,-4.23603063284596,
+mrna,Tsr-24xMS2,Data/Tsr-24xMS2/2015_april_5/april 5 cell 4 Spots in tracks statistics.csv,2015_april_5,24,-4.647225687257962,
+mrna,Tsr-24xMS2,Data/Tsr-24xMS2/2015_april_5/april 5 cell 5 Spots in tracks statistics.csv,2015_april_5,27,-4.922389816649737,
+mrna,Tsr-24xMS2,Data/Tsr-24xMS2/2015_april_5/april 5 cell 6 Spots in tracks statistics.csv,2015_april_5,24,-5.646261313532849,
+mrna,Tsr-24xMS2,Data/Tsr-24xMS2/2015_april_5/april 5 cell 7 Spots in tracks statistics.csv,2015_april_5,24,-5.438947771981766,
+mrna,Tsr-24xMS2,Data/Tsr-24xMS2/2015_april_5/april 5 cell 8 Spots in tracks statistics.csv,2015_april_5,30,-4.886601627158507,
+mrna,Tsr-24xMS2,Data/Tsr-24xMS2/2015_april_7/april 7 cell 1 Spots in tracks statistics.csv,2015_april_7,32,-4.954332058279914,
+mrna,Tsr-24xMS2,Data/Tsr-24xMS2/2015_april_7/april 7 cell 10 Spots in tracks statistics.csv,2015_april_7,16,-4.7306163404929045,
+mrna,Tsr-24xMS2,Data/Tsr-24xMS2/2015_april_7/april 7 cell 2 Spots in tracks statistics.csv,2015_april_7,25,-4.801753398112254,
+mrna,Tsr-24xMS2,Data/Tsr-24xMS2/2015_april_7/april 7 cell 3 Spots in tracks statistics.csv,2015_april_7,23,-4.796369461927867,
+mrna,Tsr-24xMS2,Data/Tsr-24xMS2/2015_april_7/april 7 cell 4 Spots in tracks statistics.csv,2015_april_7,16,-4.886117857702283,
+mrna,Tsr-24xMS2,Data/Tsr-24xMS2/2015_april_7/april 7 cell 5 Spots in tracks statistics.csv,2015_april_7,40,-5.148282850552981,
+mrna,Tsr-24xMS2,Data/Tsr-24xMS2/2015_april_7/april 7 cell 6 Spots in tracks statistics.csv,2015_april_7,56,-4.465433287977023,
+mrna,Tsr-24xMS2,Data/Tsr-24xMS2/2015_april_7/april 7 cell 7 Spots in tracks statistics.csv,2015_april_7,11,-4.030955784808084,
+mrna,Tsr-24xMS2,Data/Tsr-24xMS2/2015_april_7/april 7 cell 8 Spots in tracks statistics.csv,2015_april_7,12,-4.847240902719512,
+mrna,Tsr-24xMS2,Data/Tsr-24xMS2/2015_april_7/april 7 cell 9 Spots in tracks statistics.csv,2015_april_7,19,-4.97710024619618,
+mrna,Tsr-24xMS2,Data/Tsr-24xMS2/2015_april_8/april 8 cell 1 Spots in tracks statistics.csv,2015_april_8,39,-4.848152477094936,
+mrna,Tsr-24xMS2,Data/Tsr-24xMS2/2015_april_8/april 8 cell 10 Spots in tracks statistics.csv,2015_april_8,31,-4.301710130010782,
+mrna,Tsr-24xMS2,Data/Tsr-24xMS2/2015_april_8/april 8 cell 2 Spots in tracks statistics.csv,2015_april_8,41,-4.832010839025532,
+mrna,Tsr-24xMS2,Data/Tsr-24xMS2/2015_april_8/april 8 cell 3 Spots in tracks statistics.csv,2015_april_8,44,-5.209228739503326,
+mrna,Tsr-24xMS2,Data/Tsr-24xMS2/2015_april_8/april 8 cell 4 Spots in tracks statistics.csv,2015_april_8,32,-4.565486760122189,
+mrna,Tsr-24xMS2,Data/Tsr-24xMS2/2015_april_8/april 8 cell 5 Spots in tracks statistics.csv,2015_april_8,24,-5.261695545577946,
+mrna,Tsr-24xMS2,Data/Tsr-24xMS2/2015_april_8/april 8 cell 6 Spots in tracks statistics.csv,2015_april_8,15,-4.69385811183307,
+mrna,Tsr-24xMS2,Data/Tsr-24xMS2/2015_april_8/april 8 cell 8 Spots in tracks statistics.csv,2015_april_8,28,-4.7747796321349005,
+mrna,Tsr-24xMS2,Data/Tsr-24xMS2/2015_april_8/april 8 cell 9 Spots in tracks statistics.csv,2015_april_8,46,-4.7025645484363725,
+mrna,Tsr-24xMS2,Data/Tsr-24xMS2/2015_april_9/april 9 cell 1 Spots in tracks statistics.csv,2015_april_9,15,-4.694239087530994,
+mrna,Tsr-24xMS2,Data/Tsr-24xMS2/2015_april_9/april 9 cell 2 Spots in tracks statistics.csv,2015_april_9,23,-4.225064609405789,
+mrna,Tsr-24xMS2,Data/Tsr-24xMS2/2015_april_9/april 9 cell 3 Spots in tracks statistics.csv,2015_april_9,21,-4.704635594654401,
+mrna,Tsr-24xMS2,Data/Tsr-24xMS2/2015_april_9/april 9 cell 4 Spots in tracks statistics.csv,2015_april_9,16,-4.748188410660044,
+mrna,Tsr-24xMS2,Data/Tsr-24xMS2/2015_april_9/april 9 cell 5 Spots in tracks statistics.csv,2015_april_9,29,-4.9060795336780405,
+mrna,Tsr-24xMS2,Data/Tsr-24xMS2/2015_april_9/april 9 cell 6 Spots in tracks statistics.csv,2015_april_9,20,-5.096027245878689,
+mrna,Tsr-24xMS2,Data/Tsr-24xMS2/2016_jan_3/jan 3 cell 1 Spots in tracks statistics.csv,2016_jan_3,13,-5.010427902495819,
+mrna,Tsr-24xMS2,Data/Tsr-24xMS2/2016_jan_3/jan 3 cell 2 Spots in tracks statistics.csv,2016_jan_3,24,-5.098450336038781,
+mrna,Tsr-24xMS2,Data/Tsr-24xMS2/2016_jan_3/jan 3 cell 3 Spots in tracks statistics.csv,2016_jan_3,27,-4.495698768512099,
+mrna,Tsr-24xMS2,Data/Tsr-24xMS2/2016_jan_3/jan 3 cell 5 Spots in tracks statistics.csv,2016_jan_3,13,-4.666784946412492,
+mrna,Tsr-24xMS2,Data/Tsr-24xMS2/2016_jan_3/jan 3 cell 6 Spots in tracks statistics.csv,2016_jan_3,13,-5.037965419778096,
+mrna,Tsr-24xMS2,Data/Tsr-24xMS2/2016_jan_3/jan 3 cell 7 Spots in tracks statistics.csv,2016_jan_3,18,-4.809166993614654,
+mrna,Tsr-24xMS2,Data/Tsr-24xMS2/2016_jan_3/jan 3 cell 8 Spots in tracks statistics.csv,2016_jan_3,14,-4.657761463094043,
+mrna,Tsr-24xMS2,Data/Tsr-24xMS2/2016_jan_7/jan 7 cell 1 Spots in tracks statistics.csv,2016_jan_7,42,-4.815081327988447,
+mrna,Tsr-24xMS2,Data/Tsr-24xMS2/2016_jan_7/jan 7 cell 10 Spots in tracks statistics.csv,2016_jan_7,16,-4.9072712369553635,
+mrna,Tsr-24xMS2,Data/Tsr-24xMS2/2016_jan_7/jan 7 cell 11 Spots in tracks statistics.csv,2016_jan_7,40,-4.584899230173823,
+mrna,Tsr-24xMS2,Data/Tsr-24xMS2/2016_jan_7/jan 7 cell 12 Spots in tracks statistics.csv,2016_jan_7,22,-4.755339656829489,
+mrna,Tsr-24xMS2,Data/Tsr-24xMS2/2016_jan_7/jan 7 cell 13 Spots in tracks statistics.csv,2016_jan_7,29,-4.260030188972782,
+mrna,Tsr-24xMS2,Data/Tsr-24xMS2/2016_jan_7/jan 7 cell 2 Spots in tracks statistics.csv,2016_jan_7,19,-5.169015950163679,
+mrna,Tsr-24xMS2,Data/Tsr-24xMS2/2016_jan_7/jan 7 cell 3 Spots in tracks statistics.csv,2016_jan_7,18,-4.625213233386702,
+mrna,Tsr-24xMS2,Data/Tsr-24xMS2/2016_jan_7/jan 7 cell 4 Spots in tracks statistics.csv,2016_jan_7,28,-5.098067658388062,
+mrna,Tsr-24xMS2,Data/Tsr-24xMS2/2016_jan_7/jan 7 cell 6 Spots in tracks statistics.csv,2016_jan_7,36,-5.118605982803231,
+mrna,Tsr-24xMS2,Data/Tsr-24xMS2/2016_jan_7/jan 7 cell 7 Spots in tracks statistics.csv,2016_jan_7,23,-4.142134495430409,
+mrna,Tsr-24xMS2,Data/Tsr-24xMS2/2016_jan_7/jan 7 cell 8 Spots in tracks statistics.csv,2016_jan_7,48,-4.943915794749643,
+mrna,Tsr-24xMS2,Data/Tsr-24xMS2/2016_jan_7/jan 7 cell 9 Spots in tracks statistics.csv,2016_jan_7,38,-4.498496704391796,
+mrna,Tsr-24xMS2,Data/Tsr-24xMS2/CHR02/cell6.csv,CHR02,11,-5.531264203533431,
+mrna,Tsr-24xMS2_Rifampicin,Data/Tsr-24xMS2_Rifampicin/2017_july_20_2/2017-july-20_cell1.csv,2017_july_20_2,16,-3.454166184312939,2017_july_20
+mrna,Tsr-24xMS2_Rifampicin,Data/Tsr-24xMS2_Rifampicin/2017_july_20_2/2017-july-20_cell10.csv,2017_july_20_2,17,-3.236008195182105,2017_july_20
+mrna,Tsr-24xMS2_Rifampicin,Data/Tsr-24xMS2_Rifampicin/2017_july_20_2/2017-july-20_cell11.csv,2017_july_20_2,19,-4.123416409779651,2017_july_20
+mrna,Tsr-24xMS2_Rifampicin,Data/Tsr-24xMS2_Rifampicin/2017_july_20_2/2017-july-20_cell12.csv,2017_july_20_2,20,-3.7041336789287507,2017_july_20
+mrna,Tsr-24xMS2_Rifampicin,Data/Tsr-24xMS2_Rifampicin/2017_july_20_2/2017-july-20_cell13.csv,2017_july_20_2,30,-4.866382136637933,2017_july_20
+mrna,Tsr-24xMS2_Rifampicin,Data/Tsr-24xMS2_Rifampicin/2017_july_20_2/2017-july-20_cell14.csv,2017_july_20_2,20,-3.113931041615724,2017_july_20
+mrna,Tsr-24xMS2_Rifampicin,Data/Tsr-24xMS2_Rifampicin/2017_july_20_2/2017-july-20_cell16.csv,2017_july_20_2,12,-4.7382653518136655,2017_july_20
+mrna,Tsr-24xMS2_Rifampicin,Data/Tsr-24xMS2_Rifampicin/2017_july_20_2/2017-july-20_cell2.csv,2017_july_20_2,16,-3.7753200885564935,2017_july_20
+mrna,Tsr-24xMS2_Rifampicin,Data/Tsr-24xMS2_Rifampicin/2017_july_20_2/2017-july-20_cell3.csv,2017_july_20_2,29,-4.028366462871073,2017_july_20
+mrna,Tsr-24xMS2_Rifampicin,Data/Tsr-24xMS2_Rifampicin/2017_july_20_2/2017-july-20_cell4.csv,2017_july_20_2,11,-5.369939115650988,2017_july_20
+mrna,Tsr-24xMS2_Rifampicin,Data/Tsr-24xMS2_Rifampicin/2017_july_20_2/2017-july-20_cell7.csv,2017_july_20_2,18,-4.787023271461539,2017_july_20
+mrna,Tsr-24xMS2_Rifampicin,Data/Tsr-24xMS2_Rifampicin/2017_july_20_2/2017-july-20_cell8.csv,2017_july_20_2,13,-5.1860732617911784,2017_july_20
+mrna,Tsr-24xMS2_Rifampicin,Data/Tsr-24xMS2_Rifampicin/2017_july_20_3/2017-july-20_003_cell10.csv,2017_july_20_3,10,-4.247426876482876,2017_july_20
+mrna,Tsr-24xMS2_Rifampicin,Data/Tsr-24xMS2_Rifampicin/2017_july_20_3/2017-july-20_003_cell11.csv,2017_july_20_3,11,-3.052520124319079,2017_july_20
+mrna,Tsr-24xMS2_Rifampicin,Data/Tsr-24xMS2_Rifampicin/2017_july_20_3/2017-july-20_003_cell17.csv,2017_july_20_3,10,-3.183980556059842,2017_july_20
+mrna,Tsr-24xMS2_Rifampicin,Data/Tsr-24xMS2_Rifampicin/2017_july_20_3/2017-july-20_003_cell18.csv,2017_july_20_3,10,-5.83012234856248,2017_july_20
+mrna,Tsr-24xMS2_Rifampicin,Data/Tsr-24xMS2_Rifampicin/2017_july_20_3/2017-july-20_003_cell20.csv,2017_july_20_3,19,-3.3284227745993715,2017_july_20
+mrna,Tsr-24xMS2_Rifampicin,Data/Tsr-24xMS2_Rifampicin/2017_july_20_3/2017-july-20_003_cell23.csv,2017_july_20_3,25,-4.328725894069882,2017_july_20
+mrna,Tsr-24xMS2_Rifampicin,Data/Tsr-24xMS2_Rifampicin/2017_july_20_3/2017-july-20_003_cell24.csv,2017_july_20_3,16,-3.103065321829699,2017_july_20
+mrna,Tsr-24xMS2_Rifampicin,Data/Tsr-24xMS2_Rifampicin/2017_july_20_3/2017-july-20_003_cell25.csv,2017_july_20_3,16,-3.08636446374763,2017_july_20
+mrna,Tsr-24xMS2_Rifampicin,Data/Tsr-24xMS2_Rifampicin/2017_july_20_3/2017-july-20_003_cell27.csv,2017_july_20_3,11,-3.028447672993417,2017_july_20
+mrna,Tsr-24xMS2_Rifampicin,Data/Tsr-24xMS2_Rifampicin/2017_july_20_3/2017-july-20_003_cell29.csv,2017_july_20_3,10,-4.675769193353473,2017_july_20
+mrna,Tsr-24xMS2_Rifampicin,Data/Tsr-24xMS2_Rifampicin/2017_july_20_3/2017-july-20_003_cell4.csv,2017_july_20_3,10,-3.7280473719342773,2017_july_20
+mrna,Tsr-24xMS2_Rifampicin,Data/Tsr-24xMS2_Rifampicin/2017_july_20_3/2017-july-20_003_cell7.csv,2017_july_20_3,15,-3.591290132714503,2017_july_20
+mrna,Tsr-24xMS2_Rifampicin,Data/Tsr-24xMS2_Rifampicin/2017_july_20_3/2017-july-20_003_cell8.csv,2017_july_20_3,13,-3.1809785129061323,2017_july_20
+mrna,Tsr-24xMS2_Rifampicin,Data/Tsr-24xMS2_Rifampicin/2017_july_20_4/2017-july-20_004-cell12.csv,2017_july_20_4,10,-3.2081637771954243,2017_july_20
+mrna,Tsr-24xMS2_Rifampicin,Data/Tsr-24xMS2_Rifampicin/2017_july_20_4/2017-july-20_004-cell14.csv,2017_july_20_4,12,-5.070564668606763,2017_july_20
+mrna,Tsr-24xMS2_Rifampicin,Data/Tsr-24xMS2_Rifampicin/2017_july_20_4/2017-july-20_004-cell9.csv,2017_july_20_4,15,-2.910542667021901,2017_july_20
+mrna,Tsr-24xMS2_Rifampicin,Data/Tsr-24xMS2_Rifampicin/2017_july_24_1/2017-july-24_001_cell4.csv,2017_july_24_1,10,-4.249997978314016,2017_july_24
+mrna,Tsr-24xMS2_Rifampicin,Data/Tsr-24xMS2_Rifampicin/2017_july_24_1/2017-july-24_001_cell5.csv,2017_july_24_1,10,-4.736150804340207,2017_july_24
+mrna,Tsr-24xMS2_no_cardiolipin,Data/Tsr-24xMS2_no_cardiolipin/2016_feb_4/2016-feb-004-cell4.csv,2016_feb_4,12,-6.591268745595754,
+mrna,Tsr-24xMS2_no_cardiolipin,Data/Tsr-24xMS2_no_cardiolipin/2016_feb_4/2016-feb-004-cell5.csv,2016_feb_4,15,-4.335766506222784,
+mrna,Tsr-24xMS2_no_cardiolipin,Data/Tsr-24xMS2_no_cardiolipin/2016_feb_5/2016-feb-005-cell1.csv,2016_feb_5,10,-3.6175206551056194,
+mrna,Tsr-24xMS2_no_cardiolipin,Data/Tsr-24xMS2_no_cardiolipin/2016_feb_exp2/2016-feb-exp002-cell1.csv,2016_feb_exp2,10,-3.9431351857735777,
+mrna,Tsr-24xMS2_no_cardiolipin,Data/Tsr-24xMS2_no_cardiolipin/2016_feb_exp2/2016-feb-exp002-cell8.csv,2016_feb_exp2,12,-4.113792445542051,
+mrna,Tsr-24xMS2_no_cardiolipin,Data/Tsr-24xMS2_no_cardiolipin/2016_feb_exp2/2016-feb-exp002-cell9.csv,2016_feb_exp2,14,-3.5130271637656585,
+mrna,Tsr-24xMS2_no_cardiolipin,Data/Tsr-24xMS2_no_cardiolipin/2017_aug_17_4/2017augCL-004-cell4.csv,2017_aug_17_4,12,-5.388769572944916,2017_aug_17
+mrna,Tsr-24xMS2_no_cardiolipin,Data/Tsr-24xMS2_no_cardiolipin/2017_aug_17_4/2017augCL-004-cell6.csv,2017_aug_17_4,13,-4.498062258644323,2017_aug_17
+mrna,Tsr-24xMS2_no_cardiolipin,Data/Tsr-24xMS2_no_cardiolipin/2017_aug_17_4/2017augCL-004-cell7.csv,2017_aug_17_4,11,-5.52695249683792,2017_aug_17
+mrna,Tsr-24xMS2_no_cardiolipin,Data/Tsr-24xMS2_no_cardiolipin/2017_aug_17_6/2017augCL-006-cell1.csv,2017_aug_17_6,10,-4.295667776675698,2017_aug_17
+mrna,Tsr-24xMS2_no_cardiolipin,Data/Tsr-24xMS2_no_cardiolipin/2017_aug_17_6/2017augCL-006-cell11.csv,2017_aug_17_6,13,-6.230116723131706,2017_aug_17
+mrna,Tsr-24xMS2_no_cardiolipin,Data/Tsr-24xMS2_no_cardiolipin/2017_aug_17_6/2017augCL-006-cell12.csv,2017_aug_17_6,21,-4.58468628302307,2017_aug_17
+mrna,Tsr-24xMS2_no_cardiolipin,Data/Tsr-24xMS2_no_cardiolipin/2017_aug_17_6/2017augCL-006-cell13.csv,2017_aug_17_6,16,-5.45136294226195,2017_aug_17
+mrna,Tsr-24xMS2_no_cardiolipin,Data/Tsr-24xMS2_no_cardiolipin/2017_aug_17_6/2017augCL-006-cell5.csv,2017_aug_17_6,13,-4.196093882284817,2017_aug_17
+mrna,Tsr-24xMS2_no_cardiolipin,Data/Tsr-24xMS2_no_cardiolipin/2017_aug_17_6/2017augCL-006-cell8.csv,2017_aug_17_6,14,-4.499472533733304,2017_aug_17
+mrna,Tsr-24xMS2_no_cardiolipin,Data/Tsr-24xMS2_no_cardiolipin/2017_aug_17_8/2017augCL-008-cell1.csv,2017_aug_17_8,10,-4.721903925026441,2017_aug_17
+mrna,Tsr-24xMS2_no_cardiolipin,Data/Tsr-24xMS2_no_cardiolipin/2017_aug_17_8/2017augCL-008-cell2.csv,2017_aug_17_8,15,-5.866013355181274,2017_aug_17
+mrna,Tsr-24xMS2_no_cardiolipin,Data/Tsr-24xMS2_no_cardiolipin/2017_aug_17_8/2017augCL-008-cell3.csv,2017_aug_17_8,12,-5.920478616644882,2017_aug_17
+mrna,Tsr-24xMS2_no_cardiolipin,Data/Tsr-24xMS2_no_cardiolipin/2017_aug_17_8/2017augCL-008-cell8.csv,2017_aug_17_8,18,-4.601996835484001,2017_aug_17
+mrna,Tsr-24xMS2_no_cardiolipin,Data/Tsr-24xMS2_no_cardiolipin/2017_aug_17_9/2017augCL-009-cell2.csv,2017_aug_17_9,16,-5.177503861820749,2017_aug_17
+mrna,Tsr-24xMS2_no_cardiolipin,Data/Tsr-24xMS2_no_cardiolipin/2017_aug_17_9/2017augCL-009-cell3.csv,2017_aug_17_9,13,-5.097426739867021,2017_aug_17
+mrna,Tsr-24xMS2_no_cardiolipin,Data/Tsr-24xMS2_no_cardiolipin/2017_aug_17_9/2017augCL-009-cell5.csv,2017_aug_17_9,11,-4.844547530223794,2017_aug_17
+mrna,Tsr-24xMS2_no_cardiolipin,Data/Tsr-24xMS2_no_cardiolipin/2017_aug_17_9/2017augCL-009-cell6.csv,2017_aug_17_9,17,-5.085500959481225,2017_aug_17
+mrna,Tsr-24xMS2_no_cardiolipin,Data/Tsr-24xMS2_no_cardiolipin/2017_aug_17_9/2017augCL-009-cell7.csv,2017_aug_17_9,14,-5.070545542004743,2017_aug_17
+mrna,Tsr-24xMS2_no_cardiolipin,Data/Tsr-24xMS2_no_cardiolipin/2017_aug_17_9/2017augCL-009-cell9.csv,2017_aug_17_9,26,-5.408799108272775,2017_aug_17
+mrna,Tsr-6xMS2,Data/Tsr-6xMS2/2018_dec13_7/2018-Dec12-7-cell7.csv,2018_dec13_7,12,-4.996250518988014,2018_dec13
+mrna,Tsr-6xMS2,Data/Tsr-6xMS2/2018_dec13_8/2018-Dec12-8-cell1.csv,2018_dec13_8,10,-5.2530147099516995,2018_dec13
+mrna,Tsr-6xMS2,Data/Tsr-6xMS2/2018_dec13_8/2018-Dec12-8-cell2.csv,2018_dec13_8,11,-4.424151252214124,2018_dec13
+mrna,Tsr-6xMS2,Data/Tsr-6xMS2/2018_dec13_8/2018-Dec12-8-cell3.csv,2018_dec13_8,13,-5.172226563608887,2018_dec13
+mrna,Tsr-6xMS2,Data/Tsr-6xMS2/2018_dec13_9/2018-Dec12-9-cell1.csv,2018_dec13_9,23,-5.344937347441913,2018_dec13
+mrna,Tsr-6xMS2,Data/Tsr-6xMS2/2018_dec13_9/2018-Dec12-9-cell2.csv,2018_dec13_9,19,-4.320322952873561,2018_dec13
+mrna,Tsr-6xMS2,Data/Tsr-6xMS2/2018_dec13_9/2018-Dec12-9-cell3.csv,2018_dec13_9,16,-4.5641033924718935,2018_dec13
+mrna,Tsr-6xMS2,Data/Tsr-6xMS2/2018_dec13_9/2018-Dec12-9-cell4.csv,2018_dec13_9,18,-4.59498025500246,2018_dec13
+mrna,Tsr-6xMS2,Data/Tsr-6xMS2/2018_dec13_9/2018-Dec12-9-cell6.csv,2018_dec13_9,11,-4.2316996842056245,2018_dec13
+mrna,Tsr-6xMS2,Data/Tsr-6xMS2/2018_dec13_9/2018-Dec12-9-cell7.csv,2018_dec13_9,15,-4.3661376546670585,2018_dec13
+mrna,Tsr-6xMS2,Data/Tsr-6xMS2/2018_dec13_9/2018-Dec12-9-cell8.csv,2018_dec13_9,13,-3.658082454755312,2018_dec13
+mrna,Tsr_del1-24xMS2,Data/Tsr_del1-24xMS2/2017_aug4_exp5/Exp_005-cell1.csv,2017_aug4_exp5,17,-4.498007189086614,2017_aug4
+mrna,Tsr_del1-24xMS2,Data/Tsr_del1-24xMS2/2017_aug4_exp5/Exp_005-cell2.csv,2017_aug4_exp5,45,-4.2960891287833105,2017_aug4
+mrna,Tsr_del1-24xMS2,Data/Tsr_del1-24xMS2/2017_aug4_exp5/Exp_005-cell3.csv,2017_aug4_exp5,29,-4.816223083215999,2017_aug4
+mrna,Tsr_del1-24xMS2,Data/Tsr_del1-24xMS2/2017_aug4_exp5/Exp_005-cell4.csv,2017_aug4_exp5,11,-4.749292904708126,2017_aug4
+mrna,Tsr_del1-24xMS2,Data/Tsr_del1-24xMS2/2017_aug4_exp5/Exp_005-cell7.csv,2017_aug4_exp5,12,-4.625994771445839,2017_aug4
+mrna,Tsr_del1-24xMS2,Data/Tsr_del1-24xMS2/2017_aug4_exp5/Exp_005-cell8.csv,2017_aug4_exp5,11,-3.9883147506346717,2017_aug4
+mrna,Tsr_del1-24xMS2,Data/Tsr_del1-24xMS2/2017_aug4_exp5/Exp_005-cell9.csv,2017_aug4_exp5,11,-4.266033020111499,2017_aug4
+mrna,Tsr_del1-24xMS2,Data/Tsr_del1-24xMS2/2017_aug4_exp6/Exp_006-cell1.csv,2017_aug4_exp6,24,-4.371767230303774,2017_aug4
+mrna,Tsr_del1-24xMS2,Data/Tsr_del1-24xMS2/2017_aug4_exp6/Exp_006-cell3.csv,2017_aug4_exp6,16,-4.954845412675665,2017_aug4
+mrna,Tsr_del1-24xMS2,Data/Tsr_del1-24xMS2/2017_aug4_exp6/Exp_006-cell4.csv,2017_aug4_exp6,14,-3.199532127478926,2017_aug4
+mrna,Tsr_del1-24xMS2,Data/Tsr_del1-24xMS2/2017_aug4_exp6/Exp_006-cell5.csv,2017_aug4_exp6,19,-4.174374567606422,2017_aug4
+mrna,Tsr_del1-24xMS2,Data/Tsr_del1-24xMS2/2017_aug4_exp6/Exp_006-cell6.csv,2017_aug4_exp6,14,-4.702917005386131,2017_aug4
+mrna,Tsr_del1-24xMS2,Data/Tsr_del1-24xMS2/2017_aug4_exp6/Exp_006-cell7.csv,2017_aug4_exp6,44,-4.551293118309676,2017_aug4
+mrna,Tsr_del1-24xMS2,Data/Tsr_del1-24xMS2/2017_aug4_exp6/Exp_006-cell9.csv,2017_aug4_exp6,15,-4.249338036046234,2017_aug4
+mrna,Tsr_del1-24xMS2,Data/Tsr_del1-24xMS2/2017_aug4_exp7/Exp_007-cell1.csv,2017_aug4_exp7,13,-4.405141011367008,2017_aug4
+mrna,Tsr_del1-24xMS2,Data/Tsr_del1-24xMS2/2017_aug4_exp7/Exp_007-cell3.csv,2017_aug4_exp7,10,-4.5204253223039235,2017_aug4
+mrna,Tsr_del1-24xMS2,Data/Tsr_del1-24xMS2/2017_aug4_exp7/Exp_007-cell4.csv,2017_aug4_exp7,14,-4.7714206096307406,2017_aug4
+mrna,Tsr_del1-24xMS2,Data/Tsr_del1-24xMS2/2017_aug4_exp7/Exp_007-cell6.csv,2017_aug4_exp7,13,-4.8209190451392745,2017_aug4
+mrna,Tsr_del1-24xMS2,Data/Tsr_del1-24xMS2/2017_aug4_exp7/Exp_007-cell8.csv,2017_aug4_exp7,11,-4.700035056626915,2017_aug4
+mrna,Tsr_del1-24xMS2,Data/Tsr_del1-24xMS2/2017_aug4_exp7/Exp_007-cell9.csv,2017_aug4_exp7,15,-4.493993067652107,2017_aug4
+mrna,Tsr_del1-24xMS2,Data/Tsr_del1-24xMS2/2017_aug4_exp8/Exp_008-cell10.csv,2017_aug4_exp8,11,-4.485770688533343,2017_aug4
+mrna,Tsr_del1-24xMS2,Data/Tsr_del1-24xMS2/2017_aug4_exp8/Exp_008-cell2.csv,2017_aug4_exp8,11,-4.718853403086634,2017_aug4
+mrna,Tsr_del1-24xMS2,Data/Tsr_del1-24xMS2/2017_aug4_exp8/Exp_008-cell4.csv,2017_aug4_exp8,13,-4.999679786479806,2017_aug4
+mrna,Tsr_del1-24xMS2,Data/Tsr_del1-24xMS2/2017_aug4_exp8/Exp_008-cell5.csv,2017_aug4_exp8,15,-4.696111281793136,2017_aug4
+mrna,Tsr_del1-24xMS2,Data/Tsr_del1-24xMS2/2017_aug4_exp8/Exp_008-cell6.csv,2017_aug4_exp8,14,-4.417508972716404,2017_aug4
+mrna,Tsr_del1-24xMS2,Data/Tsr_del1-24xMS2/2017_aug4_exp8/Exp_008-cell7.csv,2017_aug4_exp8,16,-4.417383057405082,2017_aug4
+mrna,Tsr_del1-24xMS2,Data/Tsr_del1-24xMS2/2017_aug4_exp8/Exp_008-cell8.csv,2017_aug4_exp8,13,-4.583895387169256,2017_aug4
+mrna,Tsr_del1-24xMS2,Data/Tsr_del1-24xMS2/2017_aug4_exp8/Exp_008-cell9.csv,2017_aug4_exp8,21,-4.474991001861783,2017_aug4
+mrna,Tsr_del1-24xMS2,Data/Tsr_del1-24xMS2/2017_aug4_exp9/Exp_009-cell2.csv,2017_aug4_exp9,11,-4.922157343975801,2017_aug4
+mrna,Tsr_del1-24xMS2,Data/Tsr_del1-24xMS2/2017_aug4_exp9/Exp_009-cell3.csv,2017_aug4_exp9,16,-4.369931825176287,2017_aug4
+mrna,Tsr_del2-24xMS2,Data/Tsr_del2-24xMS2/Exp6/exp-6-cell11.csv,Exp6,10,-3.408819308572408,
+mrna,Tsr_del2-24xMS2,Data/Tsr_del2-24xMS2/Exp6/exp-6-cell2.csv,Exp6,15,-3.6016206323135465,
+mrna,Tsr_del2-24xMS2,Data/Tsr_del2-24xMS2/Exp61/exp-61-cell2.csv,Exp61,15,-3.7225430736541836,
+mrna,Tsr_del2-24xMS2,Data/Tsr_del2-24xMS2/Exp61/exp-61-cell3.csv,Exp61,24,-3.2155086330720013,
+mrna,Tsr_del2-24xMS2,Data/Tsr_del2-24xMS2/Exp61/exp-61-cell7.csv,Exp61,11,-3.536058702199396,
+mrna,Tsr_del2-24xMS2,Data/Tsr_del2-24xMS2/Exp61/exp-61-cell8.csv,Exp61,23,-3.246989415490252,
+mrna,Tsr_del2-24xMS2,Data/Tsr_del2-24xMS2/Exp61/exp-61-cell9.csv,Exp61,12,-3.390310266836335,
+mrna,Tsr_del2-24xMS2,Data/Tsr_del2-24xMS2/Exp7/exp-7-cell1.csv,Exp7,11,-4.03399710101155,
+mrna,Tsr_del2-24xMS2,Data/Tsr_del2-24xMS2/Exp7/exp-7-cell4.csv,Exp7,20,-3.578399825603083,
+mrna,Tsr_del2-24xMS2,Data/Tsr_del2-24xMS2/Exp7/exp-7-cell5.csv,Exp7,24,-3.1971035596225783,
+mrna,Tsr_del2-24xMS2,Data/Tsr_del2-24xMS2/Exp7/exp-7-cell6.csv,Exp7,14,-3.716503158878418,
+mrna,Tsr_del2-24xMS2,Data/Tsr_del2-24xMS2/Exp7/exp-7-cell7.csv,Exp7,20,-3.2365847407681643,
+mrna,Tsr_del2-24xMS2,Data/Tsr_del2-24xMS2/Exp7/exp-7-cell9.csv,Exp7,13,-2.989848824082744,
+mrna,attHK022 Tsr-24xMS2,Data/attHK022 Tsr-24xMS2/2017_aug_22_1/2017-aug-22-1-cell1.csv,2017_aug_22_1,11,-4.956149468807587,2017_aug_22
+mrna,attHK022 Tsr-24xMS2,Data/attHK022 Tsr-24xMS2/2017_aug_22_1/2017-aug-22-1-cell2.csv,2017_aug_22_1,13,-3.538948475636691,2017_aug_22
+mrna,attHK022 Tsr-24xMS2,Data/attHK022 Tsr-24xMS2/2017_aug_22_1/2017-aug-22-1-cell3.csv,2017_aug_22_1,17,-4.411309483622864,2017_aug_22
+mrna,attHK022 Tsr-24xMS2,Data/attHK022 Tsr-24xMS2/2017_aug_22_2/2017-aug-22-2-cell1.csv,2017_aug_22_2,11,-4.518385657032402,2017_aug_22
+mrna,attHK022 Tsr-24xMS2,Data/attHK022 Tsr-24xMS2/2017_aug_22_2/2017-aug-22-2-cell3.csv,2017_aug_22_2,10,-4.563648745762061,2017_aug_22
+mrna,attHK022 Tsr-24xMS2,Data/attHK022 Tsr-24xMS2/2017_aug_22_4/2017-aug-22-4-cell1.csv,2017_aug_22_4,12,-5.184380953737427,2017_aug_22
+mrna,attHK022 Tsr-24xMS2,Data/attHK022 Tsr-24xMS2/2017_aug_22_4/2017-aug-22-4-cell2.csv,2017_aug_22_4,11,-4.668139979050185,2017_aug_22
+mrna,attHK022 Tsr-24xMS2,Data/attHK022 Tsr-24xMS2/2017_aug_22_4/2017-aug-22-4-cell3.csv,2017_aug_22_4,15,-5.725234960419681,2017_aug_22
+mrna,attHK022 Tsr-24xMS2,Data/attHK022 Tsr-24xMS2/2017_aug_22_4/2017-aug-22-4-cell6.csv,2017_aug_22_4,10,-5.858725361920303,2017_aug_22
+mrna,attHK022 Tsr-24xMS2,Data/attHK022 Tsr-24xMS2/2017_aug_22_5/2017-aug-22-5-cell10.csv,2017_aug_22_5,10,-4.57555605999252,2017_aug_22
+mrna,attHK022 Tsr-24xMS2,Data/attHK022 Tsr-24xMS2/2017_aug_22_5/2017-aug-22-5-cell3.csv,2017_aug_22_5,10,-5.865101671013629,2017_aug_22
+mrna,attHK022 Tsr-24xMS2,Data/attHK022 Tsr-24xMS2/2017_aug_22_5/2017-aug-22-5-cell5.csv,2017_aug_22_5,11,-6.289155315897435,2017_aug_22
+mrna,attHK022 Tsr-24xMS2,Data/attHK022 Tsr-24xMS2/2017_aug_22_5/2017-aug-22-5-cell7.csv,2017_aug_22_5,11,-5.862848690930619,2017_aug_22
+mrna,attHK022 Tsr-24xMS2,Data/attHK022 Tsr-24xMS2/2017_aug_22_6/2017-aug-22-6-cell8.csv,2017_aug_22_6,13,-5.458648989921352,2017_aug_22
+mrna,attHK022 Tsr-24xMS2,Data/attHK022 Tsr-24xMS2/2017_aug_22_8/2017-aug-22-8-cell2.csv,2017_aug_22_8,14,-5.3463643355273165,2017_aug_22
+mrna,attHK022 Tsr-24xMS2,Data/attHK022 Tsr-24xMS2/2017_aug_22_8/2017-aug-22-8-cell3.csv,2017_aug_22_8,14,-5.228981042899987,2017_aug_22
+mrna,attHK022 Tsr-24xMS2,Data/attHK022 Tsr-24xMS2/2017_aug_22_8/2017-aug-22-8-cell4.csv,2017_aug_22_8,16,-5.6172393781197645,2017_aug_22
+mrna,attHK022 Tsr-24xMS2,Data/attHK022 Tsr-24xMS2/2017_aug_22_8/2017-aug-22-8-cell6.csv,2017_aug_22_8,16,-4.603500868236457,2017_aug_22
+mrna,attHK022 Tsr-24xMS2,Data/attHK022 Tsr-24xMS2/2017_sept_1_2/2017-sept-1-2-cell3.csv,2017_sept_1_2,10,-5.5394471711107105,2017_sept_1
+mrna,attHK022 Tsr-24xMS2,Data/attHK022 Tsr-24xMS2/2017_sept_1_2/2017-sept-1-2-cell7.csv,2017_sept_1_2,10,-3.7720036953999503,2017_sept_1
+mrna,attHK022 Tsr-24xMS2,Data/attHK022 Tsr-24xMS2/2017_sept_1_3/2017-sept-1-3-cell13.csv,2017_sept_1_3,10,-5.641221415218112,2017_sept_1
+mrna,attHK022 Tsr-24xMS2,Data/attHK022 Tsr-24xMS2/2017_sept_1_3/2017-sept-1-3-cell14.csv,2017_sept_1_3,13,-5.247629711806374,2017_sept_1
+mrna,attHK022 Tsr-24xMS2,Data/attHK022 Tsr-24xMS2/2017_sept_1_3/2017-sept-1-3-cell7.csv,2017_sept_1_3,21,-5.490780032739084,2017_sept_1
+mrna,attHK022 Tsr-24xMS2,Data/attHK022 Tsr-24xMS2/2017_sept_1_5/2017-sept1-005-cell1.csv,2017_sept_1_5,12,-4.300395104386632,2017_sept_1
+mrna,attHK022 Tsr-24xMS2,Data/attHK022 Tsr-24xMS2/2017_sept_1_5/2017-sept1-005-cell11.csv,2017_sept_1_5,12,-3.8021121172623715,2017_sept_1
+mrna,attHK022 Tsr-24xMS2,Data/attHK022 Tsr-24xMS2/2017_sept_1_5/2017-sept1-005-cell12.csv,2017_sept_1_5,15,-4.318545601351796,2017_sept_1
+mrna,attHK022 Tsr-24xMS2,Data/attHK022 Tsr-24xMS2/2017_sept_1_5/2017-sept1-005-cell13.csv,2017_sept_1_5,13,-4.3176363329760274,2017_sept_1
+mrna,attHK022 Tsr-24xMS2,Data/attHK022 Tsr-24xMS2/2017_sept_1_5/2017-sept1-005-cell14.csv,2017_sept_1_5,19,-5.110509340838002,2017_sept_1
+mrna,attHK022 Tsr-24xMS2,Data/attHK022 Tsr-24xMS2/2017_sept_1_5/2017-sept1-005-cell15.csv,2017_sept_1_5,13,-4.955350343828821,2017_sept_1
+mrna,attHK022 Tsr-24xMS2,Data/attHK022 Tsr-24xMS2/2017_sept_1_5/2017-sept1-005-cell16.csv,2017_sept_1_5,12,-4.316989148937011,2017_sept_1
+mrna,attHK022 Tsr-24xMS2,Data/attHK022 Tsr-24xMS2/2017_sept_1_5/2017-sept1-005-cell18.csv,2017_sept_1_5,10,-4.954019154701909,2017_sept_1
+mrna,attHK022 Tsr-24xMS2,Data/attHK022 Tsr-24xMS2/2017_sept_1_5/2017-sept1-005-cell2.csv,2017_sept_1_5,23,-4.883307079041813,2017_sept_1
+mrna,attHK022 Tsr-24xMS2,Data/attHK022 Tsr-24xMS2/2017_sept_1_5/2017-sept1-005-cell4.csv,2017_sept_1_5,20,-4.598766584023325,2017_sept_1
+mrna,attHK022 Tsr-24xMS2,Data/attHK022 Tsr-24xMS2/2017_sept_1_5/2017-sept1-005-cell5.csv,2017_sept_1_5,23,-5.158033489458724,2017_sept_1
+mrna,attHK022 Tsr-24xMS2,Data/attHK022 Tsr-24xMS2/2017_sept_1_5/2017-sept1-005-cell6.csv,2017_sept_1_5,15,-4.806969800312043,2017_sept_1
+mrna,attHK022 Tsr-24xMS2,Data/attHK022 Tsr-24xMS2/2017_sept_1_5/2017-sept1-005-cell7.csv,2017_sept_1_5,14,-4.744426237016512,2017_sept_1
+mrna,attHK022 Tsr-24xMS2,Data/attHK022 Tsr-24xMS2/2017_sept_1_5/2017-sept1-005-cell9.csv,2017_sept_1_5,26,-4.849876651256781,2017_sept_1
+dhodh,DMSO,tracking_data/tracking_data/DMSO/DMSO_R1_C1_fast_Tracked.mat,1,40,-4.033432981281736,
+dhodh,DMSO,tracking_data/tracking_data/DMSO/DMSO_R1_C2_fast_Tracked.mat,1,222,-2.996686384410504,
+dhodh,DMSO,tracking_data/tracking_data/DMSO/DMSO_R1_C3_fast_Tracked.mat,1,58,-4.02395462738323,
+dhodh,DMSO,tracking_data/tracking_data/DMSO/DMSO_R1_C4_fast_Tracked.mat,1,184,-3.5555104829744426,
+dhodh,DMSO,tracking_data/tracking_data/DMSO/DMSO_R2_C2_fast_Tracked.mat,2,86,-4.204200440994257,
+dhodh,DMSO,tracking_data/tracking_data/DMSO/DMSO_R2_C3_fast_Tracked.mat,2,162,-3.5322679058752886,
+dhodh,DMSO,tracking_data/tracking_data/DMSO/DMSO_R2_C4_fast_Tracked.mat,2,56,-4.6408779532625015,
+dhodh,DMSO,tracking_data/tracking_data/DMSO/DMSO_R2_C5_fast_Tracked.mat,2,220,-3.4456174805663484,
+dhodh,DMSO,tracking_data/tracking_data/DMSO/DMSO_R2_C6_fast_Tracked.mat,2,315,-3.242121391276519,
+dhodh,DMSO,tracking_data/tracking_data/DMSO/DMSO_R2_C9_fast_Tracked.mat,2,299,-3.1887825806922168,
+dhodh,DMSO,tracking_data/tracking_data/DMSO/DMSO_R3_C1_fast_Tracked.mat,3,152,-4.044619624373743,
+dhodh,DMSO,tracking_data/tracking_data/DMSO/DMSO_R3_C2_fast_Tracked.mat,3,87,-3.340576770314823,
+dhodh,DMSO,tracking_data/tracking_data/DMSO/DMSO_R3_C3_fast_Tracked.mat,3,260,-3.153156271805171,
+dhodh,DMSO,tracking_data/tracking_data/DMSO/DMSO_R3_C4_fast_Tracked.mat,3,64,-3.645097102142741,
+dhodh,DMSO,tracking_data/tracking_data/DMSO/DMSO_R3_C5_fast_Tracked.mat,3,43,-3.4687880588819717,
+dhodh,DMSO,tracking_data/tracking_data/DMSO/DMSO_R3_C6_fast_Tracked.mat,3,129,-3.9140518994888454,
+dhodh,DMSO,tracking_data/tracking_data/DMSO/DMSO_R3_C7_fast_Tracked.mat,3,166,-3.746960811007762,
+dhodh,DMSO,tracking_data/tracking_data/DMSO/DMSO_R3_C8_fast_Tracked.mat,3,42,-3.5035992637634914,
+dhodh,DMSO,tracking_data/tracking_data/DMSO/DMSO_R4_C1_fast_Tracked.mat,4,428,-3.509892036196477,
+dhodh,DMSO,tracking_data/tracking_data/DMSO/DMSO_R4_C2_fast_Tracked.mat,4,103,-4.05814206164576,
+dhodh,DMSO,tracking_data/tracking_data/DMSO/DMSO_R4_C3_fast_Tracked.mat,4,272,-3.1151891181072737,
+dhodh,DMSO,tracking_data/tracking_data/DMSO/DMSO_R4_C4_fast_Tracked.mat,4,1174,-3.2021450719386593,
+dhodh,ML,tracking_data/tracking_data/ML/ML_R1_C1_fast_Tracked.mat,1,114,-3.153521843526023,
+dhodh,ML,tracking_data/tracking_data/ML/ML_R1_C2_fast_Tracked.mat,1,45,-3.390504435516396,
+dhodh,ML,tracking_data/tracking_data/ML/ML_R1_C3_fast_Tracked.mat,1,118,-3.6113002461680046,
+dhodh,ML,tracking_data/tracking_data/ML/ML_R1_C4_fast_Tracked.mat,1,375,-2.8056119244785,
+dhodh,ML,tracking_data/tracking_data/ML/ML_R2_C1_fast_Tracked.mat,2,236,-3.6110791604500094,
+dhodh,ML,tracking_data/tracking_data/ML/ML_R2_C2_fast_Tracked.mat,2,315,-3.001961696227298,
+dhodh,ML,tracking_data/tracking_data/ML/ML_R2_C3_fast_Tracked.mat,2,256,-3.3865611662474793,
+dhodh,ML,tracking_data/tracking_data/ML/ML_R2_C4_fast_Tracked.mat,2,113,-3.959471017361148,
+dhodh,ML,tracking_data/tracking_data/ML/ML_R2_C5_fast_Tracked.mat,2,855,-3.015184554170441,
+dhodh,ML,tracking_data/tracking_data/ML/ML_R3_C1_fast_Tracked.mat,3,101,-4.163254893847995,
+dhodh,ML,tracking_data/tracking_data/ML/ML_R3_C3_fast_Tracked.mat,3,158,-3.763879492511544,
+dhodh,ML,tracking_data/tracking_data/ML/ML_R3_C4_fast_Tracked.mat,3,33,-4.430688374083381,
+dhodh,ML,tracking_data/tracking_data/ML/ML_R3_C5_fast_Tracked.mat,3,53,-3.8811827274404624,
+dhodh,ML,tracking_data/tracking_data/ML/ML_R3_C6_fast_Tracked.mat,3,65,-4.686749526061548,
+dhodh,ML,tracking_data/tracking_data/ML/ML_R3_C7_fast_Tracked.mat,3,166,-4.172746762131639,
+dhodh,ML,tracking_data/tracking_data/ML/ML_R4_C1_fast_Tracked.mat,4,194,-3.9205668986687847,
+dhodh,ML,tracking_data/tracking_data/ML/ML_R4_C2_fast_Tracked.mat,4,394,-3.7827295233840195,
+dhodh,ML,tracking_data/tracking_data/ML/ML_R4_C3_fast_Tracked.mat,4,725,-3.790225371338813,
+dhodh,ML,tracking_data/tracking_data/ML/ML_R4_C5_fast_Tracked.mat,4,1022,-2.7842094067562932,
+dhodh,ML,tracking_data/tracking_data/ML/ML_R4_C6_fast_Tracked.mat,4,396,-3.415190531223345,
+dhodh,QC,tracking_data/tracking_data/QC/QC_R1_C1_fast_Tracked.mat,1,161,-3.868847362555218,
+dhodh,QC,tracking_data/tracking_data/QC/QC_R1_C2_fast_Tracked.mat,1,184,-3.2495650525269126,
+dhodh,QC,tracking_data/tracking_data/QC/QC_R1_C3_fast_Tracked.mat,1,314,-3.629027757873896,
+dhodh,QC,tracking_data/tracking_data/QC/QC_R1_C4_fast_Tracked.mat,1,267,-2.6652285200480113,
+dhodh,QC,tracking_data/tracking_data/QC/QC_R2_C1_fast_Tracked.mat,2,76,-4.588334179046654,
+dhodh,QC,tracking_data/tracking_data/QC/QC_R2_C2_fast_Tracked.mat,2,560,-3.7312837333139135,
+dhodh,QC,tracking_data/tracking_data/QC/QC_R2_C4_fast_Tracked.mat,2,59,-3.9831663217823734,
+dhodh,QC,tracking_data/tracking_data/QC/QC_R2_C5_fast_Tracked.mat,2,180,-3.2751383676397294,
+dhodh,QC,tracking_data/tracking_data/QC/QC_R2_C6_fast_Tracked.mat,2,44,-3.89557818058633,
+dhodh,QC,tracking_data/tracking_data/QC/QC_R2_C7_fast_Tracked.mat,2,102,-3.598210675346383,
+dhodh,QC,tracking_data/tracking_data/QC/QC_R3_C2_fast_Tracked.mat,3,143,-3.031454062039188,
+dhodh,QC,tracking_data/tracking_data/QC/QC_R3_C3_fast_Tracked.mat,3,26,-4.78793206776897,
+dhodh,QC,tracking_data/tracking_data/QC/QC_R3_C4_fast_Tracked.mat,3,42,-4.217741017268391,
+dhodh,QC,tracking_data/tracking_data/QC/QC_R3_C5_fast_Tracked.mat,3,83,-3.3372790918791164,
+dhodh,QC,tracking_data/tracking_data/QC/QC_R3_C6_fast_Tracked.mat,3,176,-3.7106946156205423,
+dhodh,QC,tracking_data/tracking_data/QC/QC_R3_C7_fast_Tracked.mat,3,42,-2.5694323720106147,
+dhodh,QC,tracking_data/tracking_data/QC/QC_R4_C2_fast_Tracked.mat,4,230,-3.0765492123320834,
+dhodh,QC,tracking_data/tracking_data/QC/QC_R4_C3_fast_Tracked.mat,4,216,-3.2589495911857207,
+pol2,1xNLS-Halo,Upload_To_Zenodo/1xNLS-Halo/DLD1_1xNLS-Halo_133Hz_PA646_Cell001.mat,20240719,47,-3.153866283819064,20240719
+pol2,1xNLS-Halo,Upload_To_Zenodo/1xNLS-Halo/DLD1_1xNLS-Halo_133Hz_PA646_Cell002.mat,20240719,190,-2.6360833781847743,20240719
+pol2,1xNLS-Halo,Upload_To_Zenodo/1xNLS-Halo/DLD1_1xNLS-Halo_133Hz_PA646_Cell003.mat,20240719,513,-2.537497231070912,20240719
+pol2,1xNLS-Halo,Upload_To_Zenodo/1xNLS-Halo/DLD1_1xNLS-Halo_133Hz_PA646_Cell004.mat,20240719,903,-2.700499291544245,20240719
+pol2,1xNLS-Halo,Upload_To_Zenodo/1xNLS-Halo/DLD1_1xNLS-Halo_133Hz_PA646_Cell005.mat,20240719,423,-2.632313642770611,20240719
+pol2,1xNLS-Halo,Upload_To_Zenodo/1xNLS-Halo/DLD1_1xNLS-Halo_133Hz_PA646_Cell006.mat,20240719,943,-2.7799705532468324,20240719
+pol2,1xNLS-Halo,Upload_To_Zenodo/1xNLS-Halo/DLD1_1xNLS-Halo_133Hz_PA646_Cell007.mat,20240719,309,-2.6483760870428075,20240719
+pol2,1xNLS-Halo,Upload_To_Zenodo/1xNLS-Halo/DLD1_1xNLS-Halo_133Hz_PA646_Cell008.mat,20240719,231,-2.6207235161823204,20240719
+pol2,1xNLS-Halo,Upload_To_Zenodo/1xNLS-Halo/DLD1_1xNLS-Halo_133Hz_PA646_Cell009.mat,20240719,428,-2.5375390888712337,20240719
+pol2,1xNLS-Halo,Upload_To_Zenodo/1xNLS-Halo/DLD1_1xNLS-Halo_133Hz_PA646_Cell010.mat,20260623,151,-2.6836327172974594,20260623
+pol2,1xNLS-Halo,Upload_To_Zenodo/1xNLS-Halo/DLD1_1xNLS-Halo_133Hz_PA646_Cell011.mat,20260623,273,-2.6466176165324615,20260623
+pol2,1xNLS-Halo,Upload_To_Zenodo/1xNLS-Halo/DLD1_1xNLS-Halo_133Hz_PA646_Cell012.mat,20260623,525,-2.559431681178445,20260623
+pol2,1xNLS-Halo,Upload_To_Zenodo/1xNLS-Halo/DLD1_1xNLS-Halo_133Hz_PA646_Cell013.mat,20260623,338,-3.217948298837889,20260623
+pol2,1xNLS-Halo,Upload_To_Zenodo/1xNLS-Halo/DLD1_1xNLS-Halo_133Hz_PA646_Cell014.mat,20260623,216,-2.622754750434493,20260623
+pol2,1xNLS-Halo,Upload_To_Zenodo/1xNLS-Halo/DLD1_1xNLS-Halo_133Hz_PA646_Cell015.mat,20260623,346,-2.5105590089711294,20260623
+pol2,1xNLS-Halo,Upload_To_Zenodo/1xNLS-Halo/DLD1_1xNLS-Halo_133Hz_PA646_Cell016.mat,20260623,282,-2.2408004420520453,20260623
+pol2,1xNLS-Halo,Upload_To_Zenodo/1xNLS-Halo/DLD1_1xNLS-Halo_133Hz_PA646_Cell017.mat,20260623,249,-2.55922895008416,20260623
+pol2,1xNLS-Halo,Upload_To_Zenodo/1xNLS-Halo/DLD1_1xNLS-Halo_133Hz_PA646_Cell018.mat,20260623,425,-2.5909020029809784,20260623
+pol2,1xNLS-Halo,Upload_To_Zenodo/1xNLS-Halo/DLD1_1xNLS-Halo_133Hz_PA646_Cell019.mat,20260623,313,-2.29293811316554,20260623
+pol2,1xNLS-Halo,Upload_To_Zenodo/1xNLS-Halo/DLD1_1xNLS-Halo_133Hz_PA646_Cell020.mat,20260623,208,-3.260933998088878,20260623
+pol2,1xNLS-Halo,Upload_To_Zenodo/1xNLS-Halo/DLD1_1xNLS-Halo_133Hz_PA646_Cell021.mat,20260623,264,-2.8107273142496294,20260623
+pol2,1xNLS-Halo,Upload_To_Zenodo/1xNLS-Halo/DLD1_1xNLS-Halo_133Hz_PA646_Cell022.mat,20260623,239,-2.47504649816347,20260623
+pol2,1xNLS-Halo,Upload_To_Zenodo/1xNLS-Halo/DLD1_1xNLS-Halo_133Hz_PA646_Cell023.mat,20260623,566,-3.284350418317944,20260623
+pol2,1xNLS-Halo,Upload_To_Zenodo/1xNLS-Halo/DLD1_1xNLS-Halo_133Hz_PA646_Cell024.mat,20260623,732,-2.750944252449861,20260623
+pol2,1xNLS-Halo,Upload_To_Zenodo/1xNLS-Halo/DLD1_1xNLS-Halo_133Hz_PA646_Cell025.mat,20260623,310,-2.585993103809895,20260623
+pol2,1xNLS-Halo,Upload_To_Zenodo/1xNLS-Halo/DLD1_1xNLS-Halo_133Hz_PA646_Cell026.mat,20260623,343,-3.005664644161703,20260623
+pol2,1xNLS-Halo,Upload_To_Zenodo/1xNLS-Halo/DLD1_1xNLS-Halo_133Hz_PA646_Cell027.mat,20260623,306,-2.562763367666724,20260623
+pol2,1xNLS-Halo,Upload_To_Zenodo/1xNLS-Halo/DLD1_1xNLS-Halo_133Hz_PA646_Cell028.mat,20260623,142,-2.8522954340675417,20260623
+pol2,1xNLS-Halo,Upload_To_Zenodo/1xNLS-Halo/DLD1_1xNLS-Halo_133Hz_PA646_Cell029.mat,20260623,189,-2.827320951172155,20260623
+pol2,1xNLS-Halo,Upload_To_Zenodo/1xNLS-Halo/DLD1_1xNLS-Halo_133Hz_PA646_Cell030.mat,20260623,717,-2.537332547079966,20260623
+pol2,1xNLS-Halo,Upload_To_Zenodo/1xNLS-Halo/DLD1_1xNLS-Halo_133Hz_PA646_Cell031.mat,20260623,333,-2.598354703182422,20260623
+pol2,1xNLS-Halo,Upload_To_Zenodo/1xNLS-Halo/DLD1_1xNLS-Halo_133Hz_PA646_Cell032.mat,20260623,332,-3.1598754275589096,20260623
+pol2,1xNLS-Halo,Upload_To_Zenodo/1xNLS-Halo/DLD1_1xNLS-Halo_133Hz_PA646_Cell033.mat,20260623,91,-2.2029752017775728,20260623
+pol2,Halo-RPB1,Upload_To_Zenodo/Halo-RPB1/DLD1_Halo-RPB1_133Hz_PA646_Cell001.mat,20231205,1339,-4.448672224807365,20231205
+pol2,Halo-RPB1,Upload_To_Zenodo/Halo-RPB1/DLD1_Halo-RPB1_133Hz_PA646_Cell002.mat,20231205,856,-4.320974250957088,20231205
+pol2,Halo-RPB1,Upload_To_Zenodo/Halo-RPB1/DLD1_Halo-RPB1_133Hz_PA646_Cell003.mat,20231205,898,-4.313998577048068,20231205
+pol2,Halo-RPB1,Upload_To_Zenodo/Halo-RPB1/DLD1_Halo-RPB1_133Hz_PA646_Cell004.mat,20231205,1060,-4.272946723795042,20231205
+pol2,Halo-RPB1,Upload_To_Zenodo/Halo-RPB1/DLD1_Halo-RPB1_133Hz_PA646_Cell005.mat,20231205,811,-4.2250131253330645,20231205
+pol2,Halo-RPB1,Upload_To_Zenodo/Halo-RPB1/DLD1_Halo-RPB1_133Hz_PA646_Cell006.mat,20231205,517,-4.876592007412808,20231205
+pol2,Halo-RPB1,Upload_To_Zenodo/Halo-RPB1/DLD1_Halo-RPB1_133Hz_PA646_Cell007.mat,20231205,690,-4.4290445875760485,20231205
+pol2,Halo-RPB1,Upload_To_Zenodo/Halo-RPB1/DLD1_Halo-RPB1_133Hz_PA646_Cell008.mat,20231205,990,-4.4068205763163375,20231205
+pol2,Halo-RPB1,Upload_To_Zenodo/Halo-RPB1/DLD1_Halo-RPB1_133Hz_PA646_Cell009.mat,20231205,476,-4.794046695047124,20231205
+pol2,Halo-RPB1,Upload_To_Zenodo/Halo-RPB1/DLD1_Halo-RPB1_133Hz_PA646_Cell010.mat,20231205,715,-4.368094075614297,20231205
+pol2,Halo-RPB1,Upload_To_Zenodo/Halo-RPB1/DLD1_Halo-RPB1_133Hz_PA646_Cell011.mat,20231212,2456,-4.366734873264383,20231212
+pol2,Halo-RPB1,Upload_To_Zenodo/Halo-RPB1/DLD1_Halo-RPB1_133Hz_PA646_Cell012.mat,20231212,1989,-4.3698536599748845,20231212
+pol2,Halo-RPB1,Upload_To_Zenodo/Halo-RPB1/DLD1_Halo-RPB1_133Hz_PA646_Cell013.mat,20231212,918,-4.443509695875627,20231212
+pol2,Halo-RPB1,Upload_To_Zenodo/Halo-RPB1/DLD1_Halo-RPB1_133Hz_PA646_Cell014.mat,20231212,867,-4.131620662623494,20231212
+pol2,Halo-RPB1,Upload_To_Zenodo/Halo-RPB1/DLD1_Halo-RPB1_133Hz_PA646_Cell015.mat,20231212,1278,-4.67770848303843,20231212
+pol2,Halo-RPB1,Upload_To_Zenodo/Halo-RPB1/DLD1_Halo-RPB1_133Hz_PA646_Cell016.mat,20231212,2300,-4.472812159437932,20231212
+pol2,Halo-RPB1,Upload_To_Zenodo/Halo-RPB1/DLD1_Halo-RPB1_133Hz_PA646_Cell036.mat,20241221,364,-4.187919680431168,20241221
+pol2,Halo-RPB1,Upload_To_Zenodo/Halo-RPB1/DLD1_Halo-RPB1_133Hz_PA646_Cell037.mat,20241221,792,-4.490513118169675,20241221
+pol2,Halo-RPB1,Upload_To_Zenodo/Halo-RPB1/DLD1_Halo-RPB1_133Hz_PA646_Cell038.mat,20241221,371,-4.543562085933438,20241221
+pol2,Halo-RPB1,Upload_To_Zenodo/Halo-RPB1/DLD1_Halo-RPB1_133Hz_PA646_Cell039.mat,20241221,728,-4.257763475836481,20241221
+pol2,Halo-RPB1,Upload_To_Zenodo/Halo-RPB1/DLD1_Halo-RPB1_133Hz_PA646_Cell040.mat,20241221,1296,-4.214020358815484,20241221
+pol2,Halo-RPB1,Upload_To_Zenodo/Halo-RPB1/DLD1_Halo-RPB1_133Hz_PA646_Cell041.mat,20241221,161,-4.528314817260783,20241221
+pol2,Halo-RPB1,Upload_To_Zenodo/Halo-RPB1/DLD1_Halo-RPB1_133Hz_PA646_Cell042.mat,20241221,926,-4.417167370266145,20241221
+pol2,Halo-RPB1,Upload_To_Zenodo/Halo-RPB1/DLD1_Halo-RPB1_133Hz_PA646_Cell043.mat,20241221,1229,-4.243094946070658,20241221

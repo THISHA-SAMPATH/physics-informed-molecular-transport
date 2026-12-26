@@ -1,4 +1,4 @@
-"""Extra figures of docs/paper: study design, example movies, p values over random splits, and predicted against observed power.
+"""Extra figures of the paper (written to results/paper_v2): study design, example movies, p values over random splits, and predicted against observed power.
 
 Reads docs/group_comparison/tables/ and, for the two example movies, data/raw/saspt_7063294. The p values are drawn again from the
 per-movie summaries with a new seed (same rules as examples/group_study.py), so the printed rates should be close to the saved ones.
@@ -15,7 +15,7 @@ import numpy as np
 import pandas as pd
 from scipy import stats
 
-T, OUT, RAW = Path("docs/group_comparison/tables"), Path("docs/paper"), Path("data/raw/saspt_7063294/v1")
+T, OUT, RAW = Path("docs/group_comparison/tables"), Path("results/paper_v2"), Path("data/raw/saspt_7063294/v1")
 BLUE, ORANGE, GREEN, GRAY = "#2a78d6", "#eb6834", "#1baf7a", "#8a8983"
 H2B = "u2os_h2b-halotag_pajfx549"
 plt.rcParams.update({"font.family": "serif", "font.serif": ["Times New Roman"], "mathtext.fontset": "stix", "font.size": 8, "axes.linewidth": .6})
@@ -36,7 +36,7 @@ def movies() -> pd.DataFrame:
 
 def design() -> None:
     rng = np.random.default_rng(3)
-    fig, ax = plt.subplots(figsize=(3.45, 2.75), dpi=400)
+    fig, ax = plt.subplots(figsize=(3.45, 2.45), dpi=400)
     ax.set(xlim=(0, 100), ylim=(0, 80)); ax.axis("off")
 
     def movie(x, y, c="black"):
@@ -149,5 +149,6 @@ def planning() -> None:
 
 
 if __name__ == "__main__":
+    OUT.mkdir(parents=True, exist_ok=True)
     m = movies()
     design(); examples(m); pvalues(m); planning()

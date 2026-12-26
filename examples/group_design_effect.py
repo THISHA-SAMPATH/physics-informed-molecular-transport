@@ -1,6 +1,6 @@
 """Why counting tracks misleads: the design effect of each condition against its measured false-difference rate.
 
-Exploratory, written after the confirmation run; uses only docs/group_comparison/tables/. Writes docs/paper/design_effect.csv and two figures.
+Exploratory, written after the confirmation run; uses only docs/group_comparison/tables/. Writes results/paper_v2/design_effect.csv and two figures.
 
 n_i tracks and mean m_i in movie i, pooled mean m, average number of tracks n, variance of all tracks s2:
     D = n * sum(n_i^2 (m_i - m)^2) / ((M - 1) n^2) / s2        (equal n_i: 1 + (n - 1) * rho, rho = intraclass correlation)
@@ -15,7 +15,7 @@ import numpy as np
 import pandas as pd
 from scipy.stats import norm
 
-T, OUT = Path("docs/group_comparison/tables"), Path("docs/paper")
+T, OUT = Path("docs/group_comparison/tables"), Path("results/paper_v2")
 NAMES = {"u2os_h2b-halotag_pajfx549": "H2B", "u2os_halotag-nls_pajfx549": "HaloTag-NLS", "u2os_halotag_pajfx549": "HaloTag", "u2os_npm1-ht_c53_pajfx549": "NPM1",
          "u2os_rara-halotag_c156_pajfx549": "RARA clone 156", "u2os_rara-halotag_c239_pajfx549": "RARA clone 239", "u2os_rara-halotag_c258_pajfx549": "RARA clone 258",
          "u2os_tfct_rara-dCTD-halotag_pajf549": "RARA dCTD", "u2os_tfct_rara-dLBD-halotag_pajf646": "RARA dLBD", "u2os_tfct_rara-dNTD-dCTD-halotag_pajf549": "RARA dNTD dCTD",
@@ -47,6 +47,7 @@ def table() -> pd.DataFrame:
 
 
 def main() -> None:
+    OUT.mkdir(parents=True, exist_ok=True)
     a = table()
     a.round(5).to_csv(OUT / "design_effect.csv", index=False, lineterminator="\n")
     e = (a.expected - a.tracks_welch).abs()
@@ -55,7 +56,7 @@ def main() -> None:
     print(a.groupby("set")[["movies", "tracks"]].sum(), a.groupby("set")[["design_effect", "rho", "mean_tracks", "tracks_welch"]].agg(["min", "median", "max"]).round(4).T)
     plt.rcParams.update({"font.family": "serif", "font.serif": ["Times New Roman"], "mathtext.fontset": "stix", "font.size": 8, "axes.linewidth": .6})
 
-    fig, axes = plt.subplots(3, 1, figsize=(3.45, 4.1), dpi=400, sharex=True, height_ratios=[11, 5, 10])
+    fig, axes = plt.subplots(3, 1, figsize=(3.45, 3.65), dpi=400, sharex=True, height_ratios=[11, 5, 10])
     for ax, (s, (c, mk)) in zip(axes, SETS.items()):
         q = a[a.set == s].sort_values("tracks_welch")
         i = np.arange(len(q))
